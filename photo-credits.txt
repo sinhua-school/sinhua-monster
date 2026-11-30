@@ -1,0 +1,7 @@
+新增照片（縮放及轉為 WebP，遊戲內可能裁切）
+china.jpg — danielbuechele, CC BY 2.0
+https://www.flickr.com/photos/danielbuechele/6061409035/
+flower.jpg — vultilion, CC BY 2.0
+https://www.flickr.com/photos/vultilion/6056698931/
+License: https://creativecommons.org/licenses/by/2.0/
+來源：scikit-learn datasets/images。

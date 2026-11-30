@@ -1,0 +1,25 @@
+#equation.proofPaper{display:block;background:#fffefb;border:1px solid #d9dfe5;border-radius:18px;padding:20px;text-align:left;min-height:0;}
+.proofLabel{display:block;font:700 17px/1.5 sans-serif;color:#80553a;margin-bottom:12px;}
+.proofSentence{display:flex;flex-wrap:wrap;align-items:center;gap:3px;}
+#equation .proofChar,.proofSentence>span{font:400 clamp(30px,3.2vw,44px)/1.3 ClassroomKai,serif;min-width:44px;padding:6px 2px;}
+#equation .proofChar{color:#243d44;background:transparent;border:2px solid transparent;border-radius:50%;box-shadow:none;min-height:54px;transform:none;transition:none;}
+#equation .proofChar:hover:not(:disabled),#equation .proofChar:focus-visible{background:#e5f3ef;outline:2px solid #237b65;outline-offset:1px;}
+#equation .proofChar:disabled{opacity:1;cursor:default;}
+#equation .proofChar.circled{border-color:#ce4149;color:#a52d38;background:#fff5f4;}
+#equation .proofChar.corrected{color:#176c51;border-color:#248866;background:#eaf8ed;}
+#equation .proofChar.wrong{background:#fff0df;}
+@media(max-width:600px){#equation.proofPaper{padding:12px;}.proofSentence{gap:1px;}#equation .proofChar,.proofSentence>span{min-width:40px;font-size:32px;}}
+.adventureCards{grid-template-columns:repeat(4,minmax(0,1fr));}
+.proofGate .gateArt{background:linear-gradient(135deg,#ffebdf,#fff7dc);}.miniPaper{position:relative;display:block;background:white;border-radius:8px;width:105px;height:110px;transform:rotate(-6deg);font:42px/90px ClassroomKai,serif;box-shadow:0 6px 12px #78553b20;}.miniPaper>span{position:absolute;left:23px;top:0;color:#c94650;font:75px/90px serif;}.miniPaper>b{position:absolute;right:8px;bottom:-5px;color:#278369;font:34px/40px sans-serif;}
+#worldCard[data-world=proof] .beastImage,#worldCard[data-world=proof] #battleHero{display:none;}
+#worldCard[data-world=proof] .art{height:370px;background:#f4eee3;}
+#worldCard[data-world=proof] .dest{display:none;}
+.proofDesk{position:absolute;inset:20px;background:#fffdf6;border-radius:15px;padding:24px;color:#425655;text-align:center;overflow:auto;}.proofDesk>strong{font-size:25px;}.proofDesk p{font-size:19px;margin:16px 0;}.proofStamps{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;}.proofStamps span{border:2px solid #bd5454;border-radius:50%;width:40px;height:40px;font:bold 27px/36px sans-serif;color:#bd5454;}
+.proofMode #rangeButton{display:none;}
+@media(min-width:491px) and (max-width:960px){.adventureCards{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:490px){.adventureCards{grid-template-columns:1fr;}.miniPaper{width:65px;height:76px;font-size:32px;line-height:64px;}.miniPaper>span{left:10px;font-size:60px;line-height:64px;}}
+.proofProfessional #teacherSettings>.gradeSetup,.proofProfessional #upperMenu,.proofProfessional #firstGradeSubjects{display:none!important;}
+
+.proofReview{border-top:1px solid #d9d7ca;text-align:left;padding:16px 0;margin-top:16px;}.proofReview strong{font-size:20px;color:#176c51;}.proofReview p{font:400 22px/1.6 ClassroomKai,serif;margin:8px 0;}
+
+#equation .proofNoError{font:700 20px/1.5 sans-serif;padding:10px 18px;margin-top:16px;background:#edf7f4;border:2px solid #3a8975;border-radius:12px;color:#20594d;}

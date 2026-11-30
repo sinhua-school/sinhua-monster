@@ -1,0 +1,67 @@
+/* Sinha classroom game: calm surfaces, clear controls, bright rewards. */
+:root{--ink:#203d48;--teal:#126d68;--paper:#fff;--edge:#d6e5e5;--muted:#536b74;}
+body{background:#eff6f8;background-image:radial-gradient(ellipse at 10% 0%,#d9f0e9 0,transparent 46%),radial-gradient(ellipse at 100% 50%,#e9e6f9 0,transparent 48%);background-attachment:fixed;}
+header{background:#ffffffed;border-bottom:1px solid #d7e5e9;box-shadow:0 3px 20px #264a5710;}
+.bar,main{width:min(1200px,calc(100% - 48px));}
+.bar{min-height:80px;}.brand{color:#184f50;letter-spacing:.025em;}
+.brandmark.beastMark{background:#155e59;border:1px solid #0c4c48;border-radius:15px;box-shadow:0 4px 0 #b8d6cf;transform:none;}
+.tool,.mode,.hintBtn,.close{border:1px solid #d3e2e6;background:#fff;border-radius:13px;color:#315660;min-height:46px;box-shadow:0 2px 0 #dbe6e9;}
+.tool:hover,.mode:hover,.hintBtn:hover,.close:hover{background:#edf7f6;border-color:#a0c8c2;}
+main{padding-top:24px;}
+.familyHome>summary,#teacherSettings>summary{color:#315b64;list-style:none;padding:14px 18px;}
+.familyHome>summary::-webkit-details-marker,#teacherSettings>summary::-webkit-details-marker{display:none;}
+.familyHome>summary:after,#teacherSettings>summary:after{content:'＋';float:right;color:#2d7771;}
+.familyHome[open]>summary:after,#teacherSettings[open]>summary:after{content:'−';}
+.familyHome,#teacherSettings{background:#ffffffbf;border:1px solid #d4e3e7;border-radius:16px;padding:0;margin-bottom:12px;}
+.familyHome[open],#teacherSettings[open]{padding:0 18px 18px;border:1px solid #c3dbdb;}
+.familyHome[open]>summary,#teacherSettings[open]>summary{padding-inline:0;}
+main>.gradeSetup{background:#fff;border:1px solid #d4e3e7;border-radius:14px;padding:9px 14px;margin:0 0 12px;gap:16px;}
+.gradeSetup select,.raceSetup select{background:#f1f8f8;border-color:#c5dedd;border-radius:10px;color:#24575c;}
+.quickPracticeNote{font-size:14px;color:#57717c;margin:12px 0 8px;}
+.intro{align-items:center;gap:20px;margin-bottom:22px;}.intro h1{color:#174f54;letter-spacing:.015em;font-size:clamp(30px,3.5vw,44px);}.intro p{color:#546d75;line-height:1.65;max-width:650px;}
+.eyebrow{color:#526e77;letter-spacing:.025em;}.signal{background:#edb45a;border-radius:3px;}
+.mode{max-width:360px;box-shadow:0 3px 0 #d9e7e8;}
+.board{gap:24px;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);}
+.letter,.postcard{border:1px solid #d1e2e5;border-radius:24px;background:#fff;box-shadow:0 8px 28px #254a5710,0 2px 0 #d5e4e8;}
+.letter:before{height:6px;border:0;background:linear-gradient(90deg,#39a497 0%,#7bc8af 72%,#f0bf69 72%);}
+.letter-body{padding:28px;}.number-tag{background:#edf6f5;border:1px solid #d0e6e0;color:#286d66;border-radius:12px;padding:9px 13px;}
+.clock{background:#e9f5f0;border:1px solid #b9dace;color:#18675a;border-radius:13px;padding:8px 14px;box-shadow:0 3px 0 #d0e5dd;}
+.clock.urgent{background:#fff0e8;color:#a84431;border-color:#edc4b3;}
+.answerzone{border-top:1px dashed #cbdcde;}
+.choice{border-radius:18px;box-shadow:0 5px 0 var(--line);border-width:2px;}
+.choice:nth-child(1){--tint:#e8f5ee;--line:#a7cec0;}
+.choice:nth-child(2){--tint:#fff4dc;--line:#e5c68c;}
+.choice:nth-child(3){--tint:#f2ecfa;--line:#c5b5df;}
+.choice.correct{background:#217768;color:#fff;border-color:#185e53;}.choice.wrong{background:#f0f0ed;color:#6b6b64;border-color:#d0d4ce;}
+.comboBar{background:#edf6f5;color:#2d6962;border-radius:13px;padding:12px 14px;min-height:48px;}
+.comboBar.onfire{background:#fff0c9;color:#79521a;border-color:#eac979;}
+.playerEntry input{background:#f7fafb;border:1px solid #cbdde2;border-radius:12px;padding:12px;min-height:50px;}
+.primary{background:#177b70;border:1px solid #0f665c;border-radius:14px;min-height:52px;padding:12px 26px;box-shadow:0 4px 0 #0c554d;font-size:18px;}
+.primary:hover{background:#116b61;}.letterfoot:has(#next:not([hidden])) #next{flex:1;}
+#worldCard[data-world="monster"] .art{background:radial-gradient(ellipse at 50% 95%,#bddad0 0,transparent 55%),linear-gradient(145deg,#e5f4ef,#eef0fb);}
+#worldCard[data-world="monster"] .dest{background:transparent;color:#234e57;padding:20px 22px;text-shadow:none;}
+#worldCard[data-world="monster"] .dest h2,#worldCard[data-world="monster"] .dest span{color:#234e57;}
+#worldCard[data-world="monster"] .beastImage,#battleHero .familyPortrait{border-radius:18px;box-shadow:0 8px 18px #35577718;}
+.heroLabel{background:#ffffffd9;border:1px solid #d5e6df;border-radius:20px;padding:4px 10px;color:#356558;}
+#heroName{background:#ffffffb8;border-radius:8px;padding:3px 12px;}
+.tracker{background:#fff;border-top:1px solid #dce8ea;padding:20px;}
+.hpBar{height:12px;background:#e7eff1;border-radius:20px;}.hpBar span{background:linear-gradient(90deg,#318d7a,#8bc79b);border-radius:20px;}
+.battleMessage{color:#526975;font-size:16px;line-height:1.6;}.companion{background:#f1f7f8;border:1px solid #dfecee;border-radius:16px;}
+.familyChoice{background:#fff;border:1px solid #d5e4e7;border-radius:16px;padding:12px 6px;}.familyChoice[aria-pressed=true]{background:#e6f5ef;border:2px solid #328c78;box-shadow:0 3px 0 #b6d7cb;}
+.familyFooter{color:#58717a;background:transparent;border-top:1px solid #d4e4e8;padding-top:20px;}
+dialog{border:1px solid #cadfe3;border-radius:24px;background:#fff;box-shadow:0 20px 70px #143e4c33;}dialog::backdrop{background:#183c4b99;}
+.rankTable th{color:#607682;font-size:15px;background:#f2f7f8;}.rankTable td{padding:15px 8px;}.rankTable .currentRecord{background:#e9f6f0;}
+@media(max-width:760px){
+ .bar,main{width:calc(100% - 28px);}.bar{min-height:72px;}.tools{gap:6px;}
+ main{padding-top:16px;}.board{display:flex;gap:16px;}.letter-body{padding:22px;}.intro{margin-bottom:16px;}.intro h1{font-size:30px;}
+ .postcard{border-radius:20px;}.tracker{padding:14px;}.mode{max-width:48%;}.familyHome[open],#teacherSettings[open]{padding-inline:14px;}
+}
+@media(max-width:490px){
+ .bar,main{width:calc(100% - 20px);}.brand{font-size:16px;}.tools{gap:4px;}.tool{padding-inline:8px;font-size:14px;}
+ .letter-body{padding:16px;}.intro{gap:10px;}.intro h1{font-size:27px;}.intro p{font-size:16px;}.comboBar{gap:8px;padding:10px;font-size:14px;}
+ .clock{font-size:24px;min-width:100px;}.number-tag{font-size:15px;}.tracker{padding:12px;}
+}
+
+/* Show the original brand mark from the supplied family poster. */
+.sinhuaLogo{display:block;flex:0 0 auto;width:64px;height:64px;border-radius:50%;background-image:url("family-poster.jpeg");background-size:853.333333% 568.888889%;background-position:3.834808% 1.895735%;background-repeat:no-repeat;}
+@media(max-width:600px){.sinhuaLogo{width:52px;height:52px;}}
