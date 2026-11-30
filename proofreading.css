@@ -37,7 +37,7 @@
  body.gameScreen #gameHeading{flex:none;display:block;margin:0 0 5px;padding:0 2px;line-height:20px;}
  body.gameScreen #activeGameName{display:none;}
  body.gameScreen #activeGameScope{display:block;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
- body.gameScreen #gameScreen{flex:1;min-height:0;display:flex;flex-direction:column;gap:8px;}
+ body.gameScreen #gameScreen{flex:1;min-height:0;display:flex;flex-direction:column;align-items:stretch;gap:8px;}
  body.gameScreen #worldCard{order:-1;flex:none;display:grid;grid-template-columns:140px minmax(0,1fr);height:108px;min-height:0;border-radius:13px;}
  body.gameScreen #worldCard .art{height:106px;min-height:0;overflow:hidden;}
  body.gameScreen #worldCard .dest{top:3px;left:4px;right:4px;padding:0;text-align:center;}
@@ -67,7 +67,7 @@
  body.gameScreen .proofStamps span{width:22px;height:22px;font-size:14px;line-height:18px;}
  body.gameScreen .proofReview{padding-top:4px;margin-top:4px;}
  body.gameScreen .proofReview strong,body.gameScreen .proofReview p{font-size:14px;}
- body.gameScreen #gameScreen .letter{flex:1;min-height:0;overflow:auto;border-radius:14px;display:flex;flex-direction:column;}
+ body.gameScreen #gameScreen .letter{flex:1;min-width:0;min-height:0;overflow:auto;border-radius:14px;display:flex;flex-direction:column;}
  body.gameScreen .letter:before{flex:none;height:4px;}
  body.gameScreen .letter-body{flex:1;min-height:0;padding:10px;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto minmax(80px,1fr) auto auto auto;column-gap:6px;}
  body.gameScreen .letterhead{grid-area:1 / 1 / 2 / -1;min-height:34px;}
@@ -115,16 +115,20 @@
  body.gameScreen #worldCard .tracker{padding:12px;gap:8px;}
  body.gameScreen #worldCard .hpLine,body.gameScreen #worldCard .trackheading strong,body.gameScreen #worldCard .trackheading>span{font-size:16px;}
  body.gameScreen .towerScene{--tile:12px;}
- body.gameScreen .letter-body{padding:16px;}
+ body.gameScreen .letter-body{padding:16px;grid-template-rows:auto auto minmax(64px,3fr) minmax(min-content,2fr) auto auto;}
+ body.gameScreen .letter-body:has(#choices:empty){grid-template-rows:auto auto minmax(64px,1fr) auto auto auto;}
+ body.gameScreen .answerzone{display:flex;flex-direction:column;min-height:0;padding-top:10px;}
+ body.gameScreen #choices{flex:1;gap:12px;align-items:stretch;}
+ body.gameScreen #choices:empty{flex:none;}
  body.gameScreen .number-tag{font-size:17px;}
  body.gameScreen .clock{font-size:24px;min-width:110px;}
  body.gameScreen #equation.chapterQuestion,body.gameScreen #equation.zhQuestion{font-size:30px;}
  body.gameScreen #equation.wordQuestion,body.gameScreen #equation.wordPair{font-size:40px;}
  body.gameScreen #equation .proofChar,body.gameScreen .proofSentence>span{font-size:32px;min-width:44px;}
  body.gameScreen .prompt{font-size:20px;}
- body.gameScreen #choices .choice{min-height:62px;font-size:36px;}
- body.gameScreen #choices.zhChoices .choice,body.gameScreen #choices.zhChoices .choice:has(.wordRuby),body.gameScreen #choices.zhChoices.wordPairChoices .choice{min-height:64px;font-size:34px;}
- body.gameScreen #choices.formulaChoices .choice,body.gameScreen #choices.wideAnswerRows .choice{font-size:28px;}
+ body.gameScreen #choices .choice{min-height:80px;font-size:clamp(36px,4vw,46px);}
+ body.gameScreen #choices.zhChoices .choice,body.gameScreen #choices.zhChoices .choice:has(.wordRuby),body.gameScreen #choices.zhChoices.wordPairChoices .choice{min-height:80px;font-size:clamp(34px,3.8vw,42px);}
+ body.gameScreen #choices.formulaChoices .choice,body.gameScreen #choices.wideAnswerRows .choice{font-size:28px;min-height:56px;}
  body.gameScreen #comboBar{font-size:15px;}
  body.gameScreen #comboBar strong{font-size:18px;}
  body.gameScreen .hintBtn{font-size:16px;}
