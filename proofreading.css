@@ -23,3 +23,92 @@
 .proofReview{border-top:1px solid #d9d7ca;text-align:left;padding:16px 0;margin-top:16px;}.proofReview strong{font-size:20px;color:#176c51;}.proofReview p{font:400 22px/1.6 ClassroomKai,serif;margin:8px 0;}
 
 #equation .proofNoError{font:700 20px/1.5 sans-serif;padding:10px 18px;margin-top:16px;background:#edf7f4;border:2px solid #3a8975;border-radius:12px;color:#20594d;}
+
+/* Phone play layout: keep answers visible while long questions scroll independently. */
+@media (max-width:760px), (max-width:1000px) and (max-height:520px) {
+ body.gameScreen{height:100vh;height:100dvh;min-height:0;display:flex;flex-direction:column;}
+ body.gameScreen header{flex:none;}
+ body.gameScreen .bar{min-height:54px;height:auto;padding:4px 0;flex-wrap:nowrap;gap:6px;width:calc(100% - 16px);}
+ body.gameScreen .brand{font-size:0;gap:0;flex-shrink:0;}
+ body.gameScreen .sinhuaLogo{width:40px;height:40px;}
+ body.gameScreen .tools{flex-wrap:nowrap;gap:5px;}
+ body.gameScreen .tool{min-height:44px;font-size:14px;padding:0 8px;}
+ body.gameScreen main{flex:1;min-height:0;width:calc(100% - 16px);padding:4px 0 max(6px,env(safe-area-inset-bottom));display:flex;flex-direction:column;}
+ body.gameScreen #gameHeading{flex:none;display:block;margin:0 0 5px;padding:0 2px;line-height:20px;}
+ body.gameScreen #activeGameName{display:none;}
+ body.gameScreen #activeGameScope{display:block;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+ body.gameScreen #gameScreen{flex:1;min-height:0;display:flex;flex-direction:column;gap:8px;}
+ body.gameScreen #worldCard{order:-1;flex:none;display:grid;grid-template-columns:140px minmax(0,1fr);height:108px;min-height:0;border-radius:13px;}
+ body.gameScreen #worldCard .art{height:106px;min-height:0;overflow:hidden;}
+ body.gameScreen #worldCard .dest{top:3px;left:4px;right:4px;padding:0;text-align:center;}
+ body.gameScreen #worldCard .dest span{display:none;}
+ body.gameScreen #worldCard .dest h2{font-size:13px;letter-spacing:0;line-height:18px;margin:0;}
+ body.gameScreen #battleHero{left:7px;bottom:0;top:auto;width:58px;gap:0;}
+ body.gameScreen #battleHero .familyPortrait{width:58px;max-width:none;height:77px;}
+ body.gameScreen #battleHero .heroLabel,body.gameScreen #heroName{display:none;}
+ body.gameScreen #worldCard[data-world=monster] .beastImage{left:auto;right:7px;bottom:0;top:auto;width:58px;height:77px;max-width:none;}
+ body.gameScreen #attackSpark{font-size:20px;left:44%;top:45%;}
+ body.gameScreen #worldCard .tracker{min-width:0;padding:8px;display:flex;justify-content:center;gap:5px;border:0;}
+ body.gameScreen #worldCard .hpLine{font-size:14px;margin:0;}
+ body.gameScreen #worldCard .hpBar{height:7px;margin:0;}
+ body.gameScreen #worldCard .trackheading{flex-wrap:wrap;gap:3px;}
+ body.gameScreen #worldCard .trackheading strong,body.gameScreen #worldCard .trackheading>span{font-size:13px;}
+ body.gameScreen #battleMessage,body.gameScreen #companion{display:none;}
+ body.gameScreen .towerScene{--tile:8px;}
+ body.gameScreen .towerScene .risingStack{bottom:12px;}
+ body.gameScreen .stackGround{height:12px;}
+ body.gameScreen .shapePiece i{font-size:6px;border-radius:2px;border-bottom-width:1px;}
+ body.gameScreen .photoScene .cover{font-size:14px;}
+ body.gameScreen #worldCard[data-world=photo] .dest{display:none;}
+ body.gameScreen .proofDesk{inset:4px;padding:5px;}
+ body.gameScreen .proofDesk>strong{font-size:16px;}
+ body.gameScreen .proofDesk p{font-size:13px;margin:4px 0;}
+ body.gameScreen .proofStamps{gap:3px;}
+ body.gameScreen .proofStamps span{width:22px;height:22px;font-size:14px;line-height:18px;}
+ body.gameScreen .proofReview{padding-top:4px;margin-top:4px;}
+ body.gameScreen .proofReview strong,body.gameScreen .proofReview p{font-size:14px;}
+ body.gameScreen #gameScreen .letter{flex:1;min-height:0;overflow:auto;border-radius:14px;display:flex;flex-direction:column;}
+ body.gameScreen .letter:before{flex:none;height:4px;}
+ body.gameScreen .letter-body{flex:1;min-height:0;padding:10px;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto minmax(80px,1fr) auto auto auto;column-gap:6px;}
+ body.gameScreen .letterhead{grid-area:1 / 1 / 2 / -1;min-height:34px;}
+ body.gameScreen .number-tag{font-size:14px;padding:5px 8px;}
+ body.gameScreen .clock{font-size:20px;min-width:88px;padding:4px 8px;}
+ body.gameScreen #mathNote{grid-area:2 / 1 / 3 / -1;font-size:14px;margin:3px 0;}
+ body.gameScreen #equation{grid-area:3 / 1 / 4 / -1;min-height:0;max-height:none;overflow:auto;overscroll-behavior:contain;margin:6px 0;padding:4px;font-size:48px;align-content:safe center;}
+ body.gameScreen #equation.chapterQuestion,body.gameScreen #equation.zhQuestion{font-size:24px;line-height:1.55;}
+ body.gameScreen #equation.wordQuestion,body.gameScreen #equation.wordPair{font-size:30px;line-height:1.8;}
+ body.gameScreen #equation.proofPaper{padding:8px;font-size:24px;}
+ body.gameScreen .proofLabel{font-size:14px;margin-bottom:6px;}
+ body.gameScreen #equation .proofChar,body.gameScreen .proofSentence>span{font-size:28px;min-width:38px;}
+ body.gameScreen .answerzone{grid-area:4 / 1 / 5 / -1;padding-top:6px;}
+ body.gameScreen .prompt{min-height:0;font-size:16px;line-height:1.4;margin:0 0 6px;}
+ body.gameScreen #choices{gap:7px;}
+ body.gameScreen #choices .choice{min-height:52px;padding:5px 8px;font-size:32px;line-height:1.35;}
+ body.gameScreen #choices.zhChoices .choice,body.gameScreen #choices.zhChoices .choice:has(.wordRuby),body.gameScreen #choices.zhChoices.wordPairChoices .choice{min-height:54px;font-size:28px;padding:5px 8px;line-height:1.5;}
+ body.gameScreen #choices.zhChoices .soundOnly .wordPhonetic{font-size:28px;}
+ body.gameScreen #choices.formulaChoices .choice,body.gameScreen #choices.wideAnswerRows .choice{font-size:24px;min-height:48px;}
+ body.gameScreen #comboBar{grid-area:5 / 1 / 6 / 2;margin:8px 0 0;padding:5px 8px;gap:3px;flex-wrap:wrap;justify-content:flex-start;font-size:13px;}
+ body.gameScreen #comboBar strong{font-size:16px;margin-right:4px;}
+ body.gameScreen #comboBar>span:last-child{display:none;}
+ body.gameScreen .letterfoot{grid-area:5 / 2 / 6 / 3;margin:8px 0 0;min-height:44px;}
+ body.gameScreen .hintBtn{min-height:44px;font-size:14px;padding:0 8px;gap:3px;}
+ body.gameScreen #hintButton:has(.wordRuby){font-size:20px;padding:4px 7px;}
+ body.gameScreen #hintText:has(.wordRuby){font-size:24px;line-height:1.65;}
+ body.gameScreen #hint{grid-area:6 / 1 / 7 / -1;max-height:25dvh;overflow:auto;margin-top:6px;padding:8px;}
+ body.gameScreen #strokeSteps{margin:4px 0;gap:4px;}
+ body.gameScreen #strokeSteps button{min-height:44px;font-size:16px;padding:4px 8px;}
+}
+@media (min-width:560px) and (max-width:1000px) and (max-height:520px) {
+ body.gameScreen #gameScreen{display:grid;grid-template-columns:minmax(0,1fr) 160px;align-items:stretch;}
+ body.gameScreen #gameScreen .letter{grid-column:1;grid-row:1;}
+ body.gameScreen #worldCard{grid-column:2;grid-row:1;display:flex;flex-direction:column;height:100%;}
+ body.gameScreen #worldCard .art{flex:1;min-height:106px;}
+ body.gameScreen #worldCard .tracker{flex:none;}
+ body.gameScreen #battleHero,body.gameScreen #worldCard[data-world=monster] .beastImage{bottom:15%;}
+ body.gameScreen .letter-body{padding:6px;grid-template-rows:auto auto minmax(45px,1fr) auto auto auto;}
+ body.gameScreen #equation{font-size:32px;margin:3px 0;}
+ body.gameScreen #choices,body.gameScreen #choices.zhChoices:has(.wordRuby){grid-template-columns:repeat(3,minmax(0,1fr));}
+ body.gameScreen #choices.wordPairChoices{grid-template-columns:repeat(2,minmax(0,1fr));}
+ body.gameScreen #choices .choice{min-height:44px;font-size:24px;}
+ body.gameScreen #choices.formulaChoices .choice,body.gameScreen #choices.wideAnswerRows .choice{font-size:20px;}
+}
