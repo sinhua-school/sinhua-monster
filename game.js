@@ -713,7 +713,7 @@ function showResults() {
   }
   mainAction("查看排行榜",showLeaderboard);
   mainAction("再挑戰一次",() => { $("dialog").close(); newRound(mode); });
-  if(window.Adventure) Adventure.results({completed,bestCombo,elapsed:target?secondsText(elapsedTenths):null});
+  if(window.Adventure) Adventure.results({completed,independent,bestCombo,mistakes,target,duration,world,reviewMode,elapsed:target?secondsText(elapsedTenths):null});
 }
 function showLeaderboard() {
   modal("ranking","排行榜","star");

@@ -40,3 +40,21 @@ body:not(.gameScreen) .intro{margin:16px 0;}.familyFooter{margin-top:16px;paddin
 .setupProgress{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 24px;font-size:16px;color:#657e81;}.setupProgress span{padding:9px 15px;border-radius:99px;background:#eaf0f0;}.setupProgress [aria-current="step"]{background:#246b61;color:white;font-weight:700;}
 .setupHeading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px;}.setupHeading p{margin:0 0 6px;color:#39766c;font-size:17px;font-weight:700;}.setupHeading h1{margin:0;font-size:clamp(25px,3vw,34px);color:#214d51;}.setupHeading h1:focus{outline:none;}
 @media(max-width:600px){.setupProgress{gap:6px;font-size:14px;}.setupProgress span{padding:8px 10px;}.setupHeading{align-items:flex-start;}.setupHeading .tool{white-space:nowrap;} }
+
+/* In-place award reveal keeps the result actions close to the score. */
+#dialog[data-kind="finish"]{width:min(520px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;}
+.resultHero{gap:12px;padding:14px;border:1px solid #cadfdc;}
+.resultHero .familyPortrait{width:78px;height:104px;flex-shrink:0;}
+.resultAwardCopy{min-width:0;flex:1;}
+.resultRank{display:inline-block;padding:4px 10px;border-radius:99px;background:#ffffffca;color:#375e67;font-size:14px;font-weight:800;}
+.resultHero .resultTitle{display:block;font-size:clamp(22px,4vw,28px);line-height:1.35;margin:8px 0 0;overflow-wrap:anywhere;text-wrap:balance;}
+#dialog .resultDeclaration{font-size:15px;line-height:1.5;margin:7px 0 0;color:#355564;}
+.resultHero[data-tier="3"]{background:linear-gradient(135deg,#e1efff,#eae4ff);border-color:#b6b6e0;}
+.resultHero[data-tier="4"]{background:linear-gradient(135deg,#fff0c9,#e5f6f0);border-color:#d6bd6a;}
+.resultHero[data-tier="5"],.resultHero[data-tier="6"]{background:radial-gradient(ellipse at top right,#533a79,transparent 70%),linear-gradient(135deg,#172e45,#251d43);border-color:#cfae5e;}
+.resultHero[data-tier="5"] .resultTitle,.resultHero[data-tier="6"] .resultTitle{color:#ffe394;text-shadow:0 2px 8px #0006;}
+#dialog .resultHero[data-tier="5"] .resultDeclaration,#dialog .resultHero[data-tier="6"] .resultDeclaration{color:#f2ecff;}
+#dialog .awardReason,#dialog .awardRule{font-size:15px;line-height:1.6;}
+@media(prefers-reduced-motion:no-preference){.resultAwardCopy{animation:awardReveal .45s ease-out both;}}
+@keyframes awardReveal{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:490px),(max-height:650px){#dialog[data-kind="finish"] .dialoginner{padding:16px;}#dialog[data-kind="finish"] h2{font-size:24px;margin:8px 0;}.resultHero .familyPortrait{width:60px;height:80px;}.resultHero{padding:10px;gap:9px;}.resultScores{margin:12px 0;}.resultScores>div{padding:10px 4px;}.resultDetails{margin-top:12px;padding-top:4px;}}

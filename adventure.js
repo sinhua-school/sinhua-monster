@@ -1,4 +1,30 @@
 "use strict";
+// Pure award rules: completed questions are not the same as independent correct answers.
+function adventureTitle(stats){
+ const completed=Math.max(0,Number(stats.completed)||0);
+ const independent=Math.min(completed,Math.max(0,Number(stats.independent)||0));
+ const combo=Math.min(independent,Math.max(0,Number(stats.bestCombo)||0));
+ const mistakes=Math.max(0,Number(stats.mistakes)||0);
+ const rate=completed?independent/completed:0;
+ const goal=Math.max(5,stats.target||Math.ceil((stats.duration||60)/6));
+ const perfect=completed>=5&&independent===completed&&mistakes===0;
+ let tier=completed?1:0;
+ if(independent>=3&&rate>=.6)tier=2;
+ if(independent>=5&&rate>=.8&&combo>=3)tier=3;
+ if(independent>=5&&rate>=.95&&combo>=5)tier=4;
+ if(perfect&&combo>=5)tier=5;
+ if(perfect&&completed>=goal&&combo>=Math.min(goal,10))tier=6;
+ const titles={
+  monster:['練習小勇士','挑戰小勇士','打怪小能手','連擊高手','怪獸剋星','超級戰神','無敵戰神'],
+  tower:['練習小工匠','積木小幫手','堆高小能手','蓋塔高手','天空建築師','超級蓋塔王','積木世界之王'],
+  photo:['偵探實習生','尋寶小偵探','找圖小能手','眼力高手','照片破解王','超級大偵探','神眼偵探王'],
+  proof:['練習小老師','紅筆小幫手','抓錯小能手','改錯高手','錯字剋星','超級小老師','抓錯字之王']
+ };
+ const declarations=['先看清楚題目，下一局再出發！','第一步完成，我的冒險開始了！','答題力量上升，繼續挑戰！','連續答對，誰能擋住我！','答題絕招，準備出擊！','全對出招，超級力量登場！','全對加連擊，這一局我最威！'];
+ return {tier,rank:['暖身中','1 星','2 星','3 星','4 星','5 星','6 星'][tier],title:(titles[stats.world]||titles.monster)[tier],declaration:declarations[tier],rate,goal,
+  reason:'自己一次答對 '+independent+'／'+completed+' 題・最高連擊 '+combo+'・答錯 '+mistakes+' 次',
+  rule:'最高階：完成至少 '+goal+' 題，每題不看提示、一次答對，零答錯，最高連擊達 '+Math.min(goal,10)+'。'+(stats.target?'':'限時局每 6 秒設定 1 題門檻，至少 5 題。')+' 稱號只代表本局冒險表現，不影響排行榜。'};
+}
 window.Adventure=(()=>{
  const el=id=>document.getElementById(id);
  el("launchGame").onclick=()=>{if(phase!=="ready")newRound(mode);start();};
@@ -35,7 +61,15 @@ window.Adventure=(()=>{
   children.forEach(n=>{if(n!==again)details.append(n);});
   const hero=document.createElement('div');hero.className='resultHero';
   const portrait=el('heroPortrait').cloneNode(true);portrait.removeAttribute('id');hero.append(portrait);
-  const message=document.createElement('strong');message.textContent=stats.completed?'挑戰完成！':'暖身完成，再試一次！';hero.append(message);
+  const award=adventureTitle(stats);hero.dataset.tier=award.tier;
+  const copy=document.createElement('div');copy.className='resultAwardCopy';
+  const rank=document.createElement('span');rank.className='resultRank';rank.textContent=(stats.reviewMode?'複習稱號':'本局稱號')+' · '+award.rank;
+  const message=document.createElement('strong');message.className='resultTitle';message.textContent=award.title;
+  const declaration=document.createElement('p');declaration.className='resultDeclaration';declaration.textContent=award.declaration;
+  copy.append(rank,message,declaration);hero.append(copy);
+  const reason=document.createElement('p');reason.className='awardReason';reason.textContent=award.reason;
+  const rule=document.createElement('p');rule.className='awardRule';rule.textContent=award.rule;
+  details.insertBefore(rule,summary.nextSibling);details.insertBefore(reason,rule);
   const score=document.createElement('div');score.className='resultScores';
   for(const [label,value] of [['答對題數',stats.completed],['最高連擊',stats.bestCombo],...(stats.elapsed?[['完成時間',stats.elapsed]]:[])]){const box=document.createElement('div'),n=document.createElement('strong'),l=document.createElement('span');n.textContent=value;l.textContent=label;box.append(n,l);score.append(box);}
   const actions=document.createElement('div');actions.className='resultActions';again.textContent='再玩一次';again.onclick=()=>{el('dialog').close();newRound(mode);start();};actions.append(again);
