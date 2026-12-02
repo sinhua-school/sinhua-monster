@@ -48,3 +48,11 @@ body.gameScreen #equation.idiomQuestion{flex-wrap:nowrap!important;align-content
 /* Shared rebus mode: exact text diagrams replace story illustrations. */
 .rebusCard{background:none!important;border-radius:18px;overflow:visible}.idiomGateArt{background:#fffce7;display:grid;grid-template-columns:1fr 1fr;align-items:center;justify-items:center;font:700 36px ClassroomKai,serif;color:#183e40}.idiomGateArt::before{content:'五';align-self:start}.idiomGateArt::after{content:'十';align-self:end}.idiomRubyOption{display:flex;align-items:center;gap:8px;font-size:16px;padding:10px 0}.idiomRubyOption input{width:22px;height:22px;accent-color:#237363}.idiomReading #idiomReview p{font-size:20px;line-height:1.5;margin:6px 0}.idiomReading #idiomReview p:first-of-type{color:#8b5a20;border-bottom:1px dashed #bdd6c8;padding-bottom:8px}
 @media(max-width:490px){.idiomGateArt{font-size:24px}.idiomReading #idiomReview p{font-size:18px}}
+
+/* Fit the entire rebus inside the available question row, including its caption. */
+body.gameScreen #equation.idiomQuestion{display:grid!important;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;justify-items:center;align-items:center;align-content:stretch!important;min-height:0!important;gap:4px;margin:4px 0;overflow:hidden}
+body.gameScreen #equation.idiomQuestion .rebusCard{display:block;width:100%!important;height:100%!important;max-width:300px!important;max-height:300px!important;min-width:0;min-height:0;aspect-ratio:auto;flex:none;box-shadow:none;overflow:hidden;grid-column:1;grid-row:1}
+body.gameScreen #equation.idiomQuestion .idiomSource{grid-column:1;grid-row:2;margin:0;line-height:20px}
+body.gameScreen.idiomMode #choices{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important}
+body.gameScreen.idiomMode #choices.wideAnswerRows{grid-template-columns:1fr!important}
+@media(max-width:600px){body.gameScreen.idiomMode #choices{grid-template-columns:1fr!important;gap:5px!important}body.gameScreen.idiomMode #choices .choice{font-size:26px!important;min-height:45px!important;padding:4px 8px!important;line-height:1.4!important}}
