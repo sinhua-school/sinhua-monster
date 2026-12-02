@@ -1,0 +1,41 @@
+'use strict';
+// Exact typographic puzzles: SVG keeps every count, position and symbol deterministic.
+const RebusCards=(()=>{
+ const ns='http://www.w3.org/2000/svg';let serial=0;
+ function create(kind,clue){
+  const svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 320 320');svg.setAttribute('role','img');svg.setAttribute('aria-label',clue);svg.classList.add('idiomPicture','rebusCard');
+  function el(tag,attrs){const n=document.createElementNS(ns,tag);for(const [k,v]of Object.entries(attrs))n.setAttribute(k,String(v));svg.append(n);return n;}
+  function text(value,x,y,size=64,attrs={}){const n=el('text',{x,y,'font-size':size,'text-anchor':'middle','dominant-baseline':'central',fill:'#183e40','font-family':'ClassroomKai, DFKai-SB, BiauKai, serif',...attrs});n.textContent=value;return n;}
+  function line(x1,y1,x2,y2,attrs={}){return el('line',{x1,y1,x2,y2,stroke:'#183e40','stroke-width':6,'stroke-linecap':'round',...attrs});}
+  function rect(x,y,width,height,attrs={}){return el('rect',{x,y,width,height,fill:'none',stroke:'#183e40','stroke-width':4,...attrs});}
+  rect(3,3,314,314,{rx:18,fill:'#fffce7',stroke:'#e5d89c','stroke-width':2});
+  switch(kind){
+   case 1:text('五',95,110,88);text('十',230,218,88);break;
+   case 2:el('circle',{cx:112,cy:160,r:61,fill:'none',stroke:'#183e40','stroke-width':7});el('circle',{cx:245,cy:160,r:19,fill:'#183e40'});break;
+   case 3:text('口',100,100,76);text('心',100,220,76);line(211,93,228,110);line(228,110,264,69);line(214,197,256,239);line(256,197,214,239);break;
+   case 4:for(let i=0;i<9;i++)text(i===8?'舉':'此',72+i%3*88,70+Math.floor(i/3)*88,60);break;
+   case 5:text('七',160,90,88);text('八',160,230,88);line(60,160,260,160,{'stroke-width':2,stroke:'#bfcca5','stroke-dasharray':'6 8'});break;
+   case 6:for(let i=0;i<5;i++)line(65,65+i*47,i<3?255:155,65+i*47,{'stroke-width':10});break;
+   case 7:text('心',100,160,76);text('意',222,160,76);break;
+   case 8:for(let i=0;i<3;i++)text('心',65+i*95,105,66);for(let i=0;i<2;i++)text('意',110+i*105,225,66);break;
+   case 9:text('面',100,95,75);text('面',225,95,75);for(let i=0;i<3;i++)text('刀',65+i*95,220,66);break;
+   case 10:text('同',125,165,165);text('異',257,215,38);break;
+   case 11:text('曲',95,95,76,{'font-weight':900});text('曲',225,95,76,{'font-family':'sans-serif','font-weight':300});text('工',95,225,80);text('工',225,225,80);break;
+   case 12:el('path',{d:'M115 55 Q20 160 115 265 M205 55 Q300 160 205 265',fill:'none',stroke:'#183e40','stroke-width':8});el('path',{d:'M115 55 L145 160 L115 265 M205 55 L175 160 L205 265',fill:'none',stroke:'#183e40','stroke-width':3});break;
+   case 13:for(let i=0;i<10;i++){const a=(i*36-90)*Math.PI/180;text('說',160+111*Math.cos(a),160+111*Math.sin(a),42)}break;
+   case 14:for(let i=0;i<=3;i++){line(40+i*80,40,40+i*80,280,{'stroke-width':2,stroke:'#c7c8a8'});line(40,40+i*80,280,40+i*80,{'stroke-width':2,stroke:'#c7c8a8'})}text('正',160,160,65);text('懷',160,240,65);break;
+   case 15:text('一',160,75,100);text('3',160,220,110,{transform:'rotate(180 160 220)','font-family':'sans-serif'});break;
+   case 16:text('木',165,168,240);text('三',145,155,42,{fill:'#bf3e2c',stroke:'#fffce7','stroke-width':6,'paint-order':'stroke fill'});break;
+   case 17:for(let i=0;i<3;i++)text('言',65+i*95,100,65);for(let i=0;i<2;i++)text('語',110+i*105,225,65);break;
+   case 18:line(65,120,255,190);el('path',{d:'M160 160 L125 260 L195 260 Z',fill:'#c7d9ca',stroke:'#183e40','stroke-width':3});line(65,120,65,90,{'stroke-width':2});line(255,190,255,225,{'stroke-width':2});text('德',65,62,62);text('望',255,260,62);break;
+   case 19:text('無',160,160,230);rect(110,113,100,94,{fill:'#fffce7',stroke:'none',rx:9});text('有',160,160,72,{fill:'#bf3e2c'});break;
+   case 20:rect(35,70,155,180,{rx:8});text('應',113,160,85);text('合',254,160,72);break;
+   case 21:rect(55,35,210,250,{fill:'#f2edcc'});text('山',160,155,95);el('path',{d:'M55 35 L100 70 L100 250 L55 285 Z M265 35 L220 70 L220 250 L265 285 Z',fill:'#d0e1ca',stroke:'#183e40','stroke-width':4});break;
+   case 22:rect(85,35,150,250,{'stroke-width':10});line(85,118,235,118,{'stroke-width':8});line(85,202,235,202,{'stroke-width':8});break;
+   case 23:{const id='rebus-half-'+serial++;const defs=el('defs',{});const clip=document.createElementNS(ns,'clipPath');clip.id=id;const a=document.createElementNS(ns,'rect');for(const [k,v]of Object.entries({x:35,y:70,width:250,height:120}))a.setAttribute(k,v);clip.append(a);defs.append(clip);text('信',95,160,120,{'clip-path':'url(#'+id+')'});text('疑',228,160,120,{'clip-path':'url(#'+id+')'});line(35,190,285,190,{stroke:'#c7c8a8','stroke-width':2,'stroke-dasharray':'5 7'});break;}
+   case 24:for(let i=0;i<4;i++)text('大',92+i%2*136,92+Math.floor(i/2)*136,115,{fill:'#fffce7',stroke:'#183e40','stroke-width':2});break;
+  }
+  return svg;
+ }
+ return {create};
+})();

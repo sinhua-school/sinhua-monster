@@ -45,7 +45,7 @@ const Proofreading=(()=>{
   const on=world==='proof';document.body.classList.toggle('proofMode',on);$('proofLevelBox').hidden=!on;
   const pro=on&&mode==='proof-pro';document.body.classList.toggle('proofProfessional',pro);
   if(pro){$('scope').textContent='專業模式・語境校對';$('lessonSummary').textContent='80題校對任務：單錯字32題、無錯句32題、雙錯字16題。請找出全部錯字；整題完成才計分。';}
-  const first=$('gradeSelect').querySelector('option[value="g1"]');if(first)first.disabled=world==='idiom';
+  const first=$('gradeSelect').querySelector('option[value="g1"]');if(first)first.disabled=false;
   $('upperSubject').disabled=on||phase==='playing';
   if(on){
    $('upperSubject').disabled=true;$('zhType').disabled=true;$('rangeButton').disabled=true;

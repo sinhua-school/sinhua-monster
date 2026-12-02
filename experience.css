@@ -45,3 +45,6 @@ body.gameScreen #equation.idiomQuestion{flex-wrap:nowrap!important;align-content
  body.gameScreen.idiomMode #idiomReview{grid-area:2/2/3/3!important;margin:0;padding:5px 10px}
  body.gameScreen.idiomMode #idiomReview p{font-size:17px!important;margin:2px 0}
 }
+/* Shared rebus mode: exact text diagrams replace story illustrations. */
+.rebusCard{background:none!important;border-radius:18px;overflow:visible}.idiomGateArt{background:#fffce7;display:grid;grid-template-columns:1fr 1fr;align-items:center;justify-items:center;font:700 36px ClassroomKai,serif;color:#183e40}.idiomGateArt::before{content:'五';align-self:start}.idiomGateArt::after{content:'十';align-self:end}.idiomRubyOption{display:flex;align-items:center;gap:8px;font-size:16px;padding:10px 0}.idiomRubyOption input{width:22px;height:22px;accent-color:#237363}.idiomReading #idiomReview p{font-size:20px;line-height:1.5;margin:6px 0}.idiomReading #idiomReview p:first-of-type{color:#8b5a20;border-bottom:1px dashed #bdd6c8;padding-bottom:8px}
+@media(max-width:490px){.idiomGateArt{font-size:24px}.idiomReading #idiomReview p{font-size:18px}}

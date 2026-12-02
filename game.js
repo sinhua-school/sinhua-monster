@@ -196,6 +196,7 @@ function setOptions(id, entries, selected) {
   select.value = selected;
 }
 function syncSubjects(grade) {
+  $('gradeSelect').parentElement.hidden=world==='idiom';
   const legacy=grade==='g1'&&!Mandarin.modes[mode]&&!ChapterMath.units[mode];
   for(const o of $('upperSubject').options)o.hidden=(['science','social'].includes(o.value)&&Number(grade.slice(1))<3)||(o.value==='legacy'&&grade!=='g1');
   $('firstGradeSubjects').hidden=!legacy||world==='idiom';
@@ -231,7 +232,7 @@ function syncSubjects(grade) {
 }
 function newRound(selectedMode) {
   if(world==='idiom'){selectedMode=Idioms.resolve(selectedMode);if(target)target=Math.min(target,Idioms.rows(selectedMode).length);}
-  else {if(Idioms.modes[selectedMode])selectedMode=LowerCurriculum.firstMath(Idioms.modes[selectedMode].grade);if(target&&target<5)target=5;}
+  else {if(Idioms.modes[selectedMode])selectedMode=LowerCurriculum.firstMath($('gradeSelect').value||'g1');if(target&&target<5)target=5;}
   selectedMode=Proofreading.modeFor(selectedMode);
   if(!selectedMode||!labels[selectedMode])selectedMode='mixed';
   idiomReading=false;idiomPauseWall=0;document.body.classList.remove('idiomReading');$('idiomReview').hidden=true;
@@ -247,8 +248,8 @@ function newRound(selectedMode) {
   independent = 0;
   combo = 0; bestCombo = 0; mistakes = 0; result = null; saved = false; saveError = "";
   phase = "ready";
-  const grade = mode==="proof-pro"?"g4":(Idioms.modes[mode] || Mandarin.modes[mode] || TermSubjects.units[mode] || Object.hasOwn(ChapterMath.labels,mode)) ? mode.slice(0,2) : "g1";
-  lastGradeMode[grade] = mode;
+  const grade = world==="idiom" ? ($("gradeSelect").value||"g1") : mode==="proof-pro"?"g4":(Idioms.modes[mode] || Mandarin.modes[mode] || TermSubjects.units[mode] || Object.hasOwn(ChapterMath.labels,mode)) ? mode.slice(0,2) : "g1";
+  if(world!=="idiom")lastGradeMode[grade] = mode;
   syncSubjects(grade);
   $("zhLesson").disabled=!!activeRange(mode);
   $("zhType").disabled=!!activeRange(mode);
@@ -587,7 +588,7 @@ function showModes() {
     }
   }
   const subject = chineseSubject(mode);
-  if(TermSubjects.units[mode]||mode==="proof-pro"){const note=document.createElement("p");note.textContent=labels[mode];$("dialogBody").append(note);
+  if(Idioms.modes[mode]||TermSubjects.units[mode]||mode==="proof-pro"){const note=document.createElement("p");note.textContent=labels[mode];$("dialogBody").append(note);
   } else if (Mandarin.modes[mode]) {
     const note=document.createElement("p");note.textContent=labels[mode]+"・"+Mandarin.modes[mode].lesson.title;
     $("dialogBody").appendChild(note);
@@ -812,7 +813,8 @@ $("rangeButton").onclick = showRanges;
 $("termEdition").onchange=()=>newRound($("termEdition").value+"mix");
 $("termUnit").onchange=()=>newRound($("termUnit").value);
 $("proofLevel").onchange=()=>newRound(mode);
-$("idiomEdition").onchange=()=>newRound($("idiomEdition").value+"-all");
+$("idiomRuby").onchange=()=>{try{localStorage.setItem("sinhua-idiom-ruby",$("idiomRuby").checked?"on":"off");}catch{}};
+try{$("idiomRuby").checked=localStorage.getItem("sinhua-idiom-ruby")!=="off";}catch{}
 $("idiomLesson").onchange=()=>newRound($("idiomLesson").value);
 $("hintButton").onclick = () => setHint($("hint").hidden && $("strokeSteps").hidden);
 $("next").onclick = () => {
