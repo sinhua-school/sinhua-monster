@@ -2,13 +2,26 @@
 // Exact typographic puzzles: SVG keeps every count, position and symbol deterministic.
 const RebusCards=(()=>{
  const ns='http://www.w3.org/2000/svg';let serial=0;
- function create(kind,clue){
+ function create(kind,clue,diagram){
   const svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 320 320');svg.setAttribute('role','img');svg.setAttribute('aria-label',clue);svg.classList.add('idiomPicture','rebusCard');
   function el(tag,attrs){const n=document.createElementNS(ns,tag);for(const [k,v]of Object.entries(attrs))n.setAttribute(k,String(v));svg.append(n);return n;}
   function text(value,x,y,size=64,attrs={}){const n=el('text',{x,y,'font-size':size,'text-anchor':'middle','dominant-baseline':'central',fill:'#183e40','font-family':'ClassroomKai, DFKai-SB, BiauKai, serif',...attrs});n.textContent=value;return n;}
   function line(x1,y1,x2,y2,attrs={}){return el('line',{x1,y1,x2,y2,stroke:'#183e40','stroke-width':6,'stroke-linecap':'round',...attrs});}
   function rect(x,y,width,height,attrs={}){return el('rect',{x,y,width,height,fill:'none',stroke:'#183e40','stroke-width':4,...attrs});}
   rect(3,3,314,314,{rx:18,fill:'#fffce7',stroke:'#e5d89c','stroke-width':2});
+  if(Array.isArray(diagram)){
+   for(const item of diagram){
+    const stroke=item.color||'#183e40';
+    switch(item.type){
+     case 'text':text(item.text,item.x,item.y,item.size||64,{...(item.rotate?{transform:'rotate('+item.rotate+' '+item.x+' '+item.y+')'}:{}),...(item.family?{'font-family':item.family}:{}),...(item.outline?{fill:'#fffce7',stroke,'stroke-width':2}:{fill:stroke})});break;
+     case 'line':line(item.x1,item.y1,item.x2,item.y2,{stroke,'stroke-width':item.width||5,...(item.dash?{'stroke-dasharray':'6 7'}:{})});break;
+     case 'rect':rect(item.x,item.y,item.width,item.height,{fill:item.fill||'none',stroke});break;
+     case 'circle':el('circle',{cx:item.cx,cy:item.cy,r:item.r,fill:item.fill||'none',stroke,'stroke-width':3});break;
+     case 'path':el('path',{d:item.d,fill:item.fill||'none',stroke,'stroke-width':item.width||4,'stroke-linecap':'round','stroke-linejoin':'round'});break;
+    }
+   }
+   return svg;
+  }
   switch(kind){
    case 1:text('五',95,110,88);text('十',230,218,88);break;
    case 2:el('circle',{cx:112,cy:160,r:61,fill:'none',stroke:'#183e40','stroke-width':7});el('circle',{cx:245,cy:160,r:19,fill:'#183e40'});break;
