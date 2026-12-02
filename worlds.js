@@ -1,5 +1,6 @@
 "use strict";
 const worlds = {
+  idiom:["看圖猜成語","看圖找線索，答對後讀意思與例句；閱讀不計時。","成語星星"],
   proof: ["小老師批改","圈出錯字、選正字，完成一題蓋一個章。三連擊獲得優秀小老師星章！","星章"],
   monster: ["薪樺夥伴出擊","答對一題，薪樺夥伴出招！","重擊"],
   photo: ["神祕照片","答對一題揭開一片，每 12 題揭曉照片。三連擊優先揭開關鍵線索！","關鍵線索"],
@@ -33,6 +34,7 @@ function resetWorld() {
     drawWorld();
   }
   $("battleMessage").textContent = worlds[world][1];
+  if(world==="idiom"){$("progressLabel").textContent="學習進度";$("hpBar").hidden=true;$("unitLabel").textContent="已答對";$("unitName").textContent="題";}
   if(world==="proof"){$("progressLabel").textContent="批改進度";$("hpBar").hidden=true;$("unitLabel").textContent="已批改";$("unitName").textContent="題";}
 }
 // Bottom-up cell coordinates. Automatic placement settles each shape onto the skyline.
@@ -118,6 +120,7 @@ function drawTower(scene, animate) {
  scene.setAttribute('aria-label','已堆 '+tower.blocks+' 塊不同形狀的積木');
 }
 function drawWorld(animate=false) {
+  if(world==="idiom"){Idioms.drawScene();return;}
   if(world==="proof"){Proofreading.drawDesk();return;}
   const photo = world === "photo", scene = $("worldScene");
   const count = photo ? openTiles.length : tower.blocks ? (tower.blocks-1)%5+1 : 0;
@@ -141,6 +144,7 @@ function drawWorld(animate=false) {
 }
 function advanceWorld() {
   const bonus = combo>0 && combo%3===0;
+  if(world==="idiom"){drawWorld(true);return bonus;}
   if(world==="proof"){$("battleMessage").textContent=bonus?"三連擊！獲得優秀小老師星章！":"批改完成，蓋章！";drawWorld(true);return bonus;}
   if (world==="photo") {
     if (openTiles.length===PHOTO_TILES) { photoNumber++; openTiles=[]; }

@@ -12,23 +12,34 @@ const Family = (() => {
   try {const n=Number(localStorage.getItem("sinhua-companion"));if(localStorage.getItem("sinhua-companion")!==null&&Number.isInteger(n)&&n>=0&&n<members.length)selected=n;}catch{}
   const el=id=>document.getElementById(id);
   function portrait(node,m){node.style.backgroundPosition=(members.indexOf(m)*20)+"% 0%";node.style.backgroundColor=m.color;}
+  const styles=['細心觀察','熱血加油','語文引導','分步思考','勇敢嘗試','找出線索'];
+  const cheers=[['看清楚了，你找到答案！','先讀完整句，再看選項。'],['漂亮的一擊！再接再厲！','深呼吸，下一次再試！'],['語詞小高手，繼續前進！','看看前後文，意思就藏在裡面。'],['一步一步想，你做到了！','先找題目告訴你的線索。'],['勇敢挑戰，這題過關！','慢慢來，每一次嘗試都算數。'],['線索找到了，答得好！','先觀察，再比較，最後選答案。']];
+  let reminders=true,lastLine='';
+  try{reminders=localStorage.getItem('sinhua-companion-reminders')!=='off';}catch{}
   function say(kind){
-    const m=members[selected];
-    const lines={ready:m.quote,start:"先看清題目，我陪你一起想！",correct:"答對了，繼續前進！",combo:"連擊成功！保持專心，一起發光！",retry:"先看提示、想一想，再試一次！",finish:"完成挑戰！看看今天學會了什麼。"};
-    el("companionMessage").textContent=lines[kind]||m.quote;
+    const lines={ready:members[selected].quote,start:'看清楚題目，需要幫忙就點「夥伴提示」。',correct:cheers[selected][0],combo:'連續答對！穩穩讀題，繼續加油！',retry:cheers[selected][1],hint:'一起找線索，提示會記錄在本局成績。',finish:'挑戰完成！看看這次的稱號與學習紀錄。'};
+    const line=lines[kind]||members[selected].quote;
+    if(line!==lastLine){el('companionMessage').textContent=line;lastLine=line;}
+    el('companionMessage').hidden=!reminders;
   }
   function select(index){
     selected=index;const m=members[index];
     portrait(el("companionPortrait"),m);el("companionName").textContent=m.name+"陪你學";
     [...el("familyChoices").children].forEach((b,i)=>b.setAttribute("aria-pressed",String(i===index)));
-    renderHero();say("ready");try{localStorage.setItem("sinhua-companion",String(index));}catch{}
+    el("familyHome").querySelector("summary").textContent="我的夥伴："+m.name+"・更換角色";renderHero();say("ready");try{localStorage.setItem("sinhua-companion",String(index));}catch{}
   }
   function init(){
     members.forEach((m,i)=>{
       const b=document.createElement("button");b.className="familyChoice";b.type="button";b.setAttribute("aria-label","選擇"+m.name);b.title=m.quote;
       const pic=document.createElement("span");pic.className="familyPortrait";pic.setAttribute("aria-hidden","true");portrait(pic,m);
-      const name=document.createElement("strong");name.textContent=m.name;b.append(pic,name);b.onclick=()=>select(i);el("familyChoices").appendChild(b);
+      const name=document.createElement("strong");name.textContent=m.name;const style=document.createElement("small");style.textContent=styles[i];b.append(pic,name,style);b.onclick=()=>select(i);el("familyChoices").appendChild(b);
     });
+    const companion=el('companion');
+    el('gameScreen').insertAdjacentElement('afterend',companion);
+    const actions=document.createElement('div');actions.className='companionActions';
+    const hint=document.createElement('button');hint.id='buddyHint';hint.className='tool';hint.type='button';hint.textContent='夥伴提示';hint.onclick=()=>{if(phase==='playing'&&!answered)setHint(true);};
+    const toggle=document.createElement('button');toggle.id='buddyReminders';toggle.className='tool';toggle.type='button';toggle.textContent='加油提醒';toggle.setAttribute('aria-pressed',String(reminders));toggle.onclick=()=>{reminders=!reminders;toggle.setAttribute('aria-pressed',String(reminders));el('companionMessage').hidden=!reminders;try{localStorage.setItem('sinhua-companion-reminders',reminders?'on':'off');}catch{}};
+    actions.append(hint,toggle);companion.append(actions);
     select(selected);
     el("familyAbout").onclick=()=>{
       modal("family","認識薪樺小怪獸","star");
@@ -40,7 +51,7 @@ const Family = (() => {
       el("dialogBody").append(img,lead,list,note);mainAction("回去挑戰",()=>el("dialog").close());
     };
   }
-  function playing(value){el("familyHome").hidden=value;el("familyFooter").hidden=value;}
+  function playing(value){el("buddyHint").disabled=!value;el("familyHome").hidden=value;el("familyFooter").hidden=value;}
   function renderHero(){
     const arena=el("arena");let hero=el("battleHero");
     if(!hero){hero=document.createElement("div");hero.id="battleHero";hero.innerHTML='<span class="heroLabel">我的夥伴</span><span id="heroPortrait" class="familyPortrait"></span><strong id="heroName"></strong>';arena.append(hero);}
@@ -48,7 +59,7 @@ const Family = (() => {
   }
   function strike(critical){
     const hero=el("battleHero");
-    el("companionMessage").textContent=critical?"三連擊！使出知識重擊！":"答對了！我來出招！";
+    if(critical)say("combo");
     if(hero?.animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)hero.animate([{transform:'translateX(0)'},{transform:'translateX(18px)',offset:.4},{transform:'translateX(0)'}],{duration:critical?420:280});
     return members[selected].name;
   }

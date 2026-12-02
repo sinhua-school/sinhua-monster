@@ -1,7 +1,7 @@
 "use strict";
 const $ = id => document.getElementById(id);
-const labels = {mixed:"加減混合",add:"只練加法",sub:"只練減法",...ChapterMath.labels,...Mandarin.labels,...Polyphones.labels,...TermSubjects.labels,"proof-pro":"小老師專業批改・語境校對"};
-const lastGradeMode = {g1:"mixed",g4:"g4",g5:"g5",g6:"g6"};
+const labels = {mixed:"加減混合",add:"只練加法",sub:"只練減法",...ChapterMath.labels,...Mandarin.labels,...Polyphones.labels,...TermSubjects.labels,...Idioms.labels,"proof-pro":"小老師專業批改・語境校對"};
+const lastGradeMode = {g1:"mixed",g2:"g2kfinal",g3:"g3kfinal",g4:"g4",g5:"g5",g6:"g6"};
 const lessonNames = ["拍拍手","這是誰的？","秋千","大個子，小個子","比一比","小路"];
 const subjects = {strokes:"筆畫",radicals:"部首",paired:"筆畫＋部首",words:"造詞・看字配詞",polyphones:"多音字"};
 function chineseSubject(key) { return Object.keys(subjects).find(prefix => key.startsWith(prefix)); }
@@ -18,10 +18,10 @@ let questions, turn, answered, usedHelp, independent, completed, soundOn = false
 let pendingMode = "";
 let duration = 60, pendingDuration = 60;
 let remaining = 60000, deadline = 0, advanceAt = 0;
-const raceSizes = [5,10,20];
+const raceSizes = [1,2,3,4,5,10,20];
 const timeLimits = [30,60,90,120];
 let target = location.hash === "#race" ? 10 : 0;
-let startedAt = 0, elapsedTenths = 0, readingPauseStart = 0;
+let startedAt = 0, elapsedTenths = 0, readingPauseStart = 0, idiomReading=false, idiomPauseWall=0;
 const secondsText = tenths => (tenths/10).toFixed(1)+" 秒";
 function groupKey(r) { return r.target ? "q"+r.target : "s"+r.duration; }
 function groupName() { return target ? target+" 題計時賽" : duration+" 秒挑戰"; }
@@ -72,14 +72,15 @@ function setPlayControls(playing) {
 
   for (const id of ["rangeButton","world","gradeSelect","modeButton","help","rankButton","termEdition","termUnit","proofLevel","mathSubject","strokeSubject","radicalSubject","pairedSubject","wordSubject","polyphoneSubject"]) $(id).disabled = playing;
   $("teacherSettings").hidden=playing;
-  $("upperMenu").hidden = playing || $("gradeSelect").value==="g1";
+  $("upperMenu").hidden = playing || world==="idiom";
+  $("idiomMenu").hidden=world!=="idiom"||playing;
   $("rangeButton").parentElement.hidden=playing;
   $("playerEntry").hidden = playing || phase === "finished";
 }
 
 const beasts = [4,5,6,5,6,7].map(hp=>({hp}));
 function subjectOpponent(index){
- const chinese=!!chineseSubject(mode)||!!Mandarin.modes[mode];
+ const chinese=!!chineseSubject(mode)||!!Mandarin.modes[mode]||!!Idioms.modes[mode];
  const termSubject=TermSubjects.units[mode]?.subject;
  if(termSubject){const science=termSubject==='science';const names=science?['觀察怪','實驗怪','推理怪','探索怪','科學怪','自然魔王']:['時空怪','地圖怪','文化怪','生活怪','公民怪','社會魔王'];return {...beasts[index],name:names[index],subject:science?'自然':'社會',symbol:(science?['光','力','水','電','生','科']:['史','地','文','家','民','社'])[index]};}
  const names=chinese?["錯字怪","亂音怪","部首怪","筆畫怪","詞語怪","語文魔王"]:["迷糊數字怪","加減怪","缺數怪","算式怪","觀念怪","數學魔王"];
@@ -127,7 +128,7 @@ function attack() {
   const hit = $("hitText");
   hit.textContent = knockedOut ? "新怪獸登場！" : critical ? "重擊 −3" : "−1";
   hit.className = critical ? "hitText critical" : "hitText";
-  if (hit.animate && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  if (hit.animate && !document.body.classList.contains("reducedEffects") && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     for (const animation of hit.getAnimations()) animation.cancel();
     hit.animate([{opacity:1,transform:"translateY(4px) scale(0.92)"},{opacity:1,offset:0.65,transform:"translateY(-4px) scale(1.06)"},{opacity:0,transform:"translateY(-18px)"}],{duration:480});
   }
@@ -139,6 +140,7 @@ let phase = "ready";
 const icon = name => '<svg class="ic" aria-hidden="true"><use href="#i-'+name+'"/></svg>';
 
 function makeDeck(selectedMode,previousChar,skipRange=false) {
+  if(Idioms.modes[selectedMode])return Idioms.deck(selectedMode,previousChar);
   if(selectedMode==="proof-pro")return Proofreading.proDeck(previousChar);
   if(!skipRange) { const custom=rangeDeck(selectedMode,previousChar); if(custom)return custom; }
   if(TermSubjects.units[selectedMode])return TermSubjects.deck(selectedMode,previousChar);
@@ -194,16 +196,24 @@ function setOptions(id, entries, selected) {
   select.value = selected;
 }
 function syncSubjects(grade) {
+  const legacy=grade==='g1'&&!Mandarin.modes[mode]&&!ChapterMath.units[mode];
+  for(const o of $('upperSubject').options)o.hidden=(['science','social'].includes(o.value)&&Number(grade.slice(1))<3)||(o.value==='legacy'&&grade!=='g1');
+  $('firstGradeSubjects').hidden=!legacy||world==='idiom';
+  $('courseNotice').textContent=LowerCurriculum.notice(mode);
+  if(world==='idiom'){Idioms.sync(mode);$('upperMenu').hidden=true;return;}
+  $('idiomMenu').hidden=true;
+  if(legacy){$('upperMenu').hidden=false;$('upperSubject').value='legacy';$('zhMenu').hidden=true;$('mathMenu').hidden=true;$('termMenu').hidden=true;return;}
+
   $("termMenu").hidden=!TermSubjects.units[mode];
   if(TermSubjects.units[mode]){TermSubjects.sync(mode);return;}
   const zh = Mandarin.modes[mode];
-  $("upperMenu").hidden = grade === "g1";
+  $("upperMenu").hidden = false;
   $("upperSubject").value = zh ? "zh" : "math";
   $("zhMenu").hidden = !zh;
   $("mathMenu").hidden=!!zh;
   if (!zh) {
     const edition=ChapterMath.units[mode]?.edition || 'quick';
-    setOptions('mathEdition',[['quick','原有單項練習'],...Object.entries(ChapterMath.editions).filter(([key])=>key.startsWith(grade))],edition);
+    setOptions('mathEdition',[...(Number(grade.slice(1))>=4?[['quick','原有單項練習']]:[]),...Object.entries(ChapterMath.editions).filter(([key])=>key.startsWith(grade))],edition);
     const entries=Object.entries(ChapterMath.labels).filter(([key])=>edition==='quick'?key.startsWith(grade)&&!ChapterMath.units[key]:ChapterMath.units[key]?.edition===edition);
     setOptions('mathUnit',entries,mode);
     $('mathUnit').disabled=!!activeRange(mode);
@@ -220,7 +230,11 @@ function syncSubjects(grade) {
   try { localStorage.setItem(zhPreferenceKey,JSON.stringify(zhPrefs)); } catch {}
 }
 function newRound(selectedMode) {
+  if(world==='idiom'){selectedMode=Idioms.resolve(selectedMode);if(target)target=Math.min(target,Idioms.rows(selectedMode).length);}
+  else {if(Idioms.modes[selectedMode])selectedMode=LowerCurriculum.firstMath(Idioms.modes[selectedMode].grade);if(target&&target<5)target=5;}
   selectedMode=Proofreading.modeFor(selectedMode);
+  if(!selectedMode||!labels[selectedMode])selectedMode='mixed';
+  idiomReading=false;idiomPauseWall=0;document.body.classList.remove('idiomReading');$('idiomReview').hidden=true;
   Family.say("ready");
   if(reviewMode) target=5;
   reviewQuestions=[]; reviewMode=false; lastCorrection="";
@@ -233,16 +247,16 @@ function newRound(selectedMode) {
   independent = 0;
   combo = 0; bestCombo = 0; mistakes = 0; result = null; saved = false; saveError = "";
   phase = "ready";
-  const grade = mode==="proof-pro"?"g4":(Mandarin.modes[mode] || TermSubjects.units[mode] || Object.hasOwn(ChapterMath.labels,mode)) ? mode.slice(0,2) : "g1";
+  const grade = mode==="proof-pro"?"g4":(Idioms.modes[mode] || Mandarin.modes[mode] || TermSubjects.units[mode] || Object.hasOwn(ChapterMath.labels,mode)) ? mode.slice(0,2) : "g1";
   lastGradeMode[grade] = mode;
   syncSubjects(grade);
   $("zhLesson").disabled=!!activeRange(mode);
   $("zhType").disabled=!!activeRange(mode);
   $("gradeSelect").value = grade;
-  $("firstGradeSubjects").hidden = grade !== "g1";
+  $("firstGradeSubjects").hidden = grade !== "g1" || !!Mandarin.modes[mode] || !!ChapterMath.units[mode] || world==="idiom";
   $("mathNote").hidden = !["g6","g6length","g6area"].includes(mode);
   $("scope").textContent = FirstMath.labels[mode] ? "一年級・"+FirstMath.labels[mode] : ChapterMath.units[mode] ? ChapterMath.labels[mode] : ChapterMath.scopes[grade] || "10 以內加減法";
-  if(TermSubjects.units[mode])$("scope").textContent=labels[mode];
+  if(TermSubjects.units[mode]||Idioms.modes[mode])$("scope").textContent=labels[mode];
   const mandarin = chineseSubject(mode);
   if (mandarin === "polyphones") lastPolyphoneMode = mode;
   else if (mandarin === "words") lastWordMode = mode;
@@ -290,6 +304,7 @@ function newRound(selectedMode) {
   $("next").textContent = "開始挑戰";
   $("next").hidden = false;
   Proofreading.syncControls();
+  if(world==='idiom'){Idioms.sync(mode);$("upperSubject").disabled=true;$("rangeButton").disabled=true;$("courseNotice").textContent="讀意思與例句時會暫停計時；點下一題再繼續。";}
   updateProgress();
 }
 function updateProgress() {
@@ -308,6 +323,7 @@ function updateClock() {
 
 }
 function start() {
+  GameAudio.unlock();GameAudio.play("start");
   Family.say("start");
   phase = "playing";
   playerName = $("playerName").value.trim().slice(0,12) || "小勇士";
@@ -324,7 +340,7 @@ function start() {
   $("gameScreen").focus({preventScroll:true});
 }
 function tick() {
-  if (phase !== "playing") return;
+  if (phase !== "playing" || idiomReading) return;
   const now = Date.now();
   if (target) elapsedTenths = Math.floor(((readingPauseStart||performance.now())-startedAt)/100);
   else remaining = Math.max(0,deadline-now);
@@ -345,6 +361,7 @@ function feedback(message, kind="") {
   else $("prompt").textContent = message;
 }
 function showQuestion(continuing=false) {
+  $("idiomReview").hidden=true;$("buddyHint").disabled=false;
   const q = questions[turn];
   if(phase==="playing"&&!continuing&&!reviewMode) Practice.mark(q);
   $("equation").classList.toggle("zhQuestion",!!Mandarin.modes[mode] || !!q.wordPractice);
@@ -389,9 +406,10 @@ function showQuestion(continuing=false) {
     return button;
   }));
   Proofreading.render(q);
+  Idioms.render(q);
   fitAnswerChoices();
 }
-function setHint(open) {
+function setHint(open,automatic=false) {
   const q = questions[turn];
   $("hint").hidden = !open || (!!q.character && !q.radical);
   $("strokeSteps").hidden = !open || !q.character || !!q.radical;
@@ -402,6 +420,7 @@ function setHint(open) {
     return;
   }
   if (!answered) {
+    if(!automatic){GameAudio.play("hint");Family.say("hint");}
     if(!reviewQuestions.some(item=>Practice.id(item)===Practice.id(q)))reviewQuestions.push(structuredClone(q));
     usedHelp = true; combo = 0; updateProgress(); }
   $("frame").hidden = !!q.radical || !!q.advanced;
@@ -444,11 +463,12 @@ function choose(value,button) {
   if (value !== q.value) {
     if (!reviewQuestions.some(item=>JSON.stringify(item)===JSON.stringify(q))) reviewQuestions.push(structuredClone(q));
     mistakes++;
+    GameAudio.play("wrong");
     Family.say("retry");
     button.classList.add("wrong");
     button.disabled = true;
     feedback(q.advanced ? "看提示，再試一次。" : q.radical ? "看看提示，再找一次部首。" : q.character ? "跟著紅色筆畫，再數一次。" : "看下面的點點，再試一次。","retry");
-    setHint(true);
+    setHint(true,true);
     return;
   }
   if (q.nextPart) {
@@ -466,6 +486,7 @@ function choose(value,button) {
   completed++;
   Family.say(combo>1?"combo":"correct");
   const critical = world === "monster" ? attack() : advanceWorld();
+  GameAudio.play(critical?"combo":world==="monster"?"correct":world);
   updateProgress();
   for (const b of $("choices").children) b.disabled = true;
   const needsReading = q.simpleWord || q.polyphone || (usedHelp && (q.character || q.wordPractice || Mandarin.modes[mode]));
@@ -481,6 +502,13 @@ function choose(value,button) {
   if(usedHelp && (q.character || q.wordPractice || Mandarin.modes[mode])) {
     lastCorrection=correctionText(q);
     feedback(lastCorrection,"good");
+  }
+  if(q.idiom){
+    idiomReading=true;idiomPauseWall=Date.now();readingPauseStart=performance.now();
+    if(target)elapsedTenths=Math.floor((readingPauseStart-startedAt)/100);else remaining=Math.max(0,deadline-idiomPauseWall);
+    updateClock();advanceAt=Infinity;Idioms.review(q);$('buddyHint').disabled=true;$('hintButton').hidden=true;
+    $('next').hidden=false;$('next').textContent=target&&completed===target?'查看成績':'下一題';
+    return;
   }
   if(q.proof){
     Proofreading.complete(q);
@@ -502,26 +530,7 @@ function choose(value,button) {
   advanceAt = Date.now() + (usedHelp && (q.character || q.wordPractice || Mandarin.modes[mode]) ? 2200 : 80);
   tone(critical ? [587.33,783.99] : [523.25 + Math.min(combo,10)*25]);
 }
-function tone(notes) {
-  if (!soundOn) return;
-  try {
-    const Audio = window.AudioContext || window.webkitAudioContext;
-    if (!Audio) return;
-    audioContext ||= new Audio();
-    if (audioContext.state === "suspended") audioContext.resume().catch(()=>{});
-    notes.forEach((hz,i) => {
-      const osc = audioContext.createOscillator(), gain = audioContext.createGain();
-      const t = audioContext.currentTime + i*.11;
-      osc.type = "sine";
-      osc.frequency.value = hz;
-      gain.gain.setValueAtTime(.001,t);
-      gain.gain.exponentialRampToValueAtTime(.07,t+.018);
-      gain.gain.exponentialRampToValueAtTime(.001,t+.22);
-      osc.connect(gain); gain.connect(audioContext.destination);
-      osc.start(t); osc.stop(t+.23);
-    });
-  } catch {}
-}
+function tone(notes) { /* Sound cues are dispatched once per game event by GameAudio. */ }
 function modal(type,title,symbol) {
   $("dialog").dataset.kind=type;
 
@@ -617,7 +626,7 @@ function showModes() {
   timeOptions.className = "timeOptions";
   timeOptions.setAttribute("role","group");
   timeOptions.setAttribute("aria-label",timerLabel.textContent);
-  for (const value of (target ? raceSizes : timeLimits)) {
+  for (const value of (target ? (world==="idiom"?raceSizes.filter(n=>n<=Idioms.rows(mode).length):[5,10,20]) : timeLimits)) {
     const button = document.createElement("button");
     button.textContent = value+(target ? " 題" : " 秒");
     button.setAttribute("aria-pressed",String(value === (target || pendingDuration)));
@@ -640,6 +649,7 @@ function finish() {
   if (phase !== "playing") return;
   phase = "finished";
   Family.say("finish");
+  GameAudio.play("finish");
   setPlayControls(false);
   $("homeButton").hidden = phase === "ready";
   $("raceType").hidden = false;
@@ -678,7 +688,7 @@ function showResults() {
     art.setAttribute("aria-label",$("beastName").textContent);
     $("dialogBody").appendChild(art);
     const caption = document.createElement("p");
-    caption.textContent = world === "proof" ? "本局完成 "+completed+" 題批改" : world === "photo" ? $("beastName").textContent+"・本局揭曉 "+Math.floor(completed/PHOTO_TILES)+" 張" : "本局增加 "+completed+" 塊・目前堆到 "+tower.blocks+" 塊高";
+    caption.textContent = world === "idiom" ? "本局學會 "+completed+" 題成語" : world === "proof" ? "本局完成 "+completed+" 題批改" : world === "photo" ? $("beastName").textContent+"・本局揭曉 "+Math.floor(completed/PHOTO_TILES)+" 張" : "本局增加 "+completed+" 塊・目前堆到 "+tower.blocks+" 塊高";
     $("dialogBody").appendChild(caption);
   }
   const rangeNote=document.createElement("p");rangeNote.className="smallnote";rangeNote.textContent=result.rangeLabel||"預設範圍";$("dialogBody").appendChild(rangeNote);
@@ -768,19 +778,20 @@ function returnHome() {
 $("homeButton").onclick = returnHome;
 $("dialogHome").onclick = returnHome;
 $("world").onchange = () => { world = $("world").value; newRound(mode); };
-$("gradeSelect").onchange = () => newRound(TermSubjects.units[mode]&&$("gradeSelect").value!=="g1"?TermSubjects.first($("gradeSelect").value,TermSubjects.units[mode].subject):lastGradeMode[$("gradeSelect").value]);
+$("gradeSelect").onchange = () => {const g=$("gradeSelect").value;if(world==='idiom'){newRound(Idioms.first(g));return;}newRound((TermSubjects.units[mode]&&Number(g.slice(1))>=3?TermSubjects.first(g,TermSubjects.units[mode].subject):null)||lastGradeMode[g]||LowerCurriculum.firstMath(g));};
 $("upperSubject").onchange = () => {
   const grade=$("gradeSelect").value;
   if(["science","social"].includes($("upperSubject").value)){newRound(TermSubjects.first(grade,$("upperSubject").value));return;}
-  if ($("upperSubject").value==="math") { newRound(grade); return; }
+  if ($("upperSubject").value==="legacy") {newRound("mixed");return;}
+  if ($("upperSubject").value==="math") { newRound(LowerCurriculum.firstMath(grade)); return; }
   target=lastTarget=5;
   const remembered=zhPrefs[grade];
-  newRound(Mandarin.modes[remembered]?.lesson.grade===grade ? remembered : grade+"zhn8-mix");
+  newRound(Mandarin.modes[remembered]?.lesson.grade===grade ? remembered : LowerCurriculum.firstZh(grade));
 };
 $("publisher").onchange = () => {
   const {lesson,type}=Mandarin.modes[mode];
   const key=lesson.grade+"zh"+$("publisher").value+lesson.num;
-  newRound(Mandarin.modes[key+"-"+type] ? key+"-"+type : key+"-mix");
+  newRound(Mandarin.modes[key+"-"+type] ? key+"-"+type : Mandarin.modes[key+"-mix"]?key+"-mix":LowerCurriculum.firstZh(lesson.grade,$("publisher").value));
 };
 $("mathEdition").onchange=()=>newRound($("mathEdition").value==='quick'?$("gradeSelect").value:$("mathEdition").value+'final');
 $("mathUnit").onchange=()=>newRound($("mathUnit").value);
@@ -801,14 +812,17 @@ $("rangeButton").onclick = showRanges;
 $("termEdition").onchange=()=>newRound($("termEdition").value+"mix");
 $("termUnit").onchange=()=>newRound($("termUnit").value);
 $("proofLevel").onchange=()=>newRound(mode);
-$("sound").onclick = () => {
-  soundOn = !soundOn;
-  $("sound").setAttribute("aria-pressed",String(soundOn));
-  $("sound").innerHTML = icon(soundOn ? "sound":"quiet")+"<span>"+(soundOn ? "音效開":"音效關")+"</span>";
-  if (soundOn) tone([587.33]);
-};
+$("idiomEdition").onchange=()=>newRound($("idiomEdition").value+"-all");
+$("idiomLesson").onchange=()=>newRound($("idiomLesson").value);
 $("hintButton").onclick = () => setHint($("hint").hidden && $("strokeSteps").hidden);
 $("next").onclick = () => {
+  if(idiomReading&&phase==='playing'){
+    const delta=performance.now()-readingPauseStart;
+    if(target)startedAt+=delta;else deadline+=Date.now()-idiomPauseWall;
+    readingPauseStart=0;idiomPauseWall=0;idiomReading=false;
+    if(target&&completed===target){finish();return;}
+    advanceAt=Date.now();tick();$('hintButton').hidden=false;return;
+  }
   if (phase === "ready") start();
   else if (phase === "finished") showResults();
 };
@@ -820,6 +834,10 @@ const initialSubject = window.location.hash.slice(1);
 const firstMode=Object.hasOwn(labels,initialSubject) ? initialSubject : !initialSubject && Mandarin.modes[zhPrefs.last] ? zhPrefs.last : "mixed";
 if (Mandarin.modes[firstMode] || firstMode.startsWith("words") || firstMode.startsWith("polyphones")) target=lastTarget=5;
 Family.init();
+GameAudio.init();
+try{$("reduceEffects").checked=localStorage.getItem("sinhua-reduced-effects")==="on";}catch{}
+function syncEffects(){document.body.classList.toggle("reducedEffects",$("reduceEffects").checked);try{localStorage.setItem("sinhua-reduced-effects",$("reduceEffects").checked?"on":"off");}catch{}}
+$("reduceEffects").onchange=syncEffects;syncEffects();
 newRound(firstMode);
 
 // Prefer wider answer rows before allowing a long answer to wrap.

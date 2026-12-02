@@ -11,7 +11,7 @@ const Proofreading=(()=>{
   const noError=document.createElement('button');noError.type='button';noError.className='proofNoError';noError.textContent='這句沒有錯字';
   noError.onclick=()=>{if(phase!=='playing'||answered)return;choose(errors.length===0?q.value:Symbol('missed-error'),noError);};
   [...p.sentence].forEach((ch,i)=>{
-   const b=document.createElement(/[\p{Script=Han}]/u.test(ch)?'button':'span');b.textContent=ch;
+   const b=document.createElement(/[\p{Script=Han}]/u.test(ch)?'button':'span');b.innerHTML=q.wordPractice?WordZhuyin.glyphHTML(ch,WordZhuyin.readings(p.sentence)[i]):ch;
    if(b.tagName==='BUTTON'){
     b.type='button';b.className='proofChar';b.setAttribute('aria-label','第 '+(i+1)+' 字：'+ch);
     b.onclick=()=>{tick();if(phase!=='playing'||answered||selected||done.has(i)||!b.isConnected||b.disabled)return;
@@ -20,10 +20,10 @@ const Proofreading=(()=>{
      selected=true;b.classList.add('circled');b.setAttribute('aria-pressed','true');noError.hidden=true;
      sentence.querySelectorAll('button').forEach(el=>el.disabled=true);
      $('choices').hidden=false;feedback('把「'+error.wrong+'」改成哪個字？');
-     $('choices').replaceChildren(...StarMath.shuffle(error.choices).map(ch=>{const choice=document.createElement('button');choice.type='button';choice.className='choice';choice.textContent=ch;choice.setAttribute('aria-label',ch);
+     $('choices').replaceChildren(...StarMath.shuffle(error.choices).map(ch=>{const choice=document.createElement('button');choice.type='button';choice.className='choice';choice.innerHTML=q.wordPractice?WordZhuyin.html(ch):ch;choice.setAttribute('aria-label',ch);
       choice.onclick=()=>{tick();if(phase!=='playing'||answered||!selected||choice.disabled||!choice.isConnected)return;
        if(ch!==error.correct){choose(Symbol('incorrect-letter'),choice);return;}
-       b.textContent=error.correct;b.classList.add('corrected');b.setAttribute('aria-label','已訂正：'+error.correct);done.add(i);
+       b.innerHTML=q.wordPractice?WordZhuyin.html(error.correct):error.correct;b.classList.add('corrected');b.setAttribute('aria-label','已訂正：'+error.correct);done.add(i);
        if(done.size===errors.length){choose(q.value,choice);return;}
        selected=false;sentence.querySelectorAll('button').forEach(el=>el.disabled=el.classList.contains('corrected'));$('choices').hidden=true;feedback('已訂正一處，繼續檢查其餘文字。');
       };return choice;}));
@@ -38,19 +38,19 @@ const Proofreading=(()=>{
   if(world!=="proof")return m==="proof-pro"?"g4zhn7-word":m;
   if($("proofLevel").value==="professional")return "proof-pro";
   const keys=Object.keys(Mandarin.modes).filter(k=>Mandarin.modes[k].type==='word'&&Mandarin.modes[k].lesson.pools.word?.length);
-  const info=Mandarin.modes[m];
+  const info=Mandarin.modes[m];if(!/^g[1-6]/.test(m))m=$('gradeSelect').value;
   return keys.find(k=>info&&Mandarin.modes[k].lesson.key===info.lesson.key)||keys.find(k=>k.startsWith(m.slice(0,2))&&(!info||Mandarin.modes[k].lesson.publisher===info.lesson.publisher))||keys.find(k=>k.startsWith(m.slice(0,2)))||keys[0];
  }
  function syncControls(){
   const on=world==='proof';document.body.classList.toggle('proofMode',on);$('proofLevelBox').hidden=!on;
   const pro=on&&mode==='proof-pro';document.body.classList.toggle('proofProfessional',pro);
   if(pro){$('scope').textContent='專業模式・語境校對';$('lessonSummary').textContent='80題校對任務：單錯字32題、無錯句32題、雙錯字16題。請找出全部錯字；整題完成才計分。';}
-  const first=$('gradeSelect').querySelector('option[value="g1"]');if(first)first.disabled=on;
+  const first=$('gradeSelect').querySelector('option[value="g1"]');if(first)first.disabled=world==='idiom';
   $('upperSubject').disabled=on||phase==='playing';
   if(on){
    $('upperSubject').disabled=true;$('zhType').disabled=true;$('rangeButton').disabled=true;
    for(const option of [...$('zhLesson').options])if(!Mandarin.modes[option.value+'-word'])option.remove();
-   if(!pro)$('lessonSummary').textContent='小老師批改：選擇有改錯題的課次（目前四～六年級）。';
+   if(!pro)$('lessonSummary').textContent='小老師批改：選擇有改錯題的課次（含新增低年級題庫）。';
   }
  }
  function drawDesk(){

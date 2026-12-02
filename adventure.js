@@ -15,6 +15,7 @@ function adventureTitle(stats){
  if(perfect&&combo>=5)tier=5;
  if(perfect&&completed>=goal&&combo>=Math.min(goal,10))tier=6;
  const titles={
+  idiom:['成語小學徒','看圖小幫手','成語小能手','猜圖高手','成語達人','超級成語王','成語大師'],
   monster:['練習小勇士','挑戰小勇士','打怪小能手','連擊高手','怪獸剋星','超級戰神','無敵戰神'],
   tower:['練習小工匠','積木小幫手','堆高小能手','蓋塔高手','天空建築師','超級蓋塔王','積木世界之王'],
   photo:['偵探實習生','尋寶小偵探','找圖小能手','眼力高手','照片破解王','超級大偵探','神眼偵探王'],
@@ -47,7 +48,7 @@ window.Adventure=(()=>{
   const arena=el('arena');let fx=el('attackSpark');
   if(!fx){fx=document.createElement('span');fx.id='attackSpark';fx.setAttribute('aria-hidden','true');arena.append(fx);}
   fx.textContent=combo>=5&&combo%5===0?'✦ ✦ ✦':critical?'✦ ✦':'✦';
-  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  if(document.body.classList.contains('reducedEffects')||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   for(const a of fx.getAnimations())a.cancel();
   fx.animate([{opacity:0,transform:'translate(-65px,20px) scale(.5)'},{opacity:1,offset:.5,transform:'translate(30px,-10px) scale(1.2)'},{opacity:0,transform:'translate(75px,0) scale(.7)'}],{duration:critical?450:300});
   const enemy=arena.querySelector('.beastImage');

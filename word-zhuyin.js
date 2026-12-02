@@ -21,5 +21,5 @@ function html(text,question){
   return [...new Intl.Segmenter('zh-TW',{granularity:'word'}).segment(text)].map(({segment,index})=>{const part=glyphs.slice(index,index+segment.length).join('');return /^[\u4e00-\u9fff]{2,4}$/.test(segment)?'<span class="wordGroup">'+part+'</span>':part;}).join('');
 }
 function addPhrases(items){Object.assign(phrases,items);keys=Object.keys(phrases).sort((a,b)=>b.length-a.length);}
-return {html,readings,addPhrases,soundHTML:reading=>'<span class="soundOnly">'+characterHTML("",reading)+"</span>"};
+return {html,readings,addPhrases,glyphHTML:(ch,reading)=>reading?characterHTML(ch,reading):escape(ch),soundHTML:reading=>'<span class="soundOnly">'+characterHTML("",reading)+"</span>"};
 })();
