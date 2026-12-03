@@ -23,8 +23,8 @@ const timeLimits = [30,60,90,120];
 let target = location.hash === "#race" ? 10 : 0;
 let startedAt = 0, elapsedTenths = 0, readingPauseStart = 0, idiomReading=false, idiomPauseWall=0;
 const secondsText = tenths => (tenths/10).toFixed(1)+" 秒";
-function groupKey(r) { return r.target ? "q"+r.target : "s"+r.duration; }
-function groupName() { return target ? target+" 題計時賽" : duration+" 秒挑戰"; }
+function groupKey(r) { const base=r.target?"q"+r.target:"s"+r.duration;const sorting=r.world==='sorting'||!!Sorting.topics[r.mode]||(!r.mode&&world==='sorting');const settings=r.mode?r:Sorting.record();return sorting?'sort'+(settings.sortRules||1)+'-'+(settings.sortPace||'legacy')+'-'+base:base; }
+function groupName() { if(Sorting.practice())return "不計時練習・"+target+" 件";const name=target ? target+" 題計時賽" : duration+" 秒挑戰";return world==='sorting'?name+"・"+({slow:"慢速",normal:"一般",fast:"快速"}[Sorting.record().sortPace]||"慢速"):name; }
 let combo = 0, bestCombo = 0, mistakes = 0;
 let reviewQuestions = [], reviewMode = false, lastCorrection = "";
 let result = null, saved = false, saveError = "";
@@ -53,7 +53,7 @@ function readRecords() {
   } catch { return {records:[],error:"這個瀏覽器無法讀取排名紀錄。"}; }
 }
 function saveResult() {
-  if (saved || !result || reviewMode) return;
+  if (saved || !result || reviewMode || Sorting.practice()) return;
   try {
     localStorage.setItem(recordPrefix+result.id,JSON.stringify(result));
     saved = true;
@@ -234,14 +234,14 @@ function syncSubjects(grade) {
   try { localStorage.setItem(zhPreferenceKey,JSON.stringify(zhPrefs)); } catch {}
 }
 function newRound(selectedMode) {
-  if(world==='sorting'){selectedMode=Sorting.resolve(selectedMode,$('gradeSelect').value||'g1');if(target)target=target<=10?10:20;}
+  if(world==='sorting'){Sorting.configure();selectedMode=Sorting.resolve(selectedMode,$('gradeSelect').value||'g1');if(target)target=target<=10?10:20;}
   else if(world==='idiom'){selectedMode=Idioms.resolve(selectedMode);if(target)target=Math.min(target,Idioms.rows(selectedMode).length);}
   else {if(Idioms.modes[selectedMode]||Sorting.topics[selectedMode])selectedMode=LowerCurriculum.firstMath($('gradeSelect').value||'g1');if(target&&target<5)target=5;}
   selectedMode=Proofreading.modeFor(selectedMode);
   if(!selectedMode||!labels[selectedMode])selectedMode='mixed';
   idiomReading=false;idiomPauseWall=0;document.body.classList.remove('idiomReading');$('idiomReview').hidden=true;
   Family.say("ready");
-  if(reviewMode) target=5;
+  if(reviewMode&&world!=="sorting") target=5;
   reviewQuestions=[]; reviewMode=false; lastCorrection="";
   mode = selectedMode;
   questions = makeDeck(mode);
@@ -323,12 +323,14 @@ function updateProgress() {
 }
 function updateClock() {
   const seconds = Math.ceil(remaining / 1000);
-  const display = target ? secondsText(elapsedTenths) : seconds+" 秒";
+  if(Sorting.practice())$("clock").setAttribute("aria-label","不計時練習");
+  const display = Sorting.practice() ? "不計時" : target ? secondsText(elapsedTenths) : seconds+" 秒";
   if ($("clock").textContent !== display) $("clock").textContent = display;
   $("clock").classList.toggle("urgent",!target && phase === "playing" && seconds <= 10);
 
 }
 function start() {
+  if(world==='sorting'&&!Sorting.beforeStart(start))return;
   GameAudio.unlock();GameAudio.play("start");
   Family.say("start");
   phase = "playing";
@@ -667,7 +669,7 @@ function finish() {
     id: typeof crypto.randomUUID === "function" ? crypto.randomUUID() : Date.now()+"-"+Math.random().toString(36).slice(2),
     rangeKey:rangeIdentity(activeRange(mode)),rangeLabel:rangeLabel(mode,activeRange(mode)),
     curriculumRules:upgradedRanking(mode)?2:undefined,
-    quickRules:Object.hasOwn(ChapterMath.labels,mode)?1:undefined, wordRules:mode.startsWith("words")?2:undefined, polyphoneRules:mode.startsWith("polyphones")?3:undefined, vocabRules:["mix","compose","poly"].includes(Mandarin.modes[mode]?.type)?1:undefined, name:playerName, mode, duration, target, elapsedTenths, completed, independent, bestCombo, mistakes, defeated, world, date:Date.now()
+    ...(world==='sorting'?Sorting.record():{}),quickRules:Object.hasOwn(ChapterMath.labels,mode)?1:undefined, wordRules:mode.startsWith("words")?2:undefined, polyphoneRules:mode.startsWith("polyphones")?3:undefined, vocabRules:["mix","compose","poly"].includes(Mandarin.modes[mode]?.type)?1:undefined, name:playerName, mode, duration, target, elapsedTenths, completed, independent, bestCombo, mistakes, defeated, world, date:Date.now()
   };
   saveResult();
   remaining = 0;
@@ -679,7 +681,7 @@ function finish() {
   $("strokeSteps").hidden = true;
   $("next").hidden = false;
   $("next").textContent = "查看成績";
-  feedback(target ? "完成 "+target+" 題！用時 "+secondsText(elapsedTenths) : "時間到！你答對了 "+completed+" 題。","good");
+  feedback(Sorting.practice() ? "完成 "+completed+" 件配送！" : target ? "完成 "+target+" 題！用時 "+secondsText(elapsedTenths) : "時間到！你答對了 "+completed+" 題。","good");
   showResults();
   tone([523.25,659.25,783.99]);
 }
@@ -687,7 +689,7 @@ function showResults() {
   modal("finish",target ? target+" 題完成！" : world !== "monster" ? worlds[world][0]+"挑戰完成！" : "擊敗 "+defeated+" 隻怪獸！","star");
   $("dialogBody").innerHTML =
     '<p class="smallnote">'+groupName()+'・'+(reviewMode?'錯題複習':activeRange(mode)?'自訂範圍':labels[mode])+'</p>'+
-    (target ? '<div class="summaryList"><span>完成時間</span><b>'+secondsText(elapsedTenths)+'</b></div>' : '')+
+    (target && !Sorting.practice() ? '<div class="summaryList"><span>完成時間</span><b>'+secondsText(elapsedTenths)+'</b></div>' : '')+
     '<div class="summaryList"><span>答對總題數</span><b>'+completed+' 題</b></div>'+
     '<div class="summaryList"><span>自己一次答對</span><b>'+independent+' 題</b></div>'+
     '<div class="summaryList"><span>看提示後答對</span><b>'+(completed-independent)+' 題</b></div>';
@@ -711,9 +713,9 @@ function showResults() {
   const board = readRecords();
   const same = board.records.filter(r=>r.mode===mode && (r.rangeKey||"")===(result.rangeKey||"") && groupKey(r)===groupKey(result));
   const place = 1+same.filter(r=>compareRecords(r,result)<0).length;
-  notice.textContent = reviewMode ? "錯題複習完成，這局不列入競速排名。" : saveError || board.error || "已記錄，本機同組第 "+place+" 名。";
+  notice.textContent = Sorting.practice() ? "練習完成！不計時、不列入排名。" : reviewMode ? "錯題複習完成，這局不列入競速排名。" : saveError || board.error || "已記錄，本機同組第 "+place+" 名。";
   $("dialogBody").appendChild(notice);
-  if (!saved && !reviewMode) mainAction("重試儲存",()=>{ saveResult(); showResults(); });
+  if (!saved && !reviewMode && !Sorting.practice()) mainAction("重試儲存",()=>{ saveResult(); showResults(); });
   if(lastCorrection) {
     const line=document.createElement("p");line.className="correction";if(mode.startsWith("words")||mode.startsWith("polyphones"))line.innerHTML=WordZhuyin.html("最近訂正："+lastCorrection);else line.textContent="最近訂正："+lastCorrection;$("dialogBody").appendChild(line);
   }
@@ -731,9 +733,9 @@ function showResults() {
       $("modeName").textContent="錯題複習・"+target+" 題";start();
     });
   }
-  mainAction("查看排行榜",showLeaderboard);
+  if(!Sorting.practice())mainAction("查看排行榜",showLeaderboard);
   mainAction("再挑戰一次",() => { $("dialog").close(); newRound(mode); });
-  if(window.Adventure) Adventure.results({completed,independent,bestCombo,mistakes,target,duration,world,reviewMode,elapsed:target?secondsText(elapsedTenths):null});
+  if(window.Adventure) Adventure.results({completed,independent,bestCombo,mistakes,target,duration,world,reviewMode,elapsed:target&&!Sorting.practice()?secondsText(elapsedTenths):null});
 }
 function showLeaderboard() {
   modal("ranking","排行榜","star");
@@ -789,7 +791,12 @@ $("homeButton").onclick = returnHome;
 $("dialogHome").onclick = returnHome;
 $("world").onchange = () => { world = $("world").value;if(world==="sorting")target=lastTarget=10; newRound(mode); };
 $("sortingTopic").onchange=()=>newRound($("sortingTopic").value);
-$("gradeSelect").onchange = () => {const g=$("gradeSelect").value;if(world==='sorting'){newRound(Sorting.resolve(mode,g));return;}if(world==='idiom'){newRound(Idioms.first(g));return;}newRound((TermSubjects.units[mode]&&Number(g.slice(1))>=3?TermSubjects.first(g,TermSubjects.units[mode].subject):null)||lastGradeMode[g]||LowerCurriculum.firstMath(g));};
+for(const id of ['sortingWarehouse','sortingLevel','sortingPlay','sortingPace'])$(id).onchange=()=>{
+ const wh=$('sortingWarehouse').value,level=$('sortingLevel').value;
+ if(!Sorting.available('',wh,level).length)$('sortingLevel').value=Sorting.available('',wh)[0][1].level;
+ newRound(mode);
+};
+$("gradeSelect").onchange = () => {const g=$("gradeSelect").value;if(world==='sorting'){newRound(mode);return;}if(world==='idiom'){newRound(Idioms.first(g));return;}newRound((TermSubjects.units[mode]&&Number(g.slice(1))>=3?TermSubjects.first(g,TermSubjects.units[mode].subject):null)||lastGradeMode[g]||LowerCurriculum.firstMath(g));};
 $("upperSubject").onchange = () => {
   const grade=$("gradeSelect").value;
   if(["science","social"].includes($("upperSubject").value)){newRound(TermSubjects.first(grade,$("upperSubject").value));return;}
@@ -843,7 +850,7 @@ $("dialog").addEventListener("click",e => { if (e.target === $("dialog")) $("dia
 document.addEventListener("visibilitychange",tick);
 setInterval(tick,25);
 const initialSubject = window.location.hash.slice(1);
-if(Sorting.topics[initialSubject]){world="sorting";$("world").value=world;$("gradeSelect").value="g"+Sorting.topics[initialSubject].grades[0];target=10;}
+if(Sorting.topics[initialSubject]){Sorting.adopt(initialSubject);world="sorting";$("world").value=world;$("gradeSelect").value="g"+Sorting.topics[initialSubject].grades[0];target=10;}
 const firstMode=Object.hasOwn(labels,initialSubject) ? initialSubject : !initialSubject && Mandarin.modes[zhPrefs.last] ? zhPrefs.last : "mixed";
 if (Mandarin.modes[firstMode] || firstMode.startsWith("words") || firstMode.startsWith("polyphones")) target=lastTarget=5;
 Family.init();
