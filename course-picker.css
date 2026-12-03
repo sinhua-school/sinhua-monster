@@ -1,0 +1,34 @@
+/* One compact course form; legacy controls remain only as game adapters. */
+#setupScreen .courseLegacy,#setupScreen #upperMenu,#setupScreen #firstGradeSubjects,
+#setupScreen .rangeSetup,#setupScreen #lessonSummary,#setupScreen .quickPracticeNote{display:none!important}
+#coursePicker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:4px}
+#coursePicker[hidden],#courseSummary[hidden],#courseRangeTools[hidden],#courseTypeField[hidden]{display:none!important}
+.courseField{display:flex;flex-direction:column;gap:6px;min-width:0}
+.courseField>label{font-size:15px;font-weight:800;color:#365956}
+.courseField select{width:100%;min-width:0;min-height:48px;padding:10px 30px 10px 12px;border:1px solid #bfd5ce;border-radius:10px;background:#fff;color:#193f38;font-size:18px;font-weight:600;text-overflow:ellipsis}
+.courseField select:focus-visible{outline:3px solid #429b85;outline-offset:2px}
+.courseField select:disabled{color:#52665e;background:#eef3ef;opacity:1}
+.courseScopeField{grid-column:span 2}
+#courseRangeTools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px}
+#courseRangeTools button{min-height:44px;font-size:15px}
+#courseSummary{margin:12px 0 0;padding-top:12px;border-top:1px solid #dae6e0;color:#34564a;font-size:15px;line-height:1.6;overflow-wrap:anywhere}
+#teacherSettings .courseNotice{font-size:13px;line-height:1.5;margin:8px 0 0}
+#teacherSettings>.raceSetup{margin:12px 0 0}
+#setupScreen .intro{margin-top:10px;min-height:0}
+#setupScreen .intro .mode{max-width:100%;width:auto}
+#setupScreen .intro .mode #modeName{white-space:normal}
+#setupScreen #familyHome,#setupScreen .experienceSettings{margin-top:0;margin-bottom:10px}
+@media(max-width:600px){
+ #coursePicker{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .courseScopeField{grid-column:1/-1;grid-row:3}
+ #courseTypeField{grid-column:2;grid-row:2}
+ .courseField select{font-size:17px;min-height:48px}
+ #courseSummary{font-size:14px}
+}
+#setupScreen .intro{display:none}
+#courseChallenge{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:10px 0}
+#courseChallenge .raceSetup{position:static;display:block;margin:0;float:none}
+#courseChallenge .mode{max-width:none;min-height:46px;padding:10px 14px}
+#courseChallenge select{max-width:100%;min-height:46px}
+#courseChallenge:has(>.mode[hidden]){display:none}
+@media(max-width:420px){#courseChallenge{gap:6px}#courseChallenge .mode{font-size:14px;padding:8px}#courseChallenge select{font-size:14px;min-width:0}}

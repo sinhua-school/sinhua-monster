@@ -312,6 +312,7 @@ function newRound(selectedMode) {
   if(world==='idiom'){Idioms.sync(mode);$("upperSubject").disabled=true;$("rangeButton").disabled=true;$("courseNotice").textContent="讀意思與例句時會暫停計時；點下一題再繼續。";}
   Sorting.sync(mode);
   updateProgress();
+  window.CoursePicker?.sync();
 }
 function updateProgress() {
   $("count").textContent = completed;
@@ -587,50 +588,9 @@ function showModes() {
   pendingDuration = duration;
   modal("mode","挑戰設定","tune");
   $("dialogBody").innerHTML = '<p class="smallnote">選好挑戰條件，再按「套用設定」。</p>';
-  const options = document.createElement("div");
-  options.setAttribute("role","group");
-  options.setAttribute("aria-label","練習模式");
-  function sync() {
-    for (const item of options.children) {
-      const active = item.dataset.mode === pendingMode;
-      item.classList.toggle("active",active);
-      item.setAttribute("aria-pressed",String(active));
-      item.lastElementChild.textContent = active ? "✓" : "";
-    }
-  }
-  const subject = chineseSubject(mode);
-  if(Sorting.topics[mode]||Idioms.modes[mode]||TermSubjects.units[mode]||mode==="proof-pro"){const note=document.createElement("p");note.textContent=labels[mode];$("dialogBody").append(note);
-  } else if (Mandarin.modes[mode]) {
-    const note=document.createElement("p");note.textContent=labels[mode]+"・"+Mandarin.modes[mode].lesson.title;
-    $("dialogBody").appendChild(note);
-  } else if (Object.hasOwn(ChapterMath.labels,mode)) {
-    const select = document.createElement("select");
-    select.className = "lessonSelect";
-    select.setAttribute("aria-label","選擇數學練習");
-    if(mode.startsWith("g1"))for(const key of Object.keys(signs))select.add(new Option(labels[key],key));
-    for (const [value,label] of Object.entries(ChapterMath.labels)) {
-      if (value.startsWith(mode.slice(0,2)) && (ChapterMath.units[mode] ? ChapterMath.units[value]?.edition===ChapterMath.units[mode].edition : !ChapterMath.units[value])) select.add(new Option(label,value));
-    }
-    select.value = mode;
-    select.onchange = () => { pendingMode = select.value; };
-    $("dialogBody").appendChild(select);
-  } else if (subject) {
-    const select = document.createElement("select");
-    select.className = "lessonSelect";
-    select.setAttribute("aria-label","選擇國語課次");
-    for (const [value,label] of Object.entries(labels)) {
-      if (value.startsWith(subject)) select.add(new Option(label,value));
-    }
-    select.value = mode;
-    select.onchange = () => { pendingMode = select.value; };
-    $("dialogBody").appendChild(select);
-  } else {
-    const select=document.createElement("select");select.className="lessonSelect";
-    select.setAttribute("aria-label","選擇數學練習");
-    for(const key of [...Object.keys(signs),...Object.keys(FirstMath.labels)])select.add(new Option(labels[key],key));
-    select.value=mode;select.onchange=()=>{pendingMode=select.value;};
-    $("dialogBody").append(select);
-  }
+  const scopeNote=document.createElement("p");
+  scopeNote.textContent=activeRange(mode)?rangeLabel(mode,activeRange(mode)):labels[mode];
+  $("dialogBody").append(scopeNote);
   const timerLabel = document.createElement("p");
   let pendingTarget = target;
   timerLabel.textContent = target ? "挑戰題數" : "挑戰時間";
