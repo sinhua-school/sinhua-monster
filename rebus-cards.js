@@ -9,6 +9,20 @@ const RebusCards=(()=>{
   function line(x1,y1,x2,y2,attrs={}){return el('line',{x1,y1,x2,y2,stroke:'#183e40','stroke-width':6,'stroke-linecap':'round',...attrs});}
   function rect(x,y,width,height,attrs={}){return el('rect',{x,y,width,height,fill:'none',stroke:'#183e40','stroke-width':4,...attrs});}
   rect(3,3,314,314,{rx:18,fill:'#fffce7',stroke:'#e5d89c','stroke-width':2});
+  if(kind>=1&&kind<=10){
+   el('image',{href:'rebus-art-'+String(kind).padStart(3,'0')+'.webp',x:0,y:0,width:320,height:320,preserveAspectRatio:'xMidYMid meet'});
+   const ink={fill:'#173d39','font-weight':700};
+   switch(kind){
+    case 1:text('五',80,116,64,ink);text('十',210,232,64,ink);break;
+    case 3:text('✓',225,74,88,{fill:'#23735b','font-family':'sans-serif'});text('×',205,238,88,{fill:'#a52f24','font-family':'sans-serif'});break;
+    case 4:for(let i=0;i<9;i++)text(i===8?'舉':'此',[65,160,255][i%3],[67,160,254][Math.floor(i/3)],48,ink);break;
+    case 5:text('七',160,65,60,ink);text('八',160,222,60,ink);break;
+    case 7:text('意',235,155,66,ink);break;
+    case 8:text('意',90,236,58,ink);text('意',230,236,58,ink);break;
+    case 10:text('同',98,183,112,ink);text('異',260,237,32,ink);break;
+   }
+   return svg;
+  }
   if(Array.isArray(diagram)){
    for(const item of diagram){
     const stroke=item.color||'#183e40';
