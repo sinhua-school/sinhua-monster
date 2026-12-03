@@ -1,5 +1,6 @@
 "use strict";
 const worlds = {
+  sorting:["怪獸分貨站","看貨物，點分類箱。答對自動送貨；達成 3、6、9 連擊，升級配送車！","配送升級"],
   idiom:["看圖猜成語","看圖找線索，答對後讀意思與例句；閱讀不計時。","成語星星"],
   proof: ["小老師批改","圈出錯字、選正字，完成一題蓋一個章。三連擊獲得優秀小老師星章！","星章"],
   monster: ["薪樺夥伴出擊","答對一題，薪樺夥伴出招！","重擊"],
@@ -34,6 +35,7 @@ function resetWorld() {
     drawWorld();
   }
   $("battleMessage").textContent = worlds[world][1];
+  if(world==="sorting"){$("progressLabel").textContent="配送進度";$("hpBar").hidden=true;$("unitLabel").textContent="已配送";$("unitName").textContent="件";}
   if(world==="idiom"){$("progressLabel").textContent="學習進度";$("hpBar").hidden=true;$("unitLabel").textContent="已答對";$("unitName").textContent="題";}
   if(world==="proof"){$("progressLabel").textContent="批改進度";$("hpBar").hidden=true;$("unitLabel").textContent="已批改";$("unitName").textContent="題";}
 }
@@ -120,6 +122,7 @@ function drawTower(scene, animate) {
  scene.setAttribute('aria-label','已堆 '+tower.blocks+' 塊不同形狀的積木');
 }
 function drawWorld(animate=false) {
+  if(world==="sorting"){Sorting.drawScene();return;}
   if(world==="idiom"){Idioms.drawScene();return;}
   if(world==="proof"){Proofreading.drawDesk();return;}
   const photo = world === "photo", scene = $("worldScene");
@@ -144,6 +147,7 @@ function drawWorld(animate=false) {
 }
 function advanceWorld() {
   const bonus = combo>0 && combo%3===0;
+  if(world==="sorting"){$("battleMessage").textContent=bonus?"三連擊！貨物順利送達！":"貨物送對了，繼續下一件！";drawWorld(true);return bonus;}
   if(world==="idiom"){drawWorld(true);return bonus;}
   if(world==="proof"){$("battleMessage").textContent=bonus?"三連擊！獲得優秀小老師星章！":"批改完成，蓋章！";drawWorld(true);return bonus;}
   if (world==="photo") {

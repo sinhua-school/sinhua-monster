@@ -1,6 +1,6 @@
 "use strict";
 const $ = id => document.getElementById(id);
-const labels = {mixed:"加減混合",add:"只練加法",sub:"只練減法",...ChapterMath.labels,...Mandarin.labels,...Polyphones.labels,...TermSubjects.labels,...Idioms.labels,"proof-pro":"小老師專業批改・語境校對"};
+const labels = {mixed:"加減混合",add:"只練加法",sub:"只練減法",...ChapterMath.labels,...Mandarin.labels,...Polyphones.labels,...TermSubjects.labels,...Idioms.labels,...Sorting.labels,"proof-pro":"小老師專業批改・語境校對"};
 const lastGradeMode = {g1:"mixed",g2:"g2kfinal",g3:"g3kfinal",g4:"g4",g5:"g5",g6:"g6"};
 const lessonNames = ["拍拍手","這是誰的？","秋千","大個子，小個子","比一比","小路"];
 const subjects = {strokes:"筆畫",radicals:"部首",paired:"筆畫＋部首",words:"造詞・看字配詞",polyphones:"多音字"};
@@ -140,6 +140,7 @@ let phase = "ready";
 const icon = name => '<svg class="ic" aria-hidden="true"><use href="#i-'+name+'"/></svg>';
 
 function makeDeck(selectedMode,previousChar,skipRange=false) {
+  if(Sorting.topics[selectedMode])return Sorting.deck(selectedMode,previousChar);
   if(Idioms.modes[selectedMode])return Idioms.deck(selectedMode,previousChar);
   if(selectedMode==="proof-pro")return Proofreading.proDeck(previousChar);
   if(!skipRange) { const custom=rangeDeck(selectedMode,previousChar); if(custom)return custom; }
@@ -197,6 +198,8 @@ function setOptions(id, entries, selected) {
 }
 function syncSubjects(grade) {
   $('gradeSelect').parentElement.hidden=world==='idiom';
+  $('sortingMenu').hidden=world!=='sorting';
+  if(world==='sorting'){Sorting.sync(mode);return;}
   const legacy=grade==='g1'&&!Mandarin.modes[mode]&&!ChapterMath.units[mode];
   for(const o of $('upperSubject').options)o.hidden=(['science','social'].includes(o.value)&&Number(grade.slice(1))<3)||(o.value==='legacy'&&grade!=='g1');
   $('firstGradeSubjects').hidden=!legacy||world==='idiom';
@@ -231,8 +234,9 @@ function syncSubjects(grade) {
   try { localStorage.setItem(zhPreferenceKey,JSON.stringify(zhPrefs)); } catch {}
 }
 function newRound(selectedMode) {
-  if(world==='idiom'){selectedMode=Idioms.resolve(selectedMode);if(target)target=Math.min(target,Idioms.rows(selectedMode).length);}
-  else {if(Idioms.modes[selectedMode])selectedMode=LowerCurriculum.firstMath($('gradeSelect').value||'g1');if(target&&target<5)target=5;}
+  if(world==='sorting'){selectedMode=Sorting.resolve(selectedMode,$('gradeSelect').value||'g1');if(target)target=target<=10?10:20;}
+  else if(world==='idiom'){selectedMode=Idioms.resolve(selectedMode);if(target)target=Math.min(target,Idioms.rows(selectedMode).length);}
+  else {if(Idioms.modes[selectedMode]||Sorting.topics[selectedMode])selectedMode=LowerCurriculum.firstMath($('gradeSelect').value||'g1');if(target&&target<5)target=5;}
   selectedMode=Proofreading.modeFor(selectedMode);
   if(!selectedMode||!labels[selectedMode])selectedMode='mixed';
   idiomReading=false;idiomPauseWall=0;document.body.classList.remove('idiomReading');$('idiomReview').hidden=true;
@@ -248,8 +252,8 @@ function newRound(selectedMode) {
   independent = 0;
   combo = 0; bestCombo = 0; mistakes = 0; result = null; saved = false; saveError = "";
   phase = "ready";
-  const grade = world==="idiom" ? ($("gradeSelect").value||"g1") : mode==="proof-pro"?"g4":(Idioms.modes[mode] || Mandarin.modes[mode] || TermSubjects.units[mode] || Object.hasOwn(ChapterMath.labels,mode)) ? mode.slice(0,2) : "g1";
-  if(world!=="idiom")lastGradeMode[grade] = mode;
+  const grade = (world==="idiom"||world==="sorting") ? ($("gradeSelect").value||"g1") : mode==="proof-pro"?"g4":(Idioms.modes[mode] || Mandarin.modes[mode] || TermSubjects.units[mode] || Object.hasOwn(ChapterMath.labels,mode)) ? mode.slice(0,2) : "g1";
+  if(world!=="idiom"&&world!=="sorting")lastGradeMode[grade] = mode;
   syncSubjects(grade);
   $("zhLesson").disabled=!!activeRange(mode);
   $("zhType").disabled=!!activeRange(mode);
@@ -264,7 +268,7 @@ function newRound(selectedMode) {
   else if (mandarin === "paired") lastPairedMode = mode;
   else if (mandarin === "radicals") lastRadicalMode = mode;
   else if (mandarin) lastStrokeMode = mode;
-  else if (grade==="g1") lastMathMode = mode;
+  else if (grade==="g1"&&world!=="sorting") lastMathMode = mode;
   $("mathSubject").setAttribute("aria-pressed",String(!mandarin));
   $("strokeSubject").setAttribute("aria-pressed",String(mandarin === "strokes"));
   $("radicalSubject").setAttribute("aria-pressed",String(mandarin === "radicals"));
@@ -306,6 +310,7 @@ function newRound(selectedMode) {
   $("next").hidden = false;
   Proofreading.syncControls();
   if(world==='idiom'){Idioms.sync(mode);$("upperSubject").disabled=true;$("rangeButton").disabled=true;$("courseNotice").textContent="讀意思與例句時會暫停計時；點下一題再繼續。";}
+  Sorting.sync(mode);
   updateProgress();
 }
 function updateProgress() {
@@ -313,7 +318,7 @@ function updateProgress() {
   $("combo").textContent = combo;
   $("bestCombo").textContent = bestCombo;
   $("comboBar").classList.toggle("onfire",combo >= 3);
-  $("comboMilestone").textContent = "再 "+(3-combo%3)+" 題"+worlds[world][2];
+  $("comboMilestone").textContent = world==="sorting" ? (bestCombo>=9?"超級配送車已解鎖":"最高連擊達 "+(3*(Math.floor(bestCombo/3)+1))+"，配送車升級") : "再 "+(3-combo%3)+" 題"+worlds[world][2];
   updateClock();
 }
 function updateClock() {
@@ -380,7 +385,9 @@ function showQuestion(continuing=false) {
   $("equation").classList.toggle("chapterQuestion",!!q.advanced);
   $("choices").classList.toggle("chapterChoices",!!q.advanced);
   $("choices").classList.toggle("formulaChoices",!!ChapterMath.labels[mode] && q.options.some(option=>String(option).length>=8));
-  if (q.advanced) {
+  if (q.sorting) {
+    // The cargo DOM is retained between turns to avoid flashing.
+  } else if (q.advanced) {
     $("equation").innerHTML = q.wordPractice ? WordZhuyin.html(q.text,q.polyphone?{...q,hideTarget:true}:q) : ChapterMath.html(q.text);
     $("equation").setAttribute("aria-label",q.text+"，"+q.prompt);
   } else if (q.character) {
@@ -408,6 +415,7 @@ function showQuestion(continuing=false) {
   }));
   Proofreading.render(q);
   Idioms.render(q);
+  Sorting.render(q);
   fitAnswerChoices();
 }
 function setHint(open,automatic=false) {
@@ -504,6 +512,7 @@ function choose(value,button) {
     lastCorrection=correctionText(q);
     feedback(lastCorrection,"good");
   }
+  if(q.sorting){Sorting.complete(q,button);return;}
   if(q.idiom){
     idiomReading=true;idiomPauseWall=Date.now();readingPauseStart=performance.now();
     if(target)elapsedTenths=Math.floor((readingPauseStart-startedAt)/100);else remaining=Math.max(0,deadline-idiomPauseWall);
@@ -588,7 +597,7 @@ function showModes() {
     }
   }
   const subject = chineseSubject(mode);
-  if(Idioms.modes[mode]||TermSubjects.units[mode]||mode==="proof-pro"){const note=document.createElement("p");note.textContent=labels[mode];$("dialogBody").append(note);
+  if(Sorting.topics[mode]||Idioms.modes[mode]||TermSubjects.units[mode]||mode==="proof-pro"){const note=document.createElement("p");note.textContent=labels[mode];$("dialogBody").append(note);
   } else if (Mandarin.modes[mode]) {
     const note=document.createElement("p");note.textContent=labels[mode]+"・"+Mandarin.modes[mode].lesson.title;
     $("dialogBody").appendChild(note);
@@ -627,7 +636,7 @@ function showModes() {
   timeOptions.className = "timeOptions";
   timeOptions.setAttribute("role","group");
   timeOptions.setAttribute("aria-label",timerLabel.textContent);
-  for (const value of (target ? (world==="idiom"?raceSizes.filter(n=>n<=Idioms.rows(mode).length):[5,10,20]) : timeLimits)) {
+  for (const value of (target ? (world==="idiom"?raceSizes.filter(n=>n<=Idioms.rows(mode).length):world==="sorting"?[10,20]:[5,10,20]) : timeLimits)) {
     const button = document.createElement("button");
     button.textContent = value+(target ? " 題" : " 秒");
     button.setAttribute("aria-pressed",String(value === (target || pendingDuration)));
@@ -689,7 +698,7 @@ function showResults() {
     art.setAttribute("aria-label",$("beastName").textContent);
     $("dialogBody").appendChild(art);
     const caption = document.createElement("p");
-    caption.textContent = world === "idiom" ? "本局學會 "+completed+" 題成語" : world === "proof" ? "本局完成 "+completed+" 題批改" : world === "photo" ? $("beastName").textContent+"・本局揭曉 "+Math.floor(completed/PHOTO_TILES)+" 張" : "本局增加 "+completed+" 塊・目前堆到 "+tower.blocks+" 塊高";
+    caption.textContent = world === "sorting" ? "本局配送 "+completed+" 件・首次答對 "+independent+" 件・提示／訂正完成 "+(completed-independent)+" 件" : world === "idiom" ? "本局學會 "+completed+" 題成語" : world === "proof" ? "本局完成 "+completed+" 題批改" : world === "photo" ? $("beastName").textContent+"・本局揭曉 "+Math.floor(completed/PHOTO_TILES)+" 張" : "本局增加 "+completed+" 塊・目前堆到 "+tower.blocks+" 塊高";
     $("dialogBody").appendChild(caption);
   }
   const rangeNote=document.createElement("p");rangeNote.className="smallnote";rangeNote.textContent=result.rangeLabel||"預設範圍";$("dialogBody").appendChild(rangeNote);
@@ -717,7 +726,7 @@ function showResults() {
       $("dialogBody").appendChild(line);
     }
     mainAction("只練錯題",()=>{
-      const retry=reviewQuestions.map(q=>({...structuredClone(q),options:StarMath.shuffle(q.options)}));
+      const retry=reviewQuestions.map(q=>({...structuredClone(q),options:q.sorting?[...q.options]:StarMath.shuffle(q.options)}));
       $("dialog").close();newRound(mode);reviewMode=true;target=retry.length;questions=retry;
       $("modeName").textContent="錯題複習・"+target+" 題";start();
     });
@@ -778,8 +787,9 @@ function returnHome() {
 }
 $("homeButton").onclick = returnHome;
 $("dialogHome").onclick = returnHome;
-$("world").onchange = () => { world = $("world").value; newRound(mode); };
-$("gradeSelect").onchange = () => {const g=$("gradeSelect").value;if(world==='idiom'){newRound(Idioms.first(g));return;}newRound((TermSubjects.units[mode]&&Number(g.slice(1))>=3?TermSubjects.first(g,TermSubjects.units[mode].subject):null)||lastGradeMode[g]||LowerCurriculum.firstMath(g));};
+$("world").onchange = () => { world = $("world").value;if(world==="sorting")target=lastTarget=10; newRound(mode); };
+$("sortingTopic").onchange=()=>newRound($("sortingTopic").value);
+$("gradeSelect").onchange = () => {const g=$("gradeSelect").value;if(world==='sorting'){newRound(Sorting.resolve(mode,g));return;}if(world==='idiom'){newRound(Idioms.first(g));return;}newRound((TermSubjects.units[mode]&&Number(g.slice(1))>=3?TermSubjects.first(g,TermSubjects.units[mode].subject):null)||lastGradeMode[g]||LowerCurriculum.firstMath(g));};
 $("upperSubject").onchange = () => {
   const grade=$("gradeSelect").value;
   if(["science","social"].includes($("upperSubject").value)){newRound(TermSubjects.first(grade,$("upperSubject").value));return;}
@@ -833,6 +843,7 @@ $("dialog").addEventListener("click",e => { if (e.target === $("dialog")) $("dia
 document.addEventListener("visibilitychange",tick);
 setInterval(tick,25);
 const initialSubject = window.location.hash.slice(1);
+if(Sorting.topics[initialSubject]){world="sorting";$("world").value=world;$("gradeSelect").value="g"+Sorting.topics[initialSubject].grades[0];target=10;}
 const firstMode=Object.hasOwn(labels,initialSubject) ? initialSubject : !initialSubject && Mandarin.modes[zhPrefs.last] ? zhPrefs.last : "mixed";
 if (Mandarin.modes[firstMode] || firstMode.startsWith("words") || firstMode.startsWith("polyphones")) target=lastTarget=5;
 Family.init();
@@ -846,6 +857,7 @@ newRound(firstMode);
 function fitAnswerChoices(){
  const panel=$("choices"),buttons=[...panel.querySelectorAll(".choice")];
  if(!buttons.length||!panel.offsetWidth)return;
+ if(world==="sorting"){panel.classList.remove("wideAnswerRows");return;}
  panel.classList.remove("wideAnswerRows");
  buttons.forEach(b=>b.classList.remove("allowAnswerWrap"));
  if(buttons.some(b=>b.scrollWidth>b.clientWidth+1))panel.classList.add("wideAnswerRows");

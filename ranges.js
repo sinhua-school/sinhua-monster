@@ -42,7 +42,7 @@ function rangeContext(selectedMode) {
 }
 function zhRangeEmpty(selectedMode,groups){return !!Mandarin.modes[selectedMode]&&!groups[0].some(key=>groups[1].some(type=>Mandarin.lessons[key]?.pools[type]?.length));}
 function activeRange(selectedMode) {
-  if(world==="proof")return null;
+  if(world==="proof"||world==="sorting")return null;
   const context=rangeContext(selectedMode),range=savedRanges[context.key];
   if(!range || range.base!==selectedMode || !Array.isArray(range.groups) || range.groups.length!==context.groups.length) return null;
   const valid=range.groups.every((group,i)=>Array.isArray(group)&&group.length&&new Set(group).size===group.length&&group.every(id=>context.groups[i][1].some(([key])=>key===id)));

@@ -15,6 +15,7 @@ function adventureTitle(stats){
  if(perfect&&combo>=5)tier=5;
  if(perfect&&completed>=goal&&combo>=Math.min(goal,10))tier=6;
  const titles={
+  sorting:["配送小學徒","分貨小幫手","分類小能手","分貨高手","配送達人","超級配送王","閃電分貨大師"],
   idiom:['成語小學徒','看圖小幫手','成語小能手','猜圖高手','成語達人','超級成語王','成語大師'],
   monster:['練習小勇士','挑戰小勇士','打怪小能手','連擊高手','怪獸剋星','超級戰神','無敵戰神'],
   tower:['練習小工匠','積木小幫手','堆高小能手','蓋塔高手','天空建築師','超級蓋塔王','積木世界之王'],
@@ -72,7 +73,7 @@ window.Adventure=(()=>{
   const rule=document.createElement('p');rule.className='awardRule';rule.textContent=award.rule;
   details.insertBefore(rule,summary.nextSibling);details.insertBefore(reason,rule);
   const score=document.createElement('div');score.className='resultScores';
-  for(const [label,value] of [['答對題數',stats.completed],['最高連擊',stats.bestCombo],...(stats.elapsed?[['完成時間',stats.elapsed]]:[])]){const box=document.createElement('div'),n=document.createElement('strong'),l=document.createElement('span');n.textContent=value;l.textContent=label;box.append(n,l);score.append(box);}
+  for(const [label,value] of [...(stats.world==='sorting'?[['首次答對',stats.independent],['提示／訂正完成',stats.completed-stats.independent]]:[['答對題數',stats.completed]]),['最高連擊',stats.bestCombo],...(stats.elapsed?[['完成時間',stats.elapsed]]:[])]){const box=document.createElement('div'),n=document.createElement('strong'),l=document.createElement('span');n.textContent=value;l.textContent=label;box.append(n,l);score.append(box);}
   const actions=document.createElement('div');actions.className='resultActions';again.textContent='再玩一次';again.onclick=()=>{el('dialog').close();newRound(mode);start();};actions.append(again);
   const home=document.createElement('button');home.className='tool';home.textContent='回首頁';home.onclick=returnHome;actions.append(home);
   body.replaceChildren(hero,score,actions,details);
