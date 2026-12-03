@@ -6,17 +6,21 @@
 
 檢核：逐張檢視物件數量與中文字位置；第9題第一稿像劍，重製為單刃玩具刀。十題答對後顯示解圖、意思、例句及閱讀暫停均通過。390×664、768×940 Chromium iframe尺寸檢核無橫向溢出；不是iOS實機測試。原100題答案、難度、注音、意思與例句不變，其他90題保留原圖。
 
-|題號|答案|圖片檔案|檢核|發布批次|
+|題號|答案|圖片檔案|檢核|發布狀態|
 |---|---|---|---|---|
-|rebus-v1-1|一五一十|rebus-art-001.webp|一個五、一個十，兩塊積木；通過|art1|
-|rebus-v1-2|可圈可點|rebus-art-002.webp|一空心圈、一實心點；通過|art1|
-|rebus-v1-3|口是心非|rebus-art-003.webp|口說勾、心旁叉；通過|art1|
-|rebus-v1-4|多此一舉|rebus-art-004.webp|八個此、一個舉；通過|art1|
-|rebus-v1-5|七上八下|rebus-art-005.webp|七在上、八在下；通過|art1|
-|rebus-v1-6|三長兩短|rebus-art-006.webp|三長棒、兩短棒；通過|art1|
-|rebus-v1-7|一心一意|rebus-art-007.webp|一顆心、一個意；通過|art1|
-|rebus-v1-8|三心二意|rebus-art-008.webp|三顆心、兩個意；通過|art1|
-|rebus-v1-9|兩面三刀|rebus-art-009.webp|兩張面具、三把玩具刀；通過|art1|
-|rebus-v1-10|大同小異|rebus-art-010.webp|大同字、小異字；通過|art1|
+|rebus-v1-1|一五一十|rebus-art-001.webp|一個五、一個十，兩塊積木；通過|已上線（art1）|
+|rebus-v1-2|可圈可點|rebus-art-002.webp|一空心圈、一實心點；通過|已上線（art1）|
+|rebus-v1-3|口是心非|rebus-art-003.webp|口說勾、心旁叉；通過|已上線（art1）|
+|rebus-v1-4|多此一舉|rebus-art-004.webp|八個此、一個舉；通過|已上線（art1）|
+|rebus-v1-5|七上八下|rebus-art-005.webp|七在上、八在下；通過|已上線（art1）|
+|rebus-v1-6|三長兩短|rebus-art-006.webp|三長棒、兩短棒；通過|已上線（art1）|
+|rebus-v1-7|一心一意|rebus-art-007.webp|一顆心、一個意；通過|已上線（art1）|
+|rebus-v1-8|三心二意|rebus-art-008.webp|三顆心、兩個意；通過|已上線（art1）|
+|rebus-v1-9|兩面三刀|rebus-art-009.webp|兩張面具、三把玩具刀；通過|已上線（art1）|
+|rebus-v1-10|大同小異|rebus-art-010.webp|大同字、小異字；通過|已上線（art1）|
 
 下一批：rebus-v1-11 至 rebus-v1-20。先核對 art1 部署及素材連結，已上線者跳過，不重製。保持課程選單整併與分貨站全年級內容。
+
+## art1 正式發布驗收
+
+2026-12-03（臺灣時間）：程式與十張圖片已發布。提交 `03f653708b445336aa72a82379ba6e525120dbfe`；GitHub Pages workflow https://github.com/sinhua-school/sinhua-monster/actions/runs/47106470379 顯示 Success，build 與 deploy 均成功。正式站已實際完成答題、解說及結算流程；正式圖檔 rebus-art-001.webp 已確認載入為768×768。累計完成並上線10/100；下次從11題接續。
