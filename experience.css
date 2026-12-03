@@ -56,3 +56,26 @@ body.gameScreen #equation.idiomQuestion .idiomSource{grid-column:1;grid-row:2;ma
 body.gameScreen.idiomMode #choices{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important}
 body.gameScreen.idiomMode #choices.wideAnswerRows{grid-template-columns:1fr!important}
 @media(max-width:600px){body.gameScreen.idiomMode #choices{grid-template-columns:1fr!important;gap:5px!important}body.gameScreen.idiomMode #choices .choice{font-size:26px!important;min-height:45px!important;padding:4px 8px!important;line-height:1.4!important}}
+
+/* Short phrase completion keeps the picture and its lead separate from answers. */
+body.gameScreen.sayingMode #equation.idiomQuestion{grid-template-rows:auto minmax(0,1fr) auto!important}
+body.gameScreen.sayingMode #equation .sayingLead{grid-row:1;grid-column:1;font:700 clamp(21px,2.8vw,30px)/1.55 ClassroomKai,serif;text-align:center;color:#234e48;max-width:100%;white-space:normal}
+body.gameScreen.sayingMode #equation .rebusCard{grid-row:2}
+body.gameScreen.sayingMode #equation .idiomSource{grid-row:3}
+.sayingBlank{white-space:nowrap;color:#906325}.sayingMode #idiomReview strong{white-space:normal;overflow-wrap:anywhere}
+body.gameScreen.sayingMode #choices.sayingFour{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+@media(max-width:600px){body.gameScreen.sayingMode #choices.sayingFour{grid-template-columns:repeat(2,minmax(0,1fr))!important}body.gameScreen.sayingMode #equation .sayingLead{font-size:22px}body.gameScreen.sayingMode #choices .choice:has(.wordRuby){font-size:24px!important}}
+@media(max-height:520px) and (min-width:560px){body.gameScreen.sayingMode #equation .sayingLead{font-size:19px}body.gameScreen.sayingMode #choices{grid-template-columns:1fr!important}body.gameScreen.sayingMode #choices .choice:has(.wordRuby){font-size:22px!important}}
+
+body.gameScreen.sayingMode #choices.sayingFour.wideAnswerRows{grid-template-columns:1fr!important}
+
+@media(max-width:600px){body.gameScreen.sayingMode #choices.sayingFour .choice:has(.wordRuby){font-size:22px!important;padding:4px!important}}
+@media(max-height:520px) and (min-width:560px){body.gameScreen.sayingMode #gameScreen .letter-body{grid-template-columns:minmax(240px,.9fr) minmax(0,1.2fr)!important}body.gameScreen.sayingMode #equation.idiomQuestion{max-height:none!important}body.gameScreen.sayingMode #equation .sayingLead{font-size:19px}body.gameScreen.sayingMode #choices.sayingFour .choice:has(.wordRuby){font-size:22px!important}}
+
+/* Short landscape screens reserve the full height for picture and answers. */
+@media(max-height:520px) and (min-width:560px){body.gameScreen.sayingMode #companion{display:none!important}}
+
+/* Phrase questions use one main panel so longer leads retain picture space. */
+body.gameScreen.sayingMode #worldCard{display:none!important}body.gameScreen.sayingMode #gameScreen{grid-template-columns:minmax(0,1fr)!important}
+
+@media(min-width:900px){body.gameScreen.sayingMode #choices.sayingFour:not(.wideAnswerRows){grid-template-columns:repeat(4,minmax(0,1fr))!important}}

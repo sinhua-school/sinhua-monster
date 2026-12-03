@@ -4,22 +4,45 @@ const Idioms=(()=>{
  data.push(...RebusExtraData);
  WordZhuyin.addPhrases(Object.fromEntries(RebusExtraData.map(q=>[q.value,q.reading])));
  WordZhuyin.addPhrases({"一五一十":["ㄧ","ㄨˇ","ㄧ","ㄕˊ"],"可圈可點":["ㄎㄜˇ","ㄑㄩㄢ","ㄎㄜˇ","ㄉㄧㄢˇ"],"口是心非":["ㄎㄡˇ","ㄕˋ","ㄒㄧㄣ","ㄈㄟ"],"多此一舉":["ㄉㄨㄛ","ㄘˇ","ㄧ","ㄐㄩˇ"],"七上八下":["ㄑㄧ","ㄕㄤˋ","ㄅㄚ","ㄒㄧㄚˋ"],"三長兩短":["ㄙㄢ","ㄔㄤˊ","ㄌㄧㄤˇ","ㄉㄨㄢˇ"],"一心一意":["ㄧ","ㄒㄧㄣ","ㄧ","ㄧˋ"],"三心二意":["ㄙㄢ","ㄒㄧㄣ","ㄦˋ","ㄧˋ"],"兩面三刀":["ㄌㄧㄤˇ","ㄇㄧㄢˋ","ㄙㄢ","ㄉㄠ"],"大同小異":["ㄉㄚˋ","ㄊㄨㄥˊ","ㄒㄧㄠˇ","ㄧˋ"],"異曲同工":["ㄧˋ","ㄑㄩˇ","ㄊㄨㄥˊ","ㄍㄨㄥ"],"左右開弓":["ㄗㄨㄛˇ","ㄧㄡˋ","ㄎㄞ","ㄍㄨㄥ"],"自圓其說":["ㄗˋ","ㄩㄢˊ","ㄑㄧˊ","ㄕㄨㄛ"],"正中下懷":["ㄓㄥˋ","ㄓㄨㄥˋ","ㄒㄧㄚˋ","ㄏㄨㄞˊ"],"舉一反三":["ㄐㄩˇ","ㄧ","ㄈㄢˇ","ㄙㄢ"],"入木三分":["ㄖㄨˋ","ㄇㄨˋ","ㄙㄢ","ㄈㄣ"],"三言兩語":["ㄙㄢ","ㄧㄢˊ","ㄌㄧㄤˇ","ㄩˇ"],"德高望重":["ㄉㄜˊ","ㄍㄠ","ㄨㄤˋ","ㄓㄨㄥˋ"],"無中生有":["ㄨˊ","ㄓㄨㄥ","ㄕㄥ","ㄧㄡˇ"],"裡應外合":["ㄌㄧˇ","ㄧㄥˋ","ㄨㄞˋ","ㄏㄜˊ"],"開門見山":["ㄎㄞ","ㄇㄣˊ","ㄐㄧㄢˋ","ㄕㄢ"],"目中無人":["ㄇㄨˋ","ㄓㄨㄥ","ㄨˊ","ㄖㄣˊ"],"半信半疑":["ㄅㄢˋ","ㄒㄧㄣˋ","ㄅㄢˋ","ㄧˊ"],"四大皆空":["ㄙˋ","ㄉㄚˋ","ㄐㄧㄝ","ㄎㄨㄥ"]});
- const modes={'idiom-rebus-all':{title:'全部字謎',mix:true},'idiom-rebus-warmup':{title:'暖身字謎',level:'warmup'},'idiom-rebus-challenge':{title:'進階字謎',level:'challenge'}};
- const labels=Object.fromEntries(Object.entries(modes).map(([id,m])=>[id,'看圖猜成語・'+m.title]));
+ const sayingData=SayingsData;
+ const categoryNames={idiom:'成語',xiehou:'歇後語',proverb:'俗語／格言',mixed:'混合練習'};
+ for(const q of sayingData){
+  WordZhuyin.addPhrases({[q.lead]:q.leadReading,[q.value]:q.reading});
+  q.distractors.forEach((v,i)=>WordZhuyin.addPhrases({[v]:q.distractorReadings[i]}));
+ }
+ const modes={'idiom-rebus-all':{title:'全部',category:'idiom'},'idiom-rebus-warmup':{title:'入門',category:'idiom',level:'warmup'},'idiom-rebus-challenge':{title:'進階',category:'idiom',level:'challenge'}};
+ for(const category of ['xiehou','proverb','mixed'])for(const [suffix,title] of [['all','全部'],['warmup','入門'],['challenge','進階']])modes['idiom-'+category+'-'+suffix]={title,category,...(suffix==='all'?{}:{level:suffix})};
+ const labels=Object.fromEntries(Object.entries(modes).map(([id,m])=>[id,'看圖猜妙語・'+categoryNames[m.category]+'・'+m.title]));
  const editions={};
- function rows(id){const m=modes[id];return m?data.filter(q=>!m.level||q.level===m.level):[];}
+ function rows(id){const m=modes[id];if(!m)return [];const pool=m.category==='idiom'?data:m.category==='mixed'?[...data,...sayingData]:sayingData.filter(q=>q.category===m.category);return pool.filter(q=>!m.level||q.level===m.level);}
  function first(){return 'idiom-rebus-all';}
  function resolve(id){return modes[id]?id:first();}
+ function selectedCategory(){return modes[mode]?.category||'idiom';}
+ function changeCategory(category){const level=modes[mode]?.level||'all';const prefix=category==='idiom'?'rebus':category;let id='idiom-'+prefix+'-'+level;if(!rows(id).length)id='idiom-'+prefix+'-all';newRound(id);}
  const similarAnswers=[['一石二鳥','一箭雙雕','一舉兩得'],['口是心非','心口不一'],['弦外之音','言外之意','話中有話'],['畫蛇添足','多此一舉']];
- function deck(id,last){return Practice.order(rows(id).map(row=>{const candidates=StarMath.shuffle(data.filter(q=>q.value!==row.value&&q.level===row.level&&!similarAnswers.some(group=>group.includes(row.value)&&group.includes(q.value)))).slice(0,2).map(q=>q.value);return {...row,advanced:true,idiom:true,wordPractice:false,text:'看圖猜成語',prompt:'哪個成語能解開這張字謎？',options:StarMath.shuffle([row.value,...candidates]),hint:row.clue,explanation:row.meaning};}),last);}
+ function deck(id,last){
+  const prepared=rows(id).map(row=>{
+   const saying=!!row.category;
+   const candidates=saying?row.distractors:StarMath.shuffle(data.filter(q=>q.value!==row.value&&q.level===row.level&&!similarAnswers.some(group=>group.includes(row.value)&&group.includes(q.value)))).slice(0,2).map(q=>q.value);
+   return {...row,advanced:true,idiom:true,saying,wordPractice:false,text:saying?row.lead:'看圖猜成語',prompt:saying?'看圖想一想，接下來怎麼說？':'哪個成語能解開這張圖？',options:StarMath.shuffle([row.value,...candidates.slice(0,row.level==='challenge'&&saying&&[row.value,...candidates].every(v=>v.length<=4)?3:2)]),hint:row.clue,explanation:row.meaning};
+  });
+  if(modes[id]?.category==='mixed')return Practice.balanced(['idiom','xiehou','proverb'].map(c=>[prepared.filter(q=>(q.category||'idiom')===c)]),last);
+  return Practice.order(prepared,last);
+ }
  function sync(id){if(!modes[id])return;$('idiomMenu').hidden=phase==='playing'||phase==='finished';$('firstGradeSubjects').hidden=true;$('mathMenu').hidden=true;$('zhMenu').hidden=true;$('termMenu').hidden=true;
-  setOptions('idiomLesson',Object.entries(modes).map(([k,v])=>[k,v.title+'（'+rows(k).length+'題）']),id);
-  $('idiomScopeNote').textContent='共用題庫，不分年級、版本。觀察字的大小、數量、位置與符號；答對後看解圖、意思及例句。';
+  setOptions('idiomCategory',Object.entries(categoryNames),modes[id].category);
+  setOptions('idiomLesson',Object.entries(modes).filter(([k,v])=>v.category===modes[id].category&&rows(k).length).map(([k,v])=>[k,v.title+'（'+rows(k).length+'題）']),id);
+  $('idiomScopeNote').textContent='共用題庫，不分年級版本。成語找線索，歇後語與俗語接下句；答對後讀意思與例句，閱讀不計時。';
  }
- function render(q){document.body.classList.remove('idiomReading');$('equation').classList.toggle('idiomQuestion',!!q.idiom);document.body.classList.toggle('idiomMode',world==='idiom');document.body.classList.toggle('idiomLower',!!q.idiom&&$('idiomRuby').checked);if(!q.idiom)return;if($('idiomRuby').checked){[...$('choices').children].forEach((b,i)=>b.innerHTML=WordZhuyin.html(q.options[i]));}
-  const picture=RebusCards.create(q.kind,q.clue,q.diagram);const label=document.createElement('span');label.className='idiomSource';label.textContent=(q.kind<=10?'插畫圖謎':'字形圖謎')+' · '+(q.level==='warmup'?'暖身':'進階');$('equation').replaceChildren(picture,label);$('equation').setAttribute('aria-label','看圖猜成語，'+q.clue);$('choices').classList.add('zhChoices');
+ function render(q){document.body.classList.remove('idiomReading');$('equation').classList.toggle('idiomQuestion',!!q.idiom);document.body.classList.toggle('idiomMode',world==='idiom');document.body.classList.toggle('sayingMode',!!q.saying);document.body.classList.toggle('idiomLower',!!q.idiom&&$('idiomRuby').checked);if(!q.idiom)return;if($('idiomRuby').checked){[...$('choices').children].forEach((b,i)=>b.innerHTML=WordZhuyin.html(q.options[i]));}
+  const picture=q.saying?SayingsCards.create(q):RebusCards.create(q.kind,q.clue,q.diagram);
+  const label=document.createElement('span');label.className='idiomSource';label.textContent=(q.saying?categoryNames[q.category]:(q.kind<=10?'插畫成語':'成語圖謎'))+' · '+(q.level==='warmup'?'入門':'進階');
+  if(q.saying){const lead=document.createElement('div');lead.className='sayingLead';if($('idiomRuby').checked)lead.innerHTML=WordZhuyin.html(q.lead);else lead.textContent=q.lead;const blank=document.createElement('span');blank.className='sayingBlank';blank.textContent=q.category==='xiehou'?'——？':'，？';lead.append(blank);$('equation').replaceChildren(lead,picture,label);}else $('equation').replaceChildren(picture,label);
+  $('equation').setAttribute('aria-label',(q.saying?q.lead+'，接下句':'看圖猜成語')+'，'+q.clue);$('choices').classList.add('zhChoices');
+  $('choices').classList.toggle('sayingFour',q.saying&&q.options.length===4);
  }
- function review(q){document.body.classList.add('idiomReading');const box=$('idiomReview');box.replaceChildren();for(const [tag,label,text]of [['strong','',q.value],['p','解圖：',q.solution],['p','意思：',q.meaning],['p','例句：',q.example]]){const el=document.createElement(tag);if(q.wordPractice)el.innerHTML=WordZhuyin.html(label+text);else el.textContent=label+text;if(tag==='strong'&&$('idiomRuby').checked)el.innerHTML=WordZhuyin.html(text);box.append(el);}const note=document.createElement('small');note.textContent='閱讀暫停計時 · 看完再點下一題';box.append(note);box.hidden=false;feedback('答對了！讀懂意思，再繼續。','good');}
- function drawScene(){const scene=$('worldScene');scene.className='idiomShelf';scene.replaceChildren();const name=document.createElement('strong');name.textContent='我的成語小書';const count=document.createElement('b');count.textContent=completed+' 題';const note=document.createElement('p');note.textContent='看圖找線索，讀懂再運用。';scene.append(name,count,note);if(phase==='playing'&&answered&&questions[turn]?.idiom){const card=document.createElement('span');card.className='idiomCollected';card.textContent=questions[turn].value;scene.append(card);}$('stage').textContent='看圖・理解・運用';$('beastName').textContent='成語探險';$('hpLabel').textContent=completed+' 題';$('defeated').textContent=completed;}
- return {data,modes,labels,editions,rows,first,resolve,deck,sync,render,review,drawScene};
+
+ function review(q){document.body.classList.add('idiomReading');const box=$('idiomReview');box.replaceChildren();for(const [tag,label,text]of [['strong','',q.full||q.value],['p','解圖：',q.solution],['p','意思：',q.meaning],['p','例句：',q.example]]){const el=document.createElement(tag);if(q.wordPractice)el.innerHTML=WordZhuyin.html(label+text);else el.textContent=label+text;if(tag==='strong'&&$('idiomRuby').checked)el.innerHTML=q.saying?WordZhuyin.html(q.lead)+(q.id==='proverb-v1-4'?'':q.category==='xiehou'?'——':'，')+WordZhuyin.html(q.value):WordZhuyin.html(text);box.append(el);}if(q.sourceUrl){const details=document.createElement('details');const summary=document.createElement('summary');summary.textContent='語句來源與其他說法';const link=document.createElement('a');link.href=q.sourceUrl;link.target='_blank';link.rel='noopener';link.textContent=q.sourceTitle;details.append(summary,link);if(q.aliases?.length){const variants=document.createElement('p');variants.textContent='其他說法：'+q.aliases.join('；');details.append(variants);}box.append(details);}const note=document.createElement('small');note.textContent='閱讀暫停計時 · 看完再點下一題';box.append(note);box.hidden=false;feedback('答對了！讀懂意思，再繼續。','good');}
+ function drawScene(){const scene=$('worldScene');scene.className='idiomShelf';scene.replaceChildren();const name=document.createElement('strong');name.textContent='我的妙語小書';const count=document.createElement('b');count.textContent=completed+' 題';const note=document.createElement('p');note.textContent='看圖找線索，讀懂再運用。';scene.append(name,count,note);if(phase==='playing'&&answered&&questions[turn]?.idiom){const card=document.createElement('span');card.className='idiomCollected';card.textContent=questions[turn].value;scene.append(card);}$('stage').textContent='看圖・理解・運用';$('beastName').textContent='妙語探險';$('hpLabel').textContent=completed+' 題';$('defeated').textContent=completed;}
+ return {data,sayingData,modes,labels,editions,rows,first,resolve,deck,sync,render,review,drawScene,changeCategory};
 })();

@@ -45,7 +45,7 @@ window.CoursePicker=(()=>{
   el('courseSummary').hidden=shared;
   el('courseRangeTools').hidden=shared||world==='proof';
   el('courseNotice').hidden=shared;
-  el('teacherSettings').querySelector('summary').textContent=world==='sorting'?'分貨設定':world==='idiom'?'成語設定':mode==='proof-pro'?'挑戰設定':'課程與範圍';
+  el('teacherSettings').querySelector('summary').textContent=world==='sorting'?'分貨設定':world==='idiom'?'妙語設定':mode==='proof-pro'?'挑戰設定':'課程與範圍';
   // These remain connected for the original game handlers, but are no longer shown.
   el('gradeSelect').parentElement.classList.add('courseLegacy');
   const row=current();

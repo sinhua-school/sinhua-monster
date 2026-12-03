@@ -660,7 +660,7 @@ function showResults() {
     art.setAttribute("aria-label",$("beastName").textContent);
     $("dialogBody").appendChild(art);
     const caption = document.createElement("p");
-    caption.textContent = world === "sorting" ? "本局配送 "+completed+" 件・首次答對 "+independent+" 件・提示／訂正完成 "+(completed-independent)+" 件" : world === "idiom" ? "本局學會 "+completed+" 題成語" : world === "proof" ? "本局完成 "+completed+" 題批改" : world === "photo" ? $("beastName").textContent+"・本局揭曉 "+Math.floor(completed/PHOTO_TILES)+" 張" : "本局增加 "+completed+" 塊・目前堆到 "+tower.blocks+" 塊高";
+    caption.textContent = world === "sorting" ? "本局配送 "+completed+" 件・首次答對 "+independent+" 件・提示／訂正完成 "+(completed-independent)+" 件" : world === "idiom" ? "本局學會 "+completed+" 題妙語" : world === "proof" ? "本局完成 "+completed+" 題批改" : world === "photo" ? $("beastName").textContent+"・本局揭曉 "+Math.floor(completed/PHOTO_TILES)+" 張" : "本局增加 "+completed+" 塊・目前堆到 "+tower.blocks+" 塊高";
     $("dialogBody").appendChild(caption);
   }
   const rangeNote=document.createElement("p");rangeNote.className="smallnote";rangeNote.textContent=result.rangeLabel||"預設範圍";$("dialogBody").appendChild(rangeNote);
@@ -792,6 +792,7 @@ $("termUnit").onchange=()=>newRound($("termUnit").value);
 $("proofLevel").onchange=()=>newRound(mode);
 $("idiomRuby").onchange=()=>{try{localStorage.setItem("sinhua-idiom-ruby",$("idiomRuby").checked?"on":"off");}catch{}};
 try{$("idiomRuby").checked=localStorage.getItem("sinhua-idiom-ruby")!=="off";}catch{}
+$("idiomCategory").onchange=()=>Idioms.changeCategory($("idiomCategory").value);
 $("idiomLesson").onchange=()=>newRound($("idiomLesson").value);
 $("hintButton").onclick = () => setHint($("hint").hidden && $("strokeSteps").hidden);
 $("next").onclick = () => {

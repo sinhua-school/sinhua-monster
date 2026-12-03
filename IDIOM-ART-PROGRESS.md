@@ -24,3 +24,7 @@
 ## art1 正式發布驗收
 
 2026-12-03（臺灣時間）：程式與十張圖片已發布。提交 `03f653708b445336aa72a82379ba6e525120dbfe`；GitHub Pages workflow https://github.com/sinhua-school/sinhua-monster/actions/runs/47106470379 顯示 Success，build 與 deploy 均成功。正式站已實際完成答題、解說及結算流程；正式圖檔 rebus-art-001.webp 已確認載入為768×768。累計完成並上線10/100；下次從11題接續。
+
+## 妙語擴充（2026-12-03）
+
+模式擴充為看圖猜妙語，原100題與原圖像化進度保留。歇後語、俗語／格言另用 xiehou-v1-*、proverb-v1-* ID，詳見 [SAYINGS-PROGRESS.md](SAYINGS-PROGRESS.md)。原排程已合併新範圍，先接續成語第11–20題，全部成語完成後再補新類別；不要將新增妙語算入成語100題完成數。
