@@ -27,6 +27,18 @@ function groupKey(r) { const base=r.target?"q"+r.target:"s"+r.duration;const sor
 function groupName() { if(Sorting.practice())return "不計時練習・"+target+" 件";const name=target ? target+" 題計時賽" : duration+" 秒挑戰";return world==='sorting'?name+"・"+({slow:"慢速",normal:"一般",fast:"快速"}[Sorting.record().sortPace]||"慢速"):name; }
 let combo = 0, bestCombo = 0, mistakes = 0;
 let reviewQuestions = [], reviewMode = false, lastCorrection = "";
+// Rescue is a separate learning session; original scores remain immutable.
+let rescue = null, rescueRoot = null, rescueBatch = [];
+function rescueKey(q) { return q.id || JSON.stringify([q.character,q.radical,q.a,q.op,q.b,q.text,q.value,!!q.nextPart]); }
+function rememberWrong(q) {
+  if (!rescue || reviewMode) return;
+  const key=rescueKey(q);
+  if(!rescue.pending.has(key))rescue.pending.set(key,structuredClone(q));
+}
+function compatibleWorlds(current,key) {
+  if(!['monster','tower','photo'].includes(current)||key==='proof-pro'||Idioms.modes[key]||Sorting.topics[key])return [];
+  return ['monster','tower','photo'].filter(w=>w!==current);
+}
 let result = null, saved = false, saveError = "";
 let playerName = "小勇士";
 function upgradedRanking(m){return m==='proof-pro'||!!TermSubjects.units[m]||!!ChapterMath.units[m]||['mix','read'].includes(Mandarin.modes[m]?.type);}
@@ -233,7 +245,10 @@ function syncSubjects(grade) {
   zhPrefs.last=mode;
   try { localStorage.setItem(zhPreferenceKey,JSON.stringify(zhPrefs)); } catch {}
 }
-function newRound(selectedMode) {
+function newRound(selectedMode, keepRescue=false) {
+  if(reviewMode && rescue){target=rescue.target;duration=rescue.duration;}
+  if(!keepRescue)rescue=null;
+  rescueRoot=null;rescueBatch=[];
   if(world==='sorting'){Sorting.configure();selectedMode=Sorting.resolve(selectedMode,$('gradeSelect').value||'g1');if(target)target=target<=10?10:20;}
   else if(world==='idiom'){selectedMode=Idioms.resolve(selectedMode);if(target)target=Math.min(target,Idioms.rows(selectedMode).length);}
   else {if(Idioms.modes[selectedMode]||Sorting.topics[selectedMode])selectedMode=LowerCurriculum.firstMath($('gradeSelect').value||'g1');if(target&&target<5)target=5;}
@@ -241,7 +256,7 @@ function newRound(selectedMode) {
   if(!selectedMode||!labels[selectedMode])selectedMode='mixed';
   idiomReading=false;idiomPauseWall=0;document.body.classList.remove('idiomReading');$('idiomReview').hidden=true;
   Family.say("ready");
-  if(reviewMode&&world!=="sorting") target=5;
+
   reviewQuestions=[]; reviewMode=false; lastCorrection="";
   mode = selectedMode;
   questions = makeDeck(mode);
@@ -335,6 +350,7 @@ function start() {
   GameAudio.unlock();GameAudio.play("start");
   Family.say("start");
   phase = "playing";
+  if(!reviewMode)rescue={pending:new Map(),rescued:0,target,duration};
   playerName = $("playerName").value.trim().slice(0,12) || "小勇士";
   setPlayControls(true);
   startedAt = performance.now();
@@ -372,6 +388,7 @@ function feedback(message, kind="") {
 function showQuestion(continuing=false) {
   $("idiomReview").hidden=true;$("buddyHint").disabled=false;
   const q = questions[turn];
+  if(!continuing)rescueRoot=structuredClone(q);
   if(phase==="playing"&&!continuing&&!reviewMode) Practice.mark(q);
   $("equation").classList.toggle("zhQuestion",!!Mandarin.modes[mode] || !!q.wordPractice);
   $("equation").classList.toggle("wordQuestion",!!q.wordPractice);
@@ -473,6 +490,7 @@ function choose(value,button) {
   if (phase !== "playing" || answered || button.disabled || !button.isConnected) return;
   const q = questions[turn];
   if (value !== q.value) {
+    rememberWrong(rescueRoot || q);
     if (!reviewQuestions.some(item=>JSON.stringify(item)===JSON.stringify(q))) reviewQuestions.push(structuredClone(q));
     mistakes++;
     GameAudio.play("wrong");
@@ -497,7 +515,7 @@ function choose(value,button) {
   }
   completed++;
   Family.say(combo>1?"combo":"correct");
-  const critical = world === "monster" ? attack() : advanceWorld();
+  const critical = reviewMode ? false : world === "monster" ? attack() : advanceWorld();
   GameAudio.play(critical?"combo":world==="monster"?"correct":world);
   updateProgress();
   for (const b of $("choices").children) b.disabled = true;
@@ -620,6 +638,10 @@ function showModes() {
 function finish() {
   if (phase !== "playing") return;
   phase = "finished";
+  if(reviewMode && rescue){
+    for(const key of rescueBatch.slice(0,completed))if(rescue.pending.delete(key))rescue.rescued++;
+    rescueBatch=[];
+  }
   Family.say("finish");
   GameAudio.play("finish");
   setPlayControls(false);
@@ -679,23 +701,51 @@ function showResults() {
   if(lastCorrection) {
     const line=document.createElement("p");line.className="correction";if(mode.startsWith("words")||mode.startsWith("polyphones"))line.innerHTML=WordZhuyin.html("最近訂正："+lastCorrection);else line.textContent="最近訂正："+lastCorrection;$("dialogBody").appendChild(line);
   }
-  if (reviewQuestions.length) {
+  if (!reviewMode && rescue?.pending.size) {
     const heading=document.createElement("h3");heading.textContent="這次需要再練";$("dialogBody").appendChild(heading);
-    for (const q of reviewQuestions.slice(0,3)) {
+    for (const q of [...rescue.pending.values()].slice(0,3)) {
       const line=document.createElement("p");
       if(q.wordPractice) line.innerHTML=WordZhuyin.html(q.text+" → "+correctionText(q));
       else line.textContent=(q.text || q.character || q.a+q.op+q.b)+" → "+correctionText(q);
       $("dialogBody").appendChild(line);
     }
-    mainAction("只練錯題",()=>{
-      const retry=reviewQuestions.map(q=>({...structuredClone(q),options:q.sorting?[...q.options]:StarMath.shuffle(q.options)}));
-      $("dialog").close();newRound(mode);reviewMode=true;target=retry.length;questions=retry;
-      $("modeName").textContent="錯題複習・"+target+" 題";start();
-    });
+
   }
   if(!Sorting.practice())mainAction("查看排行榜",showLeaderboard);
   mainAction("再挑戰一次",() => { $("dialog").close(); newRound(mode); });
   if(window.Adventure) Adventure.results({completed,independent,bestCombo,mistakes,target,duration,world,reviewMode,elapsed:target&&!Sorting.practice()?secondsText(elapsedTenths):null});
+  renderLearningActions();
+}
+function beginRescue() {
+  if(phase!=='finished'||!rescue?.pending.size)return;
+  const entries=[...rescue.pending.entries()].slice(0,5);
+  const retry=entries.map(([,q])=>structuredClone(q));
+  $('dialog').close();newRound(mode,true);
+  reviewMode=true;target=retry.length;questions=retry;rescueBatch=entries.map(([k])=>k);
+  $('modeName').textContent='錯題救援・'+target+' 題';
+  start();
+}
+function renderLearningActions() {
+  const box=document.createElement('div');box.className='learningActions';
+  const note=document.createElement('p');note.className='smallnote';
+  if(reviewMode)note.textContent='本次救回 '+completed+' 題，累計救回 '+(rescue?.rescued||0)+' 題。原挑戰成績不變。';
+  else note.textContent='完成後可以救回錯題，或保留範圍換個遊戲。';
+  box.append(note);
+  if(rescue?.pending.size){
+    const button=document.createElement('button');button.type='button';button.className='tool';
+    button.textContent='救回錯題（'+Math.min(5,rescue.pending.size)+' 題）';button.onclick=beginRescue;box.append(button);
+    const count=document.createElement('p');count.className='smallnote';count.textContent='還有 '+rescue.pending.size+' 題，每批最多 5 題；只收錄答錯的題目。';box.append(count);
+  }
+  const compatible=compatibleWorlds(world,mode);
+  if(compatible.length){
+    const details=document.createElement('details'),summary=document.createElement('summary');summary.textContent='保留範圍，換個遊戲';details.append(summary);
+    for(const w of compatible){const b=document.createElement('button');b.type='button';b.className='tool';b.textContent=worlds[w][0];b.onclick=()=>{
+      if(phase!=='finished')return;
+      $('dialog').close();world=w;$('world').value=w;newRound(mode);start();
+    };details.append(b);}box.append(details);
+  }else{const p=document.createElement('p');p.className='smallnote';p.textContent='這個題型需要專用玩法；換遊戲請回首頁重新選範圍。';box.append(p);}
+  const actions=$('dialogBody').querySelector('.resultActions');
+  if(actions)actions.after(box);else $('dialogBody').append(box);
 }
 function showLeaderboard() {
   modal("ranking","排行榜","star");

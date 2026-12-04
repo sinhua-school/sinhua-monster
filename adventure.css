@@ -58,3 +58,9 @@ body:not(.gameScreen) .intro{margin:16px 0;}.familyFooter{margin-top:16px;paddin
 @media(prefers-reduced-motion:no-preference){.resultAwardCopy{animation:awardReveal .45s ease-out both;}}
 @keyframes awardReveal{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:490px),(max-height:650px){#dialog[data-kind="finish"] .dialoginner{padding:16px;}#dialog[data-kind="finish"] h2{font-size:24px;margin:8px 0;}.resultHero .familyPortrait{width:60px;height:80px;}.resultHero{padding:10px;gap:9px;}.resultScores{margin:12px 0;}.resultScores>div{padding:10px 4px;}.resultDetails{margin-top:12px;padding-top:4px;}}
+
+/* Learning actions stay readable without widening the result dialog. */
+.learningActions { margin: 12px 0; padding: 12px 0; border-top: 1px solid #c6d8d3; }
+.learningActions button { min-height: 48px; margin: 6px 8px 6px 0; max-width: 100%; white-space: normal; font-size: 1rem; }
+.learningActions summary { cursor: pointer; padding: 12px 0; font-size: 1rem; }
+.learningActions .smallnote { font-size: 1rem; overflow-wrap: anywhere; }
