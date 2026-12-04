@@ -43,6 +43,7 @@ const MentalMath=(()=>{
  for(const p of [10,20,25,50,75])for(const n of [20,40,60,80,100]){
   const v=n*p/100;add(6,`${n} 的 ${p}%`,v,[v+1,v+5],`${p}% 就是 ${p}/100；${n}×${p}/100＝${v}。`);
  }
+ for(const [key,rows]of Object.entries(pools))ChapterMath.pools[key]=rows;
  const original=ChapterMath.makeDeck;
  ChapterMath.makeDeck=(key,last)=>pools[key]?Practice.balanced([[pools[key]]],last):original(key,last);
  return {names,descriptions,pools};

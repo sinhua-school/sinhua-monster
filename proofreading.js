@@ -35,6 +35,7 @@ const Proofreading=(()=>{
  }
  function complete(q){$('equation').setAttribute('aria-label',q.proof.fixed+'，批改完成');$('equation').querySelector('.proofLabel').textContent='✓ 批改完成';$('equation').querySelectorAll('button').forEach(b=>b.disabled=true);feedback('訂正：'+q.value+'。批改完成！','good');if(q.professional){const note=document.createElement('div');note.className='proofReview';const heading=document.createElement('strong');heading.textContent='上一題校對解析：'+q.value;const text=document.createElement('p');text.textContent=q.explanation;note.append(heading,text);$('worldScene').append(note);}}
  function modeFor(m){
+  if(world==="proof"&&$("proofLevel").value==="math")return "g6visual-proof";
   if(world!=="proof")return m==="proof-pro"?"g4zhn7-word":m;
   if($("proofLevel").value==="professional")return "proof-pro";
   const keys=Object.keys(Mandarin.modes).filter(k=>Mandarin.modes[k].type==='word'&&Mandarin.modes[k].lesson.pools.word?.length);
@@ -50,6 +51,7 @@ const Proofreading=(()=>{
   if(on){
    $('upperSubject').disabled=true;$('zhType').disabled=true;$('rangeButton').disabled=true;
    for(const option of [...$('zhLesson').options])if(!Mandarin.modes[option.value+'-word'])option.remove();
+   if(mode==='g6visual-proof'){$('lessonSummary').textContent='六年級扇形：找錯誤步驟、選訂正方式。';return;}
    if(!pro)$('lessonSummary').textContent='小老師批改：選擇有改錯題的課次（含新增低年級題庫）。';
   }
  }
@@ -60,7 +62,7 @@ const Proofreading=(()=>{
   const stamps=document.createElement('div');stamps.className='proofStamps';
   for(let i=0;i<Math.min(completed,12);i++){const stamp=document.createElement('span');stamp.textContent='✓';stamps.append(stamp);}scene.append(stamps);
   const stars=document.createElement('p');stars.textContent='最高連擊 '+bestCombo+' 題'+(combo>0&&combo%3===0?' · ★ 優秀小老師':'');scene.append(stars);
-  $('stage').textContent='圈錯字・選正字';$('beastName').textContent='小老師批改';$('hpLabel').textContent=completed+' 題';$('defeated').textContent=completed;
+  $('stage').textContent=mode==='g6visual-proof'?'找錯步驟・選訂正':'圈錯字・選正字';$('beastName').textContent='小老師批改';$('hpLabel').textContent=completed+' 題';$('defeated').textContent=completed;
  }
  function proDeck(last){return Practice.balanced([['single','clean','double'].map(type=>ProfessionalProof.filter(q=>q.proofTask===type))],last).slice(0,15).map(q=>structuredClone(q));}
  return {render,complete,modeFor,syncControls,drawDesk,proDeck};

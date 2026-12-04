@@ -252,9 +252,10 @@ function newRound(selectedMode, keepRescue=false) {
   if(world==='sorting'){Sorting.configure();selectedMode=Sorting.resolve(selectedMode,$('gradeSelect').value||'g1');if(target)target=target<=10?10:20;}
   else if(world==='idiom'){selectedMode=Idioms.resolve(selectedMode);if(target)target=Math.min(target,Idioms.rows(selectedMode).length);}
   else {if(Idioms.modes[selectedMode]||Sorting.topics[selectedMode])selectedMode=LowerCurriculum.firstMath($('gradeSelect').value||'g1');if(target&&target<5)target=5;}
+  if(world!=='proof'&&MathVisual.modes[selectedMode]?.proof)selectedMode='g6visual-all';
   selectedMode=Proofreading.modeFor(selectedMode);
   if(!selectedMode||!labels[selectedMode])selectedMode='mixed';
-  idiomReading=false;idiomPauseWall=0;document.body.classList.remove('idiomReading');$('idiomReview').hidden=true;
+  idiomReading=false;idiomPauseWall=0;document.body.classList.remove('idiomReading');$('idiomReview').hidden=true;$('idiomReview').setAttribute('aria-label','妙語意思與例句');
   Family.say("ready");
 
   reviewQuestions=[]; reviewMode=false; lastCorrection="";
@@ -276,7 +277,7 @@ function newRound(selectedMode, keepRescue=false) {
   $("firstGradeSubjects").hidden = grade !== "g1" || !!Mandarin.modes[mode] || !!ChapterMath.units[mode] || world==="idiom";
   $("mathNote").hidden = !["g6","g6length","g6area"].includes(mode);
   $("scope").textContent = FirstMath.labels[mode] ? "一年級・"+FirstMath.labels[mode] : ChapterMath.units[mode] ? ChapterMath.labels[mode] : ChapterMath.scopes[grade] || "10 以內加減法";
-  if(MentalMath.pools[mode]||TermSubjects.units[mode]||Idioms.modes[mode])$("scope").textContent=labels[mode];
+  if(MentalMath.pools[mode]||MathVisual.modes[mode]||TermSubjects.units[mode]||Idioms.modes[mode])$("scope").textContent=labels[mode];
   const mandarin = chineseSubject(mode);
   if (mandarin === "polyphones") lastPolyphoneMode = mode;
   else if (mandarin === "words") lastWordMode = mode;
@@ -436,6 +437,7 @@ function showQuestion(continuing=false) {
   Proofreading.render(q);
   Idioms.render(q);
   Sorting.render(q);
+  MathVisual.render(q);
   fitAnswerChoices();
 }
 function setHint(open,automatic=false) {
@@ -534,10 +536,10 @@ function choose(value,button) {
     feedback(lastCorrection,"good");
   }
   if(q.sorting){Sorting.complete(q,button);return;}
-  if(q.idiom){
+  if(q.idiom||q.mathVisual){
     idiomReading=true;idiomPauseWall=Date.now();readingPauseStart=performance.now();
     if(target)elapsedTenths=Math.floor((readingPauseStart-startedAt)/100);else remaining=Math.max(0,deadline-idiomPauseWall);
-    updateClock();advanceAt=Infinity;Idioms.review(q);$('buddyHint').disabled=true;$('hintButton').hidden=true;
+    updateClock();advanceAt=Infinity;if(q.mathVisual)MathVisual.review(q);else Idioms.review(q);$('buddyHint').disabled=true;$('hintButton').hidden=true;
     $('next').hidden=false;$('next').textContent=target&&completed===target?'查看成績':'下一題';
     return;
   }

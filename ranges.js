@@ -6,6 +6,8 @@ try {
   if(value && typeof value==="object" && !Array.isArray(value)) savedRanges=value;
 } catch {}
 function rangeContext(selectedMode) {
+  if(MathVisual.modes[selectedMode]){const entries=Object.entries(MathVisual.modes).filter(([k,v])=>!v.proof&&v.type!=="all").map(([k])=>[k,ChapterMath.labels[k]]);return {key:"g6visual-v1",groups:[["看圖題型",entries]],defaults:[selectedMode==="g6visual-all"?entries.map(([k])=>k):[selectedMode]]};}
+  if(MentalMath.pools[selectedMode])return {key:selectedMode,groups:[["心算",[[selectedMode,ChapterMath.labels[selectedMode]]]]],defaults:[[selectedMode]]};
   if(TermSubjects.units[selectedMode]){const unit=TermSubjects.units[selectedMode];const entries=Object.entries(TermSubjects.units).filter(([,u])=>u.edition===unit.edition&&!u.mix).map(([k,u])=>[k,u.title]);return {key:unit.edition,groups:[["複習主題",entries]],defaults:[unit.mix?entries.map(([k])=>k):[selectedMode]]};}
   if(selectedMode.startsWith("polyphones")){
     const keys=Polyphones.keysFor(selectedMode);
@@ -30,7 +32,7 @@ function rangeContext(selectedMode) {
     const grade=selectedMode.slice(0,2);
     const unit=ChapterMath.units[selectedMode];
     if(unit){const entries=Object.entries(ChapterMath.units).filter(([,u])=>u.edition===unit.edition&&!u.mix).map(([key,u])=>[key,'第 '+u.num+' 單元 '+u.title]);return {key:unit.edition+'final',groups:[['期末單元',entries]],defaults:[unit.mix?entries.map(([k])=>k):[selectedMode]]};}
-    const entries=Object.entries(ChapterMath.labels).filter(([key])=>key.startsWith(grade)&&key!==grade&&!ChapterMath.units[key]);
+    const entries=Object.entries(ChapterMath.labels).filter(([key])=>key.startsWith(grade)&&key!==grade&&!ChapterMath.units[key]&&!MathVisual.modes[key]&&!MentalMath.pools[key]);
     return {key:grade,groups:[["數學單項",entries]],defaults:[selectedMode===grade?entries.map(([key])=>key):[selectedMode]]};
   }
   const subject=chineseSubject(selectedMode);
