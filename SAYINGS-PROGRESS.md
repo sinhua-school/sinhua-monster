@@ -1,5 +1,7 @@
 # 妙語題庫與圖像化進度
 
+最新（2026-12-04）：art2已上線，圖像化40/160（成語20/100、歇後語10/30、俗語／格言10/30）。現有120項。下一批成語21–30；下列sayings1為歷史記錄。
+
 更新：2026-12-03（Asia/Taipei），批次 sayings1。
 
 ## 範圍與續作
@@ -57,17 +59,22 @@
 
 |ID|圖片|來源|逐題檢核|發布提交／狀態|
 |---|---|---|---|---|
-|rebus-v1-11|rebus-art-011.webp|原題 idioms.js；原創生成插畫 art2|兩種材料、兩橋、兩車，方法不同效果相同；人物肢體完整|本機通過，待發布；提交待填|
-|rebus-v1-12|rebus-art-012.webp|原題 idioms.js；原創生成插畫 art2|左右各一張弓，對稱拉開；無箭、無裁切|本機通過，待發布；提交待填|
-|rebus-v1-13|rebus-art-013.webp|原題 idioms.js；原創生成插畫 art2|八個說字對話框圍成圓，數量及文字位置正確|本機通過，待發布；提交待填|
-|rebus-v1-14|rebus-art-014.webp|原題 idioms.js；原創生成插畫 art2|九格櫃中央正、下方懷；位置正確|本機通過，待發布；提交待填|
-|rebus-v1-15|rebus-art-015.webp|原題 idioms.js；原創生成插畫 art2|兩手舉一，底下3旋轉180度；肢體完整|本機通過，待發布；提交待填|
-|rebus-v1-16|rebus-art-016.webp|原題 idioms.js；原創生成插畫 art2|墨跡入木剖面，三分文字疊加；標示誇張示意|本機通過，待發布；提交待填|
-|rebus-v1-17|rebus-art-017.webp|原題 idioms.js；原創生成插畫 art2|三言兩語，共五框；數量及文字正確|本機通過，待發布；提交待填|
-|rebus-v1-18|rebus-art-018.webp|原題 idioms.js；原創生成插畫 art2|德高望重天平，左輕高右重低；修正字標位置後通過|本機通過，待發布；提交待填|
-|rebus-v1-19|rebus-art-019.webp|原題 idioms.js；原創生成插畫 art2|空箱變出有，原本無；避免以魔術誤解成語意思|本機通過，待發布；提交待填|
-|rebus-v1-20|rebus-art-020.webp|原題 idioms.js；原創生成插畫 art2|應在屋裡、合在屋外；兩角色伸手配合，肢體完整|本機通過，待發布；提交待填|
+|rebus-v1-11|rebus-art-011.webp|原題 idioms.js；原創生成插畫 art2|兩種材料、兩橋、兩車，方法不同效果相同；人物肢體完整|已上線；`f768d2c424d7cec8aed019017801bac283be7b40`|
+|rebus-v1-12|rebus-art-012.webp|原題 idioms.js；原創生成插畫 art2|左右各一張弓，對稱拉開；無箭、無裁切|已上線；`f768d2c424d7cec8aed019017801bac283be7b40`|
+|rebus-v1-13|rebus-art-013.webp|原題 idioms.js；原創生成插畫 art2|八個說字對話框圍成圓，數量及文字位置正確|已上線；`f768d2c424d7cec8aed019017801bac283be7b40`|
+|rebus-v1-14|rebus-art-014.webp|原題 idioms.js；原創生成插畫 art2|九格櫃中央正、下方懷；位置正確|已上線；`f768d2c424d7cec8aed019017801bac283be7b40`|
+|rebus-v1-15|rebus-art-015.webp|原題 idioms.js；原創生成插畫 art2|兩手舉一，底下3旋轉180度；肢體完整|已上線；`f768d2c424d7cec8aed019017801bac283be7b40`|
+|rebus-v1-16|rebus-art-016.webp|原題 idioms.js；原創生成插畫 art2|墨跡入木剖面，三分文字疊加；標示誇張示意|已上線；`f768d2c424d7cec8aed019017801bac283be7b40`|
+|rebus-v1-17|rebus-art-017.webp|原題 idioms.js；原創生成插畫 art2|三言兩語，共五框；數量及文字正確|已上線；`f768d2c424d7cec8aed019017801bac283be7b40`|
+|rebus-v1-18|rebus-art-018.webp|原題 idioms.js；原創生成插畫 art2|德高望重天平，左輕高右重低；修正字標位置後通過|已上線；`f768d2c424d7cec8aed019017801bac283be7b40`|
+|rebus-v1-19|rebus-art-019.webp|原題 idioms.js；原創生成插畫 art2|空箱變出有，原本無；避免以魔術誤解成語意思|已上線；`f768d2c424d7cec8aed019017801bac283be7b40`|
+|rebus-v1-20|rebus-art-020.webp|原題 idioms.js；原創生成插畫 art2|應在屋裡、合在屋外；兩角色伸手配合，肢體完整|已上線；`f768d2c424d7cec8aed019017801bac283be7b40`|
 
 驗證：test-sayings.cjs、test-idiom-art2.cjs、test-sorting.cjs、test-sorting-flow.cjs、JS語法與diff檢查通過。Chromium iframe模擬390×664、844×390、768×940、1024×650、1366×900，每尺寸完成十題作答→解說→下一題→結算，50次圖檔載入與解圖驗證，無橫向溢出，按鈕至少51px；固定題數與限時閱讀停表通過。不是手機或iPad實機。
 
-狀態：素材與程式本機通過，正式部署尚待確認。已驗證上線數仍為成語10/100、歇後語10/30、俗語／格言10/30；本批確認上線後才改為20/100、10/30、10/30（40/160）。續作優先完成art2發布，再做rebus-v1-21～30。不重製既有10題或20則妙語。
+狀態：art2已發布並完成正式站驗收。圖像化上線數為成語20/100、歇後語10/30、俗語／格言10/30，合計40/160；現有題庫仍120項，另40項尚未擴充。下一批rebus-v1-21～30；不重製已完成項目。
+
+
+### art2 正式部署驗證
+
+2026-12-04（臺灣時間約20:01），提交 `f768d2c424d7cec8aed019017801bac283be7b40`，Pages [run 47330206548](https://github.com/sinhua-school/sinhua-monster/actions/runs/47330206548) 顯示 Success，build/deploy成功（總49秒）。正式站 index.html、rebus-cards.js、idioms.js 及十張圖片的下載SHA-256皆與已測試檔案相同。正式站實際完成入口→成語進階→答對→閱讀停表→下一題；第14題新插畫與新解圖已目視核對，倒數閱讀期間保持不變。四類選單、100/10/10/120題數核對通過。
