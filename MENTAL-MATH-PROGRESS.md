@@ -10,3 +10,6 @@
 驗證：三個JS語法、選項唯一與正解存在、六池可抽題、既有 test-sayings.cjs / test-sorting.cjs / test-sorting-flow.cjs通過。瀏覽器 Chromium iframe 模擬390×664、844×390、768×940、1024×650、1366×900；各尺寸六年級快捷開始、選項呈現、範圍標示、返回及無橫向溢出通過。10題答對結算與60秒挑戰設定通過。非iPad/iPhone實機驗證。測試頁 tests/mental-qa.html 為本機驗收用途，會寫入該測試來源的本機成績，勿在正式站學生存檔執行。
 
 發布前已 fetch main，與基底一致。GitHub connector寫入403，改用已登入GitHub網頁差異上傳。部署狀態：待正式Pages確認；確認前不視為已上線。原四階段樂園／美術／妙語排程進度不改動。
+
+## 正式部署確認
+2026-12-04 18:36（台灣時間）：功能提交 34124a038094599becc708ef501b172db5993d69；Pages run 47317421209 顯示 Success，51秒。正式站 https://sinhua-school.github.io/sinhua-monster/ 已確認心算入口、六個年級按鈕、點五年級即開始10題及答對自動換題／連擊。已上線。上述待確認狀態由本節取代；本次驗收頁只留於獨立本機 checkout，未發布測試頁。
