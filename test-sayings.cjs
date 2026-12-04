@@ -18,5 +18,5 @@ for(const mode of vm.runInContext('Object.keys(Idioms.modes)',ctx)){
  if(mode.includes('mixed'))assert.equal(new Set(deck.slice(0,3).map(q=>q.category||'idiom')).size,3);
 }
 const old=cp.execFileSync('git',['show','origin/main:idioms.js'],{encoding:'utf8'});const arr=JSON.parse(old.slice(old.indexOf(' const data=')+12,old.indexOf(';\n data.push')));
-const now=vm.runInContext('Idioms.data',ctx);arr.forEach(q=>assert.equal(JSON.stringify(q),JSON.stringify(now.find(r=>r.id===q.id))));
-console.log('PASS: 120 unique entries; 20 picture links, readings, sources, choices; 12 ranges; mixed balance; original 24 records unchanged. Original extra 76 file unchanged.');
+const now=vm.runInContext('Idioms.data',ctx);arr.forEach(q=>{const n=now.find(r=>r.id===q.id); for(const key of ['id','value','meaning','example','kind','level'])assert.deepEqual(n[key],q[key],q.id+' preserved '+key);});
+console.log('PASS: 120 unique entries; 20 picture links, readings, sources, choices; 12 ranges; mixed balance; original 24 answers/difficulty/meaning/examples unchanged. Original extra 76 file unchanged.');

@@ -23,6 +23,21 @@ const RebusCards=(()=>{
    }
    return svg;
   }
+  if(kind>=11&&kind<=20){
+   el('image',{href:'rebus-art-'+String(kind).padStart(3,'0')+'.webp',x:0,y:0,width:320,height:320,preserveAspectRatio:'xMidYMid meet'});
+   const ink={fill:'#173d39','font-weight':700};
+   switch(kind){
+    case 13:for(const [x,y] of [[160,40],[260,85],[278,162],[255,246],[160,280],[65,246],[42,162],[65,85]])text('說',x,y,36,ink);break;
+    case 14:text('正',162,154,42,{...ink,fill:'#fffdf0'});text('懷',162,239,38,ink);break;
+    case 15:text('一',160,48,64,ink);text('3',160,267,46,{...ink,transform:'rotate(180 160 267)','font-family':'sans-serif'});break;
+    case 16:text('三',283,192,26,ink);text('分',283,225,26,ink);break;
+    case 17:for(const x of [54,160,266])text('言',x,99,58,ink);for(const x of [94,224])text('語',x,232,62,ink);break;
+    case 18:text('德',55,137,29,ink);text('望',259,210,42,ink);break;
+    case 19:text('無',64,59,35,ink);text('有',202,104,47,ink);break;
+    case 20:text('應',111,199,35,ink);text('合',267,202,35,ink);break;
+   }
+   return svg;
+  }
   if(Array.isArray(diagram)){
    for(const item of diagram){
     const stroke=item.color||'#183e40';
