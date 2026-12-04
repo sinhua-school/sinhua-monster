@@ -276,7 +276,7 @@ function newRound(selectedMode, keepRescue=false) {
   $("firstGradeSubjects").hidden = grade !== "g1" || !!Mandarin.modes[mode] || !!ChapterMath.units[mode] || world==="idiom";
   $("mathNote").hidden = !["g6","g6length","g6area"].includes(mode);
   $("scope").textContent = FirstMath.labels[mode] ? "一年級・"+FirstMath.labels[mode] : ChapterMath.units[mode] ? ChapterMath.labels[mode] : ChapterMath.scopes[grade] || "10 以內加減法";
-  if(TermSubjects.units[mode]||Idioms.modes[mode])$("scope").textContent=labels[mode];
+  if(MentalMath.pools[mode]||TermSubjects.units[mode]||Idioms.modes[mode])$("scope").textContent=labels[mode];
   const mandarin = chineseSubject(mode);
   if (mandarin === "polyphones") lastPolyphoneMode = mode;
   else if (mandarin === "words") lastWordMode = mode;
