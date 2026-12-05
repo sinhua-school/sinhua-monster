@@ -1,0 +1,3036 @@
+{
+  "checkedAt": "2026-12-05",
+  "status": "候選對照，未核定者不可跨版本擴大抽題",
+  "groups": [
+    {
+      "canonicalId": "g4nfinal9|2.05＋0.8|答案是多少？",
+      "signatureHash": "b07a085935a8348623f1",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|2－0.25|答案是多少？",
+      "signatureHash": "7103e9338ce0c35eb608",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|2 公尺 6 公分|等於幾公尺？",
+      "signatureHash": "557399cdd5df13054798",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|2.06 和 2.60|哪個數較大？",
+      "signatureHash": "4887cce3cb02cff6b687",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|3.05＋0.8|答案是多少？",
+      "signatureHash": "95eb4c638422bebd2218",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|3－0.25|答案是多少？",
+      "signatureHash": "8e8a6827e835557b261b",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|3 公尺 6 公分|等於幾公尺？",
+      "signatureHash": "62d226d774e2b50f163d",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|3.06 和 3.60|哪個數較大？",
+      "signatureHash": "596f8ff691e687ddf4ef",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|4.05＋0.8|答案是多少？",
+      "signatureHash": "97de728556d38c8ee538",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|4－0.25|答案是多少？",
+      "signatureHash": "779f0ba6e12490073b91",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|4 公尺 6 公分|等於幾公尺？",
+      "signatureHash": "35a3086ea401481f66d6",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|4.06 和 4.60|哪個數較大？",
+      "signatureHash": "5beff11647b71736ff9a",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|5.05＋0.8|答案是多少？",
+      "signatureHash": "ab920b0c3fd0d0c0276b",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|5－0.25|答案是多少？",
+      "signatureHash": "9e1fd6cdef784d5cb675",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|5 公尺 6 公分|等於幾公尺？",
+      "signatureHash": "cff755be0f2d603018d1",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|5.06 和 5.60|哪個數較大？",
+      "signatureHash": "e07a7c034de83c0b7488",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|6.05＋0.8|答案是多少？",
+      "signatureHash": "a760c4014d595eac769d",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|6－0.25|答案是多少？",
+      "signatureHash": "a5f54e17fda83c12b274",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|6 公尺 6 公分|等於幾公尺？",
+      "signatureHash": "0deec84763054b99158d",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|6.06 和 6.60|哪個數較大？",
+      "signatureHash": "ace4f63ee9da1b643e1e",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|7.05＋0.8|答案是多少？",
+      "signatureHash": "f47f24a3bbb4a6361758",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|7－0.25|答案是多少？",
+      "signatureHash": "a408ba1640c20faa3cfd",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|7 公尺 6 公分|等於幾公尺？",
+      "signatureHash": "a210520988cf24a3598a",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|7.06 和 7.60|哪個數較大？",
+      "signatureHash": "7a84931e1438961a849e",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|8.05＋0.8|答案是多少？",
+      "signatureHash": "41773f9a11854aa98101",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|8－0.25|答案是多少？",
+      "signatureHash": "0d06e90b904b392532b0",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|8 公尺 6 公分|等於幾公尺？",
+      "signatureHash": "5509900764e1f3fe44e5",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g4nfinal9|8.06 和 8.60|哪個數較大？",
+      "signatureHash": "84dae1fca1085208e216",
+      "unitIds": [
+        "g4nfinal9",
+        "g4hfinal9"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal6|3/4－1/8|選最簡分數",
+      "signatureHash": "755a39a2294c49839cf9",
+      "unitIds": [
+        "g5nfinal6",
+        "g5hfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal6|水壺有 1/2 公升，再倒入 1/4 公升|合計幾公升？",
+      "signatureHash": "3359ad023e6a53c0140e",
+      "unitIds": [
+        "g5nfinal6",
+        "g5hfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal6|1/2＋1/4|選最簡分數",
+      "signatureHash": "d2689a905e14e378d2e0",
+      "unitIds": [
+        "g5nfinal6",
+        "g5hfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal6|1/2＋1/4|先把 1/2 通分成哪個分數？",
+      "signatureHash": "f4e4594eaa79fd72e19c",
+      "unitIds": [
+        "g5nfinal6",
+        "g5hfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal6|3/4－1/12|選最簡分數",
+      "signatureHash": "f2b5e630607a35f70e65",
+      "unitIds": [
+        "g5nfinal6",
+        "g5hfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal6|水壺有 1/2 公升，再倒入 1/6 公升|合計幾公升？",
+      "signatureHash": "b2891c779b06b9b0242a",
+      "unitIds": [
+        "g5nfinal6",
+        "g5hfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal6|1/2＋1/6|選最簡分數",
+      "signatureHash": "8b542f08c35b99c65839",
+      "unitIds": [
+        "g5nfinal6",
+        "g5hfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal6|1/2＋1/6|先把 1/2 通分成哪個分數？",
+      "signatureHash": "f331907e93c626a6b05b",
+      "unitIds": [
+        "g5nfinal6",
+        "g5hfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal6|分母不同的分數相加|第一步要怎麼做？",
+      "signatureHash": "d2ee5bfcb7a86d563aa1",
+      "unitIds": [
+        "g5nfinal6",
+        "g5hfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal6|通分後，分母相同|兩個分數相減時，分母怎麼做？",
+      "signatureHash": "f6b2ee7bfb72f30b1686",
+      "unitIds": [
+        "g5nfinal6",
+        "g5hfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|（2＋2）×3|答案是多少？",
+      "signatureHash": "56250b122b11c76a5516",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|99×2|答案是多少？",
+      "signatureHash": "a2b39817e7e9ede11df1",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|三次得分 20、30、40|平均幾分？",
+      "signatureHash": "ecd3637bf79fce436eb2",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|12÷2÷3|答案是多少？",
+      "signatureHash": "f332c03fda086f860f24",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|（3＋2）×3|答案是多少？",
+      "signatureHash": "1e1170b5ea87c46683af",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|99×3|答案是多少？",
+      "signatureHash": "308477d844e1b0578bf5",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|三次得分 30、40、50|平均幾分？",
+      "signatureHash": "9945ea2b39584b264ada",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|18÷2÷3|答案是多少？",
+      "signatureHash": "bc599956cb20a6fa2eb3",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|（4＋2）×3|答案是多少？",
+      "signatureHash": "9aecedd4f168a256243f",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|99×4|答案是多少？",
+      "signatureHash": "128b3c701f6bb3060c7b",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|三次得分 40、50、60|平均幾分？",
+      "signatureHash": "3c22d59e745686fc2e16",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|24÷2÷3|答案是多少？",
+      "signatureHash": "2c2437da16db2f684afa",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|（5＋2）×3|答案是多少？",
+      "signatureHash": "9d643637d17df86b3376",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|99×5|答案是多少？",
+      "signatureHash": "0c170fa91fcedc760db7",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|三次得分 50、60、70|平均幾分？",
+      "signatureHash": "c2c2669b0a1624545ae4",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|30÷2÷3|答案是多少？",
+      "signatureHash": "b3d00fc36af95379aea1",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|（6＋2）×3|答案是多少？",
+      "signatureHash": "ea9945e6ef5098e9c464",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|99×6|答案是多少？",
+      "signatureHash": "8c790105c01df666cb8f",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|三次得分 60、70、80|平均幾分？",
+      "signatureHash": "bf7f1b9c91b11a8f2ffb",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|36÷2÷3|答案是多少？",
+      "signatureHash": "fadae8b8ce329401aaba",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|（7＋2）×3|答案是多少？",
+      "signatureHash": "93a8ed18a8fc383deb64",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|99×7|答案是多少？",
+      "signatureHash": "d51a2103e376ceb07d9b",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|三次得分 70、80、90|平均幾分？",
+      "signatureHash": "6833fbec1184c2337d8e",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|42÷2÷3|答案是多少？",
+      "signatureHash": "457bc08c1aad50861049",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|（8＋2）×3|答案是多少？",
+      "signatureHash": "2851561211ef20014d43",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|99×8|答案是多少？",
+      "signatureHash": "0687da1df62b292cee63",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|三次得分 80、90、100|平均幾分？",
+      "signatureHash": "fbf0545d54a0d5ce6b2c",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal7|48÷2÷3|答案是多少？",
+      "signatureHash": "7c66c984e7f7d4623634",
+      "unitIds": [
+        "g5nfinal7",
+        "g5hfinal6"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|三角形底 4 公分，高 5 公分|面積幾平方公分？",
+      "signatureHash": "0c176e404bc876e7c488",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|平行四邊形底 2 公分，高 6 公分|面積幾平方公分？",
+      "signatureHash": "c28251c84a2a0960a41a",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|梯形上底 2、下底 4、高 4（公分）|面積的算式？",
+      "signatureHash": "b5b0a0f08fc9434cefea",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|長方形面積 40，挖去三角形面積 10（平方公分）|剩下的面積是多少？",
+      "signatureHash": "5fba65a1c4d9a3d8efa6",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|兩個三角形高相同，乙的底是甲的 2 倍|乙的面積是甲的幾倍？",
+      "signatureHash": "f778857e1e1156a62cd7",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|三角形底 6 公分，高 5 公分|面積幾平方公分？",
+      "signatureHash": "827fdbe5192fc48e6c2c",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|平行四邊形底 3 公分，高 6 公分|面積幾平方公分？",
+      "signatureHash": "9346bb1efa245bdad573",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|梯形上底 3、下底 5、高 4（公分）|面積的算式？",
+      "signatureHash": "3198e1121424c8160970",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|長方形面積 60，挖去三角形面積 15（平方公分）|剩下的面積是多少？",
+      "signatureHash": "73d6b093bcec41b12a16",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|兩個三角形高相同，乙的底是甲的 3 倍|乙的面積是甲的幾倍？",
+      "signatureHash": "e82eaa57744ae45096c7",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|三角形底 8 公分，高 5 公分|面積幾平方公分？",
+      "signatureHash": "b0907f4ac3cc0433606c",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|平行四邊形底 4 公分，高 6 公分|面積幾平方公分？",
+      "signatureHash": "677b33cf5caa977f9dfd",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|梯形上底 4、下底 6、高 4（公分）|面積的算式？",
+      "signatureHash": "23ea6259d55935984af5",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|長方形面積 80，挖去三角形面積 20（平方公分）|剩下的面積是多少？",
+      "signatureHash": "53750934ecb44be5cc6d",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|兩個三角形高相同，乙的底是甲的 4 倍|乙的面積是甲的幾倍？",
+      "signatureHash": "3cbcbe027c186bd3e232",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|三角形底 10 公分，高 5 公分|面積幾平方公分？",
+      "signatureHash": "43ba8876661f29d3dd79",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|平行四邊形底 5 公分，高 6 公分|面積幾平方公分？",
+      "signatureHash": "d8e1b227c405d2054325",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|梯形上底 5、下底 7、高 4（公分）|面積的算式？",
+      "signatureHash": "750972df05642f857bd8",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|長方形面積 100，挖去三角形面積 25（平方公分）|剩下的面積是多少？",
+      "signatureHash": "5e2717d2a25f31a900a9",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|兩個三角形高相同，乙的底是甲的 5 倍|乙的面積是甲的幾倍？",
+      "signatureHash": "465812fb57a0738185fa",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|三角形底 12 公分，高 5 公分|面積幾平方公分？",
+      "signatureHash": "82765d71735588f478e9",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|平行四邊形底 6 公分，高 6 公分|面積幾平方公分？",
+      "signatureHash": "263343f9602126fd00d2",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|梯形上底 6、下底 8、高 4（公分）|面積的算式？",
+      "signatureHash": "3c249969c2f24e8fec96",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|長方形面積 120，挖去三角形面積 30（平方公分）|剩下的面積是多少？",
+      "signatureHash": "c3a5e6abf2295bc10edc",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|兩個三角形高相同，乙的底是甲的 6 倍|乙的面積是甲的幾倍？",
+      "signatureHash": "2fcd18b58dd0324b59d2",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|三角形底 14 公分，高 5 公分|面積幾平方公分？",
+      "signatureHash": "f6c0dd5fd58853a5f439",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|平行四邊形底 7 公分，高 6 公分|面積幾平方公分？",
+      "signatureHash": "5504c921c7ff2bddc1d8",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|梯形上底 7、下底 9、高 4（公分）|面積的算式？",
+      "signatureHash": "b1039f559531bfe805e8",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|長方形面積 140，挖去三角形面積 35（平方公分）|剩下的面積是多少？",
+      "signatureHash": "5d43e87093f3cee5bc17",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|兩個三角形高相同，乙的底是甲的 7 倍|乙的面積是甲的幾倍？",
+      "signatureHash": "8e48656ee6e97d9cd123",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|三角形底 16 公分，高 5 公分|面積幾平方公分？",
+      "signatureHash": "5437e21571e61d0168a8",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|平行四邊形底 8 公分，高 6 公分|面積幾平方公分？",
+      "signatureHash": "abfac37f5bb4db34ec58",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|梯形上底 8、下底 10、高 4（公分）|面積的算式？",
+      "signatureHash": "c62644ff43f26bc3d9b7",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|長方形面積 160，挖去三角形面積 40（平方公分）|剩下的面積是多少？",
+      "signatureHash": "3c65e2df5e720af4eb63",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g5nfinal8|兩個三角形高相同，乙的底是甲的 8 倍|乙的面積是甲的幾倍？",
+      "signatureHash": "e3aa4ea8cc321365aa91",
+      "unitIds": [
+        "g5nfinal8",
+        "g5hfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal6|半徑 2 公分（圓周率 3.14）|圓面積的算式？",
+      "signatureHash": "90d91c700e638283e4af",
+      "unitIds": [
+        "g6nfinal6",
+        "g6kfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal6|半徑 2 公分（圓周率 3.14）|半圓面積的算式？",
+      "signatureHash": "6084bc76c7473a745595",
+      "unitIds": [
+        "g6nfinal6",
+        "g6kfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal6|兩個不重疊的圓，半徑都是 2 公分|合計面積的算式？",
+      "signatureHash": "46ed9bc058719ecdc5be",
+      "unitIds": [
+        "g6nfinal6",
+        "g6kfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal6|半徑 3 公分（圓周率 3.14）|圓面積的算式？",
+      "signatureHash": "c4fe5e70c85a514516dc",
+      "unitIds": [
+        "g6nfinal6",
+        "g6kfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal6|半徑 3 公分（圓周率 3.14）|半圓面積的算式？",
+      "signatureHash": "bdd66687a20743bcd7f1",
+      "unitIds": [
+        "g6nfinal6",
+        "g6kfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal6|兩個不重疊的圓，半徑都是 3 公分|合計面積的算式？",
+      "signatureHash": "97b61f31e0369ed661d7",
+      "unitIds": [
+        "g6nfinal6",
+        "g6kfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal6|半徑 4 公分（圓周率 3.14）|圓面積的算式？",
+      "signatureHash": "8bf862a9de19c961eaaf",
+      "unitIds": [
+        "g6nfinal6",
+        "g6kfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal6|半徑 4 公分（圓周率 3.14）|半圓面積的算式？",
+      "signatureHash": "42a39c871597c81f029f",
+      "unitIds": [
+        "g6nfinal6",
+        "g6kfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal6|兩個不重疊的圓，半徑都是 4 公分|合計面積的算式？",
+      "signatureHash": "c40082e9f5df96cf3ba9",
+      "unitIds": [
+        "g6nfinal6",
+        "g6kfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal6|半徑 5 公分（圓周率 3.14）|圓面積的算式？",
+      "signatureHash": "b01d0e6a9b47fe4966d7",
+      "unitIds": [
+        "g6nfinal6",
+        "g6kfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal6|半徑 5 公分（圓周率 3.14）|半圓面積的算式？",
+      "signatureHash": "abdf76f2155a4c659a95",
+      "unitIds": [
+        "g6nfinal6",
+        "g6kfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal6|兩個不重疊的圓，半徑都是 5 公分|合計面積的算式？",
+      "signatureHash": "f522cf44bdcf7a0d24ed",
+      "unitIds": [
+        "g6nfinal6",
+        "g6kfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal6|半徑 6 公分（圓周率 3.14）|圓面積的算式？",
+      "signatureHash": "417631ee2b746523a7e1",
+      "unitIds": [
+        "g6nfinal6",
+        "g6kfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal6|半徑 6 公分（圓周率 3.14）|半圓面積的算式？",
+      "signatureHash": "2af953823f11b1a9c053",
+      "unitIds": [
+        "g6nfinal6",
+        "g6kfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal6|兩個不重疊的圓，半徑都是 6 公分|合計面積的算式？",
+      "signatureHash": "810f718d6dd212e5414b",
+      "unitIds": [
+        "g6nfinal6",
+        "g6kfinal7"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|240 公尺，走了 4 分鐘|分速幾公尺？",
+      "signatureHash": "2b7b1043eb3e2451f21c",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|分速 20 公尺，走 5 分鐘|走了幾公尺？",
+      "signatureHash": "60eb34baa7d0cc12e570",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|時速 12 公里|換成分速（公尺）的算式？",
+      "signatureHash": "cb588386e4af6bc15d51",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|走 200 公尺，分速 40 公尺|需要幾分鐘？",
+      "signatureHash": "66a563a2519d6fc15e6d",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|360 公尺，走了 4 分鐘|分速幾公尺？",
+      "signatureHash": "ddfa997f547875ace68e",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|分速 30 公尺，走 5 分鐘|走了幾公尺？",
+      "signatureHash": "09f9b10db5c368d58dd3",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|時速 18 公里|換成分速（公尺）的算式？",
+      "signatureHash": "e4b2592cb50a4c98c16d",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|走 300 公尺，分速 60 公尺|需要幾分鐘？",
+      "signatureHash": "800bfe0735717b370ce4",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|480 公尺，走了 4 分鐘|分速幾公尺？",
+      "signatureHash": "3becc159232c48a0db2d",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|分速 40 公尺，走 5 分鐘|走了幾公尺？",
+      "signatureHash": "73351f95e8532a084765",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|時速 24 公里|換成分速（公尺）的算式？",
+      "signatureHash": "5561025867ac80674044",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|走 400 公尺，分速 80 公尺|需要幾分鐘？",
+      "signatureHash": "fefbf63b91bcc367f49e",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|600 公尺，走了 4 分鐘|分速幾公尺？",
+      "signatureHash": "3057a1b3e792825460a3",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|分速 50 公尺，走 5 分鐘|走了幾公尺？",
+      "signatureHash": "f174686e95c50759ef8d",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|時速 30 公里|換成分速（公尺）的算式？",
+      "signatureHash": "1af354ee5f1f6915dfc5",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|走 500 公尺，分速 100 公尺|需要幾分鐘？",
+      "signatureHash": "d7487e7d591318714cab",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|720 公尺，走了 4 分鐘|分速幾公尺？",
+      "signatureHash": "cdf0f44fae89651fcd97",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|分速 60 公尺，走 5 分鐘|走了幾公尺？",
+      "signatureHash": "ec1101e6ad1f3705089f",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|時速 36 公里|換成分速（公尺）的算式？",
+      "signatureHash": "268b3c0594151c8047fc",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|走 600 公尺，分速 120 公尺|需要幾分鐘？",
+      "signatureHash": "5c8027f862bc32680235",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|840 公尺，走了 4 分鐘|分速幾公尺？",
+      "signatureHash": "eab99081f456dd9d39da",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|分速 70 公尺，走 5 分鐘|走了幾公尺？",
+      "signatureHash": "b8287183a3d21b224f81",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|時速 42 公里|換成分速（公尺）的算式？",
+      "signatureHash": "5568b50841ab428f5594",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|走 700 公尺，分速 140 公尺|需要幾分鐘？",
+      "signatureHash": "37c5ca7ac364ca85c840",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|960 公尺，走了 4 分鐘|分速幾公尺？",
+      "signatureHash": "67b82b2348e9acbe0597",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|分速 80 公尺，走 5 分鐘|走了幾公尺？",
+      "signatureHash": "1a4a09f40b22e7df864a",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|時速 48 公里|換成分速（公尺）的算式？",
+      "signatureHash": "37cd09cb6a7731990547",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|走 800 公尺，分速 160 公尺|需要幾分鐘？",
+      "signatureHash": "f590dedd60ae338a499e",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g6nfinal7|同一段路，去程 4 分鐘、回程 6 分鐘|哪一程平均速率較快？",
+      "signatureHash": "bef1bcf73407b5fd9cb7",
+      "unitIds": [
+        "g6nfinal7",
+        "g6kfinal8"
+      ]
+    },
+    {
+      "canonicalId": "g4scienceku3q0",
+      "signatureHash": "6523eb88a44fe06151e8",
+      "unitIds": [
+        "g4scienceku3",
+        "g4sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g4scienceku3q1",
+      "signatureHash": "8ac028ad8b3de2601979",
+      "unitIds": [
+        "g4scienceku3",
+        "g4sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g4scienceku3q2",
+      "signatureHash": "4b70094b72568478f2d5",
+      "unitIds": [
+        "g4scienceku3",
+        "g4sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g4scienceku3q3",
+      "signatureHash": "0d80396d09ecf3e6ed15",
+      "unitIds": [
+        "g4scienceku3",
+        "g4sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g4scienceku3q4",
+      "signatureHash": "3cac2af64908af547538",
+      "unitIds": [
+        "g4scienceku3",
+        "g4sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g4scienceku3q5",
+      "signatureHash": "be6d6dbc1cf054a51f67",
+      "unitIds": [
+        "g4scienceku3",
+        "g4sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g4scienceku3q6",
+      "signatureHash": "df86b720dca5f6665986",
+      "unitIds": [
+        "g4scienceku3",
+        "g4sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g4scienceku3q7",
+      "signatureHash": "22863acdf18529d7ef4e",
+      "unitIds": [
+        "g4scienceku3",
+        "g4sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g4scienceku3q8",
+      "signatureHash": "f1bf660f4562ff1a6af9",
+      "unitIds": [
+        "g4scienceku3",
+        "g4sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g4scienceku3q9",
+      "signatureHash": "91f7cb05e0cb135be184",
+      "unitIds": [
+        "g4scienceku3",
+        "g4sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g4scienceku3q10",
+      "signatureHash": "9d7edc9e10908de8b770",
+      "unitIds": [
+        "g4scienceku3",
+        "g4sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g4scienceku3q11",
+      "signatureHash": "16c25849509ea39dd1e6",
+      "unitIds": [
+        "g4scienceku3",
+        "g4sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g4scienceku3:scenario-v2:0",
+      "signatureHash": "fe994142444a455f38d6",
+      "unitIds": [
+        "g4scienceku3",
+        "g4sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g4scienceku3:scenario-v2:1",
+      "signatureHash": "0e0ec1e26a34f68e9c59",
+      "unitIds": [
+        "g4scienceku3",
+        "g4sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g4scienceku3:scenario-v2:2",
+      "signatureHash": "d6362d421ad9d99a8c26",
+      "unitIds": [
+        "g4scienceku3",
+        "g4sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g6scienceku4q0",
+      "signatureHash": "67155361434177870ee0",
+      "unitIds": [
+        "g6scienceku4",
+        "g6sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g6scienceku4q1",
+      "signatureHash": "24575d74767ef4096d57",
+      "unitIds": [
+        "g6scienceku4",
+        "g6sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g6scienceku4q2",
+      "signatureHash": "e339ef74c2b6d3316b80",
+      "unitIds": [
+        "g6scienceku4",
+        "g6sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g6scienceku4q3",
+      "signatureHash": "c864c06b9a0870dcbefc",
+      "unitIds": [
+        "g6scienceku4",
+        "g6sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g6scienceku4q4",
+      "signatureHash": "17d95bab9024ae329a3f",
+      "unitIds": [
+        "g6scienceku4",
+        "g6sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g6scienceku4q5",
+      "signatureHash": "145e7df9741d9d8dcdaa",
+      "unitIds": [
+        "g6scienceku4",
+        "g6sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g6scienceku4q6",
+      "signatureHash": "b5f40ce45202a26b9a63",
+      "unitIds": [
+        "g6scienceku4",
+        "g6sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g6scienceku4q7",
+      "signatureHash": "fc46458dade2b817abb4",
+      "unitIds": [
+        "g6scienceku4",
+        "g6sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g6scienceku4q8",
+      "signatureHash": "909f2f57cc2547cff7ab",
+      "unitIds": [
+        "g6scienceku4",
+        "g6sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g6scienceku4q9",
+      "signatureHash": "0403abd6cdf5f5d370b0",
+      "unitIds": [
+        "g6scienceku4",
+        "g6sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g6scienceku4q10",
+      "signatureHash": "8d863aaf99ba228eb97d",
+      "unitIds": [
+        "g6scienceku4",
+        "g6sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g6scienceku4q11",
+      "signatureHash": "f82ba2dcf770429a169e",
+      "unitIds": [
+        "g6scienceku4",
+        "g6sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g6scienceku4:scenario-v2:24",
+      "signatureHash": "659fac201561932208cc",
+      "unitIds": [
+        "g6scienceku4",
+        "g6sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g6scienceku4:scenario-v2:25",
+      "signatureHash": "e79ad9084d91d3d98f53",
+      "unitIds": [
+        "g6scienceku4",
+        "g6sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g6scienceku4:scenario-v2:26",
+      "signatureHash": "fcad6eaa0165f6840b05",
+      "unitIds": [
+        "g6scienceku4",
+        "g6sciencehu4"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn7:compose-concise:燈光",
+      "signatureHash": "beebb9b8b46ece7d9f30",
+      "unitIds": [
+        "g4zhn7-mix",
+        "g6zhn8-mix",
+        "g6zhn11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn7:compose-concise:懷念",
+      "signatureHash": "665f4570b533a413b6bb",
+      "unitIds": [
+        "g4zhn7-mix",
+        "g5zhh10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn7:compose-concise:不知",
+      "signatureHash": "5028a3c20197029cd8a4",
+      "unitIds": [
+        "g4zhn7-mix",
+        "g4zhh7-mix",
+        "g4zhh8-mix",
+        "g6zhk8-mix",
+        "g4zhh10-mix",
+        "g4zhn9-mix",
+        "g4zhn10-mix",
+        "g4zhk11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn7:compose-concise:記得",
+      "signatureHash": "6d1e04150a4c637637e8",
+      "unitIds": [
+        "g4zhn7-mix",
+        "g4zhn9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn7:poly-concise:禁:不禁",
+      "signatureHash": "0b0bd387474eae886f3f",
+      "unitIds": [
+        "g4zhn7-mix",
+        "g4zhh7-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn7:poly-concise:禁:禁止",
+      "signatureHash": "592ae59a55b550ed8a99",
+      "unitIds": [
+        "g4zhn7-mix",
+        "g4zhh7-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn7:poly-concise:禁:禁令",
+      "signatureHash": "4a16f8f3adc874f50055",
+      "unitIds": [
+        "g4zhn7-mix",
+        "g4zhh7-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn7:poly-concise:禁:禁區",
+      "signatureHash": "d2f4b6fe9b3c9d8a741c",
+      "unitIds": [
+        "g4zhn7-mix",
+        "g4zhh7-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn7:radical:11",
+      "signatureHash": "32200c4b90f385af5e0d",
+      "unitIds": [
+        "g4zhn7-mix",
+        "g4zhh7-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn7:radical:12",
+      "signatureHash": "8de567d353d009de6c2f",
+      "unitIds": [
+        "g4zhn7-mix",
+        "g4zhh7-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn7:strokes:11",
+      "signatureHash": "d9588e280de5980102a4",
+      "unitIds": [
+        "g4zhn7-mix",
+        "g4zhh7-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn7:strokes:12",
+      "signatureHash": "b313a8e9a21bc5856a6b",
+      "unitIds": [
+        "g4zhn7-mix",
+        "g4zhh7-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn8:compose:6",
+      "signatureHash": "b462a5fa56c6e6a1c7cd",
+      "unitIds": [
+        "g4zhn8-mix",
+        "g4zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn8:compose-concise:陣地",
+      "signatureHash": "96f5c82dcf39668beadb",
+      "unitIds": [
+        "g4zhn8-mix",
+        "g5zhn10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn8:compose-concise:糧草",
+      "signatureHash": "994461ee30b3ca3edeb0",
+      "unitIds": [
+        "g4zhn8-mix",
+        "g6zhk11-mix",
+        "g4zhn11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn8:compose-concise:院子",
+      "signatureHash": "407da91e7cda89519532",
+      "unitIds": [
+        "g4zhn8-mix",
+        "g4zhh8-mix",
+        "g4zhn11-mix",
+        "g6zhn10-mix",
+        "g4zhk11-mix",
+        "g4zhk12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn8:poly-concise:嚇:驚嚇",
+      "signatureHash": "83d6ac69cc2c6d652b4f",
+      "unitIds": [
+        "g4zhn8-mix",
+        "g6zhk8-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn8:poly-concise:嚇:恐嚇",
+      "signatureHash": "0852d6aa8c57c71906e7",
+      "unitIds": [
+        "g4zhn8-mix",
+        "g6zhk8-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn8:poly-concise:嚇:嚇唬",
+      "signatureHash": "3e9885bf8addfa90a669",
+      "unitIds": [
+        "g4zhn8-mix",
+        "g6zhk8-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn8:poly-concise:嚇:威嚇",
+      "signatureHash": "d33d3ab376155622816e",
+      "unitIds": [
+        "g4zhn8-mix",
+        "g6zhk8-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn8:poly-concise:散:散步",
+      "signatureHash": "a0d56c3a1e8305be6ced",
+      "unitIds": [
+        "g4zhn8-mix",
+        "g4zhh9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn8:poly-concise:散:分散",
+      "signatureHash": "a7a7fea3ff1567bfdbf2",
+      "unitIds": [
+        "g4zhn8-mix",
+        "g4zhh9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn8:poly-concise:散:散會",
+      "signatureHash": "ef07dacd608023db7c57",
+      "unitIds": [
+        "g4zhn8-mix",
+        "g4zhh9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn8:poly-concise:散:懶散",
+      "signatureHash": "2bae669a3c1d2ae98ac7",
+      "unitIds": [
+        "g4zhn8-mix",
+        "g4zhh9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn8:poly-concise:散:閒散",
+      "signatureHash": "84aef02e821dc5266756",
+      "unitIds": [
+        "g4zhn8-mix",
+        "g4zhh9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn8:poly-concise:散:散文",
+      "signatureHash": "71332ef8646bc16f11eb",
+      "unitIds": [
+        "g4zhn8-mix",
+        "g4zhh9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn8:radical:13",
+      "signatureHash": "ff194f90ce4891aa055f",
+      "unitIds": [
+        "g4zhn8-mix",
+        "g4zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn8:radical:14",
+      "signatureHash": "3850aa2957e2bf0459f3",
+      "unitIds": [
+        "g4zhn8-mix",
+        "g4zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn8:strokes:13",
+      "signatureHash": "386987c22973950aa3e5",
+      "unitIds": [
+        "g4zhn8-mix",
+        "g4zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn8:strokes:14",
+      "signatureHash": "44ce57774ef093bf77a9",
+      "unitIds": [
+        "g4zhn8-mix",
+        "g4zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhk7:compose-concise:入口",
+      "signatureHash": "46a31f7d9f8bfa645394",
+      "unitIds": [
+        "g4zhk7-mix",
+        "g4zhh8-mix",
+        "g6zhn11-mix",
+        "g4zhk11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhk7:compose-concise:釀造",
+      "signatureHash": "5bef7902ac2feb98d726",
+      "unitIds": [
+        "g4zhk7-mix",
+        "g4zhk8-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhk7:compose-concise:模型",
+      "signatureHash": "1a72833c506b16563b2e",
+      "unitIds": [
+        "g4zhk7-mix",
+        "g4zhk8-mix",
+        "g5zhh10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhk7:compose-concise:知識",
+      "signatureHash": "61a4f433f883e1e413e5",
+      "unitIds": [
+        "g4zhk7-mix",
+        "g4zhh8-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhk7:compose-concise:零用",
+      "signatureHash": "ca5037a041ae7bc285a0",
+      "unitIds": [
+        "g4zhk7-mix",
+        "g4zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhk7:poly-concise:薄:微薄",
+      "signatureHash": "b21b721d6d07f5389549",
+      "unitIds": [
+        "g4zhk7-mix",
+        "g5zhn11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhk7:poly-concise:薄:薄荷",
+      "signatureHash": "184e98d0a80388a8c4ef",
+      "unitIds": [
+        "g4zhk7-mix",
+        "g5zhn11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhk7:poly-concise:薄:單薄",
+      "signatureHash": "8041f68694183b38a4aa",
+      "unitIds": [
+        "g4zhk7-mix",
+        "g5zhn11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhk7:poly-concise:薄:薄弱",
+      "signatureHash": "bb84ee1f06b95160a401",
+      "unitIds": [
+        "g4zhk7-mix",
+        "g5zhn11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhk7:radical:6",
+      "signatureHash": "39896bec5c9ee723bf84",
+      "unitIds": [
+        "g4zhk7-mix",
+        "g4zhk8-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhk7:radical:7",
+      "signatureHash": "9661fd1b911ca083ae1d",
+      "unitIds": [
+        "g4zhk7-mix",
+        "g4zhk8-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhk7:radical:18",
+      "signatureHash": "a0f63a401b9700c8f046",
+      "unitIds": [
+        "g4zhk7-mix",
+        "g4zhk8-mix",
+        "g4zhk9-mix",
+        "g4zhk10-mix",
+        "g4zhk11-mix",
+        "g4zhk12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhk7:radical:19",
+      "signatureHash": "8f6c1127fe4059449a4b",
+      "unitIds": [
+        "g4zhk7-mix",
+        "g4zhk8-mix",
+        "g4zhk9-mix",
+        "g4zhk10-mix",
+        "g4zhk11-mix",
+        "g4zhk12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhk7:strokes:6",
+      "signatureHash": "71c428232810c8e1f8f6",
+      "unitIds": [
+        "g4zhk7-mix",
+        "g4zhk8-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhk7:strokes:7",
+      "signatureHash": "36859c622680c54f2cce",
+      "unitIds": [
+        "g4zhk7-mix",
+        "g4zhk8-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhk7:strokes:18",
+      "signatureHash": "435a98b51561fa7ba678",
+      "unitIds": [
+        "g4zhk7-mix",
+        "g4zhk8-mix",
+        "g4zhk9-mix",
+        "g4zhk10-mix",
+        "g4zhk11-mix",
+        "g4zhk12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhk7:strokes:19",
+      "signatureHash": "76efd75a60623d8abdbd",
+      "unitIds": [
+        "g4zhk7-mix",
+        "g4zhk8-mix",
+        "g4zhk9-mix",
+        "g4zhk10-mix",
+        "g4zhk11-mix",
+        "g4zhk12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhk8:compose-concise:下降",
+      "signatureHash": "9514522344f4dad6fdc9",
+      "unitIds": [
+        "g4zhk8-mix",
+        "g4zhh7-mix",
+        "g6zhk7-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhk8:compose-concise:營地",
+      "signatureHash": "fd130896477f564440ee",
+      "unitIds": [
+        "g4zhk8-mix",
+        "g4zhk9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhk8:compose-concise:紅色",
+      "signatureHash": "17e0f45e4dd04f3d3640",
+      "unitIds": [
+        "g4zhk8-mix",
+        "g4zhn10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh7:compose-concise:熄火",
+      "signatureHash": "98a3ab2964179d3df0b6",
+      "unitIds": [
+        "g4zhh7-mix",
+        "g5zhk11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh8:compose-concise:腫大",
+      "signatureHash": "c06a9877d1e359069784",
+      "unitIds": [
+        "g4zhh8-mix",
+        "g5zhh10-mix",
+        "g4zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh8:compose-concise:袖子",
+      "signatureHash": "08a95a60b1483d96b84d",
+      "unitIds": [
+        "g4zhh8-mix",
+        "g4zhk11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhn7:compose-concise:計畫",
+      "signatureHash": "84133b82209eeaa27128",
+      "unitIds": [
+        "g5zhn7-mix",
+        "g6zhn9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhn7:compose-concise:鐵罐",
+      "signatureHash": "7bebbf40abe5fb611d87",
+      "unitIds": [
+        "g5zhn7-mix",
+        "g4zhk12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhn7:compose-concise:欄杆",
+      "signatureHash": "c9ffb0e7a8eea21fa052",
+      "unitIds": [
+        "g5zhn7-mix",
+        "g6zhk12-mix",
+        "g5zhh12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhn7:compose-concise:春天",
+      "signatureHash": "62f97b17396bac85f59f",
+      "unitIds": [
+        "g5zhn7-mix",
+        "g4zhh12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhn7:compose-concise:保持",
+      "signatureHash": "bcac7662e5e462c22e20",
+      "unitIds": [
+        "g5zhn7-mix",
+        "g6zhn7-mix",
+        "g5zhk9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhn8:compose-concise:丞相",
+      "signatureHash": "a29fdc5a3f79e71856f4",
+      "unitIds": [
+        "g5zhn8-mix",
+        "g4zhh10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhn8:compose-concise:旋轉",
+      "signatureHash": "e290b0efc19ebbc8e4eb",
+      "unitIds": [
+        "g5zhn8-mix",
+        "g4zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhn8:compose-concise:韻律",
+      "signatureHash": "cff40398b023cabb75b5",
+      "unitIds": [
+        "g5zhn8-mix",
+        "g4zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhn8:poly-concise:旋:旋律",
+      "signatureHash": "045b322c47eba6793b35",
+      "unitIds": [
+        "g5zhn8-mix",
+        "g4zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhn8:poly-concise:旋:旋風",
+      "signatureHash": "10518a2b7a2157cd7ccf",
+      "unitIds": [
+        "g5zhn8-mix",
+        "g4zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhn8:poly-concise:旋:旋轉",
+      "signatureHash": "1d4e6e77953a3f7e168f",
+      "unitIds": [
+        "g5zhn8-mix",
+        "g4zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhn8:poly-concise:旋:盤旋",
+      "signatureHash": "ca3da06ec8543e161d85",
+      "unitIds": [
+        "g5zhn8-mix",
+        "g4zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhn8:poly-concise:扁:扁平",
+      "signatureHash": "7c2ee51973a88c49f07b",
+      "unitIds": [
+        "g5zhn8-mix",
+        "g4zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhn8:poly-concise:扁:扁舟",
+      "signatureHash": "23dceec340ca808cd287",
+      "unitIds": [
+        "g5zhn8-mix",
+        "g4zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhn8:radical:5",
+      "signatureHash": "0b33533071bd980ff3f0",
+      "unitIds": [
+        "g5zhn8-mix",
+        "g4zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhn8:radical:6",
+      "signatureHash": "2130e417d1a9e933b821",
+      "unitIds": [
+        "g5zhn8-mix",
+        "g4zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhn8:strokes:5",
+      "signatureHash": "f191960549c8171756b0",
+      "unitIds": [
+        "g5zhn8-mix",
+        "g4zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhn8:strokes:6",
+      "signatureHash": "3c9cea44fdf5cceef785",
+      "unitIds": [
+        "g5zhn8-mix",
+        "g4zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk7:proof-final:鄰居",
+      "signatureHash": "2d09eda469cf3c24d12d",
+      "unitIds": [
+        "g5zhk7-mix",
+        "g5zhh8-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk7:compose:7",
+      "signatureHash": "e47807f91cf65e0cf73a",
+      "unitIds": [
+        "g5zhk7-mix",
+        "g5zhh8-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk7:compose-concise:披風",
+      "signatureHash": "c0789e89642f0e22f2c1",
+      "unitIds": [
+        "g5zhk7-mix",
+        "g5zhh11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk7:compose-concise:疲倦",
+      "signatureHash": "f79e682e89a180410cd5",
+      "unitIds": [
+        "g5zhk7-mix",
+        "g6zhk12-mix",
+        "g6zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk7:compose-concise:鄰近",
+      "signatureHash": "6a5c1cc83646a7e0c92f",
+      "unitIds": [
+        "g5zhk7-mix",
+        "g5zhh8-mix",
+        "g5zhn9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk7:compose-concise:突然",
+      "signatureHash": "370dd79d263c5cc9493c",
+      "unitIds": [
+        "g5zhk7-mix",
+        "g6zhn8-mix",
+        "g4zhn10-mix",
+        "g6zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk7:radical:15",
+      "signatureHash": "2f2689ef9b9f703702d4",
+      "unitIds": [
+        "g5zhk7-mix",
+        "g5zhh8-mix",
+        "g5zhn9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk7:radical:16",
+      "signatureHash": "b944c4a103156be4c359",
+      "unitIds": [
+        "g5zhk7-mix",
+        "g5zhh8-mix",
+        "g5zhn9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk7:strokes:15",
+      "signatureHash": "002234dbe976af6f977e",
+      "unitIds": [
+        "g5zhk7-mix",
+        "g5zhh8-mix",
+        "g5zhn9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk7:strokes:16",
+      "signatureHash": "84f94bfe53c429396d20",
+      "unitIds": [
+        "g5zhk7-mix",
+        "g5zhh8-mix",
+        "g5zhn9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk8:compose-concise:健康",
+      "signatureHash": "0989303500da81535339",
+      "unitIds": [
+        "g5zhk8-mix",
+        "g4zhh9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk8:compose-concise:恢復",
+      "signatureHash": "e0ddccf806717ace6dcf",
+      "unitIds": [
+        "g5zhk8-mix",
+        "g4zhh9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk8:radical:18",
+      "signatureHash": "50c0e48c398bd8e4fe5b",
+      "unitIds": [
+        "g5zhk8-mix",
+        "g4zhh9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk8:radical:19",
+      "signatureHash": "87770ce60953a0fa22a1",
+      "unitIds": [
+        "g5zhk8-mix",
+        "g4zhh9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk8:strokes:18",
+      "signatureHash": "a8c0ba7b9e89cf88b20d",
+      "unitIds": [
+        "g5zhk8-mix",
+        "g4zhh9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk8:strokes:19",
+      "signatureHash": "27a2b3289968530c007b",
+      "unitIds": [
+        "g5zhk8-mix",
+        "g4zhh9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh7:compose:1",
+      "signatureHash": "531ad0f204f7aedb1722",
+      "unitIds": [
+        "g5zhh7-mix",
+        "g5zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh7:compose:8",
+      "signatureHash": "04883fa5b7dfcfa7365a",
+      "unitIds": [
+        "g5zhh7-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh7:compose-concise:抽空",
+      "signatureHash": "15dd52c6719d27004c41",
+      "unitIds": [
+        "g5zhh7-mix",
+        "g5zhk10-mix",
+        "g6zhn10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh7:compose-concise:肅靜",
+      "signatureHash": "a802d53e8f123a0dfec8",
+      "unitIds": [
+        "g5zhh7-mix",
+        "g4zhh12-mix",
+        "g5zhn12-mix",
+        "g4zhk9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh7:compose-concise:描述",
+      "signatureHash": "8ba9125968c2268e953c",
+      "unitIds": [
+        "g5zhh7-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh7:compose-concise:幽雅",
+      "signatureHash": "a99334246cb9cfb5ad94",
+      "unitIds": [
+        "g5zhh7-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh7:compose-concise:隱瞞",
+      "signatureHash": "ab5219d495b50ff64e41",
+      "unitIds": [
+        "g5zhh7-mix",
+        "g4zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh7:radical:2",
+      "signatureHash": "da05796018497f48bb50",
+      "unitIds": [
+        "g5zhh7-mix",
+        "g5zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh7:radical:3",
+      "signatureHash": "0df098fb770c04ec85dd",
+      "unitIds": [
+        "g5zhh7-mix",
+        "g5zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh7:radical:14",
+      "signatureHash": "f026ea49fee754fbdd92",
+      "unitIds": [
+        "g5zhh7-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh7:radical:15",
+      "signatureHash": "cd68339cae9dfda91e34",
+      "unitIds": [
+        "g5zhh7-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh7:radical:16",
+      "signatureHash": "021e1edda0c23126d5aa",
+      "unitIds": [
+        "g5zhh7-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh7:strokes:2",
+      "signatureHash": "3d82fd86413913f2d47c",
+      "unitIds": [
+        "g5zhh7-mix",
+        "g5zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh7:strokes:3",
+      "signatureHash": "c5de4731ba432fc61715",
+      "unitIds": [
+        "g5zhh7-mix",
+        "g5zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh7:strokes:14",
+      "signatureHash": "7c9aaa415f4b6c45fe04",
+      "unitIds": [
+        "g5zhh7-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh7:strokes:15",
+      "signatureHash": "d56776e1c9c71335f2ee",
+      "unitIds": [
+        "g5zhh7-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh7:strokes:16",
+      "signatureHash": "776f4c17e4cd34e8bc08",
+      "unitIds": [
+        "g5zhh7-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh8:compose-concise:營火",
+      "signatureHash": "875bf1789faabdccf4c2",
+      "unitIds": [
+        "g5zhh8-mix",
+        "g5zhn10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh8:compose-concise:營地",
+      "signatureHash": "18c4a33277ba5da7fd04",
+      "unitIds": [
+        "g5zhh8-mix",
+        "g5zhk11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g6zhn7:compose-concise:發芽",
+      "signatureHash": "5959eb83ee47af8f3030",
+      "unitIds": [
+        "g6zhn7-mix",
+        "g5zhk9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g6zhn7:compose-concise:步伐",
+      "signatureHash": "0c23992daaf13eb483fe",
+      "unitIds": [
+        "g6zhn7-mix",
+        "g4zhn9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g6zhn7:compose-concise:維護",
+      "signatureHash": "0e1638ed59f9092534dd",
+      "unitIds": [
+        "g6zhn7-mix",
+        "g5zhk9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g6zhn7:radical:20",
+      "signatureHash": "74e92fddc5961ec289d2",
+      "unitIds": [
+        "g6zhn7-mix",
+        "g5zhk9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g6zhn7:radical:21",
+      "signatureHash": "649bd5ae319214668c7a",
+      "unitIds": [
+        "g6zhn7-mix",
+        "g5zhk9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g6zhn7:strokes:20",
+      "signatureHash": "dabc6ceb21d15067cdd6",
+      "unitIds": [
+        "g6zhn7-mix",
+        "g5zhk9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g6zhn7:strokes:21",
+      "signatureHash": "4566e8e248c5c4e0813e",
+      "unitIds": [
+        "g6zhn7-mix",
+        "g5zhk9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g6zhn8:compose-concise:靈活",
+      "signatureHash": "c7e0da6a52b2811b0f41",
+      "unitIds": [
+        "g6zhn8-mix",
+        "g4zhk12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g6zhn8:compose-concise:統一",
+      "signatureHash": "7cd715dbfdf92d9e3fa8",
+      "unitIds": [
+        "g6zhn8-mix",
+        "g4zhh9-mix",
+        "g4zhh12-mix",
+        "g5zhk11-mix",
+        "g4zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g6zhk7:compose-concise:記得",
+      "signatureHash": "233402072a2791dad2be",
+      "unitIds": [
+        "g6zhk7-mix",
+        "g6zhk8-mix",
+        "g5zhn10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g6zhk8:compose-concise:疑問",
+      "signatureHash": "726f2b13e18dc5568840",
+      "unitIds": [
+        "g6zhk8-mix",
+        "g5zhn10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g6zhk9:compose-concise:糧食",
+      "signatureHash": "ea9d70e66dc4ae1956da",
+      "unitIds": [
+        "g6zhk9-mix",
+        "g6zhn9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g6zhk10:compose-concise:辯論",
+      "signatureHash": "6e70db7c255e29a40b11",
+      "unitIds": [
+        "g6zhk10-mix",
+        "g6zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g6zhk11:compose-concise:央求",
+      "signatureHash": "68888653a4021f5dfe5c",
+      "unitIds": [
+        "g6zhk11-mix",
+        "g4zhn9-mix",
+        "g4zhn11-mix",
+        "g4zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g6zhk12:compose-concise:茫然",
+      "signatureHash": "b26ca4a5a811f23ee0b8",
+      "unitIds": [
+        "g6zhk12-mix",
+        "g4zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g6zhk12:radical:10",
+      "signatureHash": "3e138c33c529a580316f",
+      "unitIds": [
+        "g6zhk12-mix",
+        "g6zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g6zhk12:radical:11",
+      "signatureHash": "8e51c4c31aa21aa8a0e7",
+      "unitIds": [
+        "g6zhk12-mix",
+        "g6zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g6zhk12:strokes:10",
+      "signatureHash": "1666aab0c1235102b82a",
+      "unitIds": [
+        "g6zhk12-mix",
+        "g6zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g6zhk12:strokes:11",
+      "signatureHash": "2b80d7dd887bfd19050c",
+      "unitIds": [
+        "g6zhk12-mix",
+        "g6zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh9:compose-concise:衷心",
+      "signatureHash": "ea1833e4d24c71ccaf9f",
+      "unitIds": [
+        "g4zhh9-mix",
+        "g5zhk11-mix",
+        "g5zhn10-mix",
+        "g4zhk11-mix",
+        "g4zhk12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh9:compose-concise:軍人",
+      "signatureHash": "e539f84de706012448e7",
+      "unitIds": [
+        "g4zhh9-mix",
+        "g5zhk10-mix",
+        "g4zhn9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh9:compose-concise:祈禱",
+      "signatureHash": "efd51210b5b5708addb0",
+      "unitIds": [
+        "g4zhh9-mix",
+        "g4zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh10:compose-concise:訊息",
+      "signatureHash": "a4a06d05b63e06332b90",
+      "unitIds": [
+        "g4zhh10-mix",
+        "g4zhh11-mix",
+        "g5zhk11-mix",
+        "g5zhh9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh10:compose-concise:關係",
+      "signatureHash": "a511ffa94f612dac0a84",
+      "unitIds": [
+        "g4zhh10-mix",
+        "g6zhn11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh11:compose-concise:驚奇",
+      "signatureHash": "2ae08f3a7ae8984ad1f0",
+      "unitIds": [
+        "g4zhh11-mix",
+        "g5zhn11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh11:compose-concise:訝異",
+      "signatureHash": "00e254343445ac52c412",
+      "unitIds": [
+        "g4zhh11-mix",
+        "g5zhn11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh11:compose-concise:魚鱗",
+      "signatureHash": "41c4cd57767d24aa47dc",
+      "unitIds": [
+        "g4zhh11-mix",
+        "g4zhh12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh11:compose-concise:嘗試",
+      "signatureHash": "3908a64b9e5f1a9259ac",
+      "unitIds": [
+        "g4zhh11-mix",
+        "g4zhn11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh11:compose-concise:消失",
+      "signatureHash": "812e007a14d1822783e7",
+      "unitIds": [
+        "g4zhh11-mix",
+        "g6zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh11:compose-concise:潮水",
+      "signatureHash": "f833037ca239658d50ab",
+      "unitIds": [
+        "g4zhh11-mix",
+        "g4zhk9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh11:poly-concise:間:房間",
+      "signatureHash": "7253660d2f6593c2de9a",
+      "unitIds": [
+        "g4zhh11-mix",
+        "g5zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh11:poly-concise:間:相間",
+      "signatureHash": "8a83b6de9c500d0d6b19",
+      "unitIds": [
+        "g4zhh11-mix",
+        "g5zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh11:poly-concise:間:時間",
+      "signatureHash": "b9c2c10fdfab02c5a8ab",
+      "unitIds": [
+        "g4zhh11-mix",
+        "g5zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh11:poly-concise:間:空間",
+      "signatureHash": "c6858f74cb309234a15f",
+      "unitIds": [
+        "g4zhh11-mix",
+        "g5zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh11:poly-concise:間:中間",
+      "signatureHash": "aec58c48ca36c70765b7",
+      "unitIds": [
+        "g4zhh11-mix",
+        "g5zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh11:poly-concise:間:間隔",
+      "signatureHash": "0a83a333bcc0e3a53565",
+      "unitIds": [
+        "g4zhh11-mix",
+        "g5zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh11:poly-concise:間:間接",
+      "signatureHash": "8d93f82d1beb6feda729",
+      "unitIds": [
+        "g4zhh11-mix",
+        "g5zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh11:radical:4",
+      "signatureHash": "0a2d1fadfa897aa91dc9",
+      "unitIds": [
+        "g4zhh11-mix",
+        "g5zhn11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh11:radical:5",
+      "signatureHash": "b2ed95c2542f54918656",
+      "unitIds": [
+        "g4zhh11-mix",
+        "g5zhn11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh11:strokes:4",
+      "signatureHash": "79406cac05eb5e980fb5",
+      "unitIds": [
+        "g4zhh11-mix",
+        "g5zhn11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh11:strokes:5",
+      "signatureHash": "0d1586cc79caff56d44b",
+      "unitIds": [
+        "g4zhh11-mix",
+        "g5zhn11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh12:compose-concise:翻開",
+      "signatureHash": "a8cbda49fbedb1fa6d74",
+      "unitIds": [
+        "g4zhh12-mix",
+        "g5zhn9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh12:radical:8",
+      "signatureHash": "eab476c3d6367e80e8be",
+      "unitIds": [
+        "g4zhh12-mix",
+        "g5zhn9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh12:radical:9",
+      "signatureHash": "76a47187dc5ad36924ec",
+      "unitIds": [
+        "g4zhh12-mix",
+        "g5zhn9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh12:strokes:8",
+      "signatureHash": "493b59dc09bcd822d257",
+      "unitIds": [
+        "g4zhh12-mix",
+        "g5zhn9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhh12:strokes:9",
+      "signatureHash": "4a1f701c15f6c693b8a6",
+      "unitIds": [
+        "g4zhh12-mix",
+        "g5zhn9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk9:poly-concise:衝:衝擊",
+      "signatureHash": "668993091cf4bc634235",
+      "unitIds": [
+        "g5zhk9-mix",
+        "g4zhn9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk9:poly-concise:衝:衝著",
+      "signatureHash": "21d99e44647dbe15df3a",
+      "unitIds": [
+        "g5zhk9-mix",
+        "g4zhn9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk9:poly-concise:衝:衝動",
+      "signatureHash": "1fc09212b8ec0184d0a1",
+      "unitIds": [
+        "g5zhk9-mix",
+        "g4zhn9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk9:poly-concise:衝:衝刺",
+      "signatureHash": "9f1451da4fb563d81f84",
+      "unitIds": [
+        "g5zhk9-mix",
+        "g4zhn9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk9:poly-concise:衝:衝突",
+      "signatureHash": "0f3a86c98b0fcacbe464",
+      "unitIds": [
+        "g5zhk9-mix",
+        "g4zhn9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk10:compose-concise:悠閒",
+      "signatureHash": "7bbd02889f46d98b4971",
+      "unitIds": [
+        "g5zhk10-mix",
+        "g5zhh12-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk10:poly-concise:傍:傍晚",
+      "signatureHash": "784a6e8aba3b24d73718",
+      "unitIds": [
+        "g5zhk10-mix",
+        "g4zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk10:poly-concise:傍:依傍",
+      "signatureHash": "227dba5fee8d63d93f1f",
+      "unitIds": [
+        "g5zhk10-mix",
+        "g4zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk10:radical:12",
+      "signatureHash": "5ba4b9573ad5b9be306b",
+      "unitIds": [
+        "g5zhk10-mix",
+        "g4zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk10:radical:13",
+      "signatureHash": "61c8602374253ef90237",
+      "unitIds": [
+        "g5zhk10-mix",
+        "g4zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk10:strokes:12",
+      "signatureHash": "ab4b33d2513ae66849c2",
+      "unitIds": [
+        "g5zhk10-mix",
+        "g4zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk10:strokes:13",
+      "signatureHash": "b2a9c45d4fac97317760",
+      "unitIds": [
+        "g5zhk10-mix",
+        "g4zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk11:compose-concise:傾聽",
+      "signatureHash": "dd3583d8a8ea51200318",
+      "unitIds": [
+        "g5zhk11-mix",
+        "g6zhn10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk11:compose-concise:瘦小",
+      "signatureHash": "ca7d125cc0cc758d8fdb",
+      "unitIds": [
+        "g5zhk11-mix",
+        "g4zhk12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk12:compose-concise:身體",
+      "signatureHash": "b4e20a30cc0e7745744b",
+      "unitIds": [
+        "g5zhk12-mix",
+        "g5zhh12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk12:poly-concise:暈:暈船",
+      "signatureHash": "4d037c417ba468763fad",
+      "unitIds": [
+        "g5zhk12-mix",
+        "g5zhn11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk12:poly-concise:暈:月暈",
+      "signatureHash": "873879c46e71ecd38dad",
+      "unitIds": [
+        "g5zhk12-mix",
+        "g5zhn11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk12:poly-concise:暈:暈倒",
+      "signatureHash": "f9377e84167510555d60",
+      "unitIds": [
+        "g5zhk12-mix",
+        "g5zhn11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk12:poly-concise:暈:頭暈",
+      "signatureHash": "5930559ba9e4d4ebc4e4",
+      "unitIds": [
+        "g5zhk12-mix",
+        "g5zhn11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhk12:poly-concise:暈:暈眩",
+      "signatureHash": "35bbfe0dd85b7ba7b86c",
+      "unitIds": [
+        "g5zhk12-mix",
+        "g5zhn11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh9:compose-concise:翻開",
+      "signatureHash": "2dd55cb960711e359f5e",
+      "unitIds": [
+        "g5zhh9-mix",
+        "g5zhh12-mix",
+        "g6zhn10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh9:poly-concise:重:體重",
+      "signatureHash": "406547356a17e6509090",
+      "unitIds": [
+        "g5zhh9-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh9:poly-concise:重:重複",
+      "signatureHash": "99e99c8151967d91a9d3",
+      "unitIds": [
+        "g5zhh9-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh9:poly-concise:重:重新",
+      "signatureHash": "29d231bf3c86c934b0f5",
+      "unitIds": [
+        "g5zhh9-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh9:poly-concise:重:重逢",
+      "signatureHash": "3979ca5edec512595e0e",
+      "unitIds": [
+        "g5zhh9-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh9:poly-concise:重:重疊",
+      "signatureHash": "e680a01ddbb2af195c60",
+      "unitIds": [
+        "g5zhh9-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh9:poly-concise:重:重量",
+      "signatureHash": "43e9cbd0e65a8928b6da",
+      "unitIds": [
+        "g5zhh9-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh9:poly-concise:重:重要",
+      "signatureHash": "2c633028b4472eb0e2ce",
+      "unitIds": [
+        "g5zhh9-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh9:poly-concise:重:重視",
+      "signatureHash": "afd0cbe4d146cca6dad3",
+      "unitIds": [
+        "g5zhh9-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh10:compose-concise:靈敏",
+      "signatureHash": "b5c866ef9826ae752512",
+      "unitIds": [
+        "g5zhh10-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh10:compose-concise:銳利",
+      "signatureHash": "d511b46688e70ac7877e",
+      "unitIds": [
+        "g5zhh10-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh10:radical:0",
+      "signatureHash": "ba0bf6dc9718aac4b298",
+      "unitIds": [
+        "g5zhh10-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh10:radical:1",
+      "signatureHash": "b8f982b637a850709647",
+      "unitIds": [
+        "g5zhh10-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh10:strokes:0",
+      "signatureHash": "effa4564078f77849d2c",
+      "unitIds": [
+        "g5zhh10-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh10:strokes:1",
+      "signatureHash": "d581323c9d4683901eb2",
+      "unitIds": [
+        "g5zhh10-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh11:compose-concise:水滴",
+      "signatureHash": "0c21fbda838ca1f4d8b6",
+      "unitIds": [
+        "g5zhh11-mix",
+        "g4zhn11-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh12:compose-concise:祥和",
+      "signatureHash": "71357bec1e1d8ccbc727",
+      "unitIds": [
+        "g5zhh12-mix",
+        "g4zhk9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g5zhh12:compose-concise:驚奇",
+      "signatureHash": "1450e286b623c99bb1fe",
+      "unitIds": [
+        "g5zhh12-mix",
+        "g4zhk10-mix",
+        "g4zhk12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn10:compose-concise:蒼白",
+      "signatureHash": "a48e9b9e8ef8a9ae89d3",
+      "unitIds": [
+        "g4zhn10-mix",
+        "g4zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn10:compose-concise:鬧鐘",
+      "signatureHash": "803176822308acde0501",
+      "unitIds": [
+        "g4zhn10-mix",
+        "g5zhn10-mix",
+        "g4zhk9-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn10:compose-concise:花苞",
+      "signatureHash": "39bc0b45140b0fa8af5a",
+      "unitIds": [
+        "g4zhn10-mix",
+        "g5zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhn11:compose-concise:苦惱",
+      "signatureHash": "fcf71c3f6a7e71ce4f5a",
+      "unitIds": [
+        "g4zhn11-mix",
+        "g4zhn12-mix"
+      ]
+    },
+    {
+      "canonicalId": "g4zhk9:compose-concise:榮華",
+      "signatureHash": "c43662243019a8df30bc",
+      "unitIds": [
+        "g4zhk9-mix",
+        "g4zhk10-mix"
+      ]
+    },
+    {
+      "canonicalId": "g2zhh11-compose-r1-4",
+      "signatureHash": "aef39352c952ac6db9c2",
+      "unitIds": [
+        "g2zhh11-mix",
+        "g3zhn7-mix"
+      ]
+    }
+  ]
+}
