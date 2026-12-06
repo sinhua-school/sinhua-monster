@@ -38,6 +38,26 @@ const RebusCards=(()=>{
    }
    return svg;
   }
+  if(kind>=21&&kind<=30){
+   el('image',{href:'rebus-art-'+String(kind).padStart(3,'0')+'.webp',x:0,y:0,width:320,height:320,preserveAspectRatio:'xMidYMid meet'});
+   const ink={fill:'#173d39','font-weight':700};
+   switch(kind){
+    case 23:{
+     const id='rebus-art3-half-'+serial++;const defs=el('defs',{});
+     const clip=document.createElementNS(ns,'clipPath');clip.id=id;
+     const box=document.createElementNS(ns,'rect');
+     for(const [k,v]of Object.entries({x:0,y:0,width:320,height:162}))box.setAttribute(k,v);
+     clip.append(box);defs.append(clip);
+     for(const [word,x]of [['信',89],['疑',231]])text(word,x,162,98,{...ink,'clip-path':'url(#'+id+')'});
+     break;
+    }
+    case 24:for(const x of [86,234])for(const y of [82,232])text('大',x,y,100,{fill:'none',stroke:'#173d39','stroke-width':1.7,'font-weight':700});break;
+    case 28:for(const x of [49,269])text('得',x,139,60,ink);break;
+    case 29:text('字',86,142,110,ink);text('1000金',258,152,29,ink);break;
+    case 30:for(const x of [148,250])for(let i=0;i<5;i++)text('行',x,109+i*26,25,ink);break;
+   }
+   return svg;
+  }
   if(Array.isArray(diagram)){
    for(const item of diagram){
     const stroke=item.color||'#183e40';
