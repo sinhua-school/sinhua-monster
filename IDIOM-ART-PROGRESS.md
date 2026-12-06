@@ -87,17 +87,24 @@
 
 |ID|圖片|來源|檢核|發布狀態|
 |---|---|---|---|---|
-|rebus-v1-21|rebus-art-021.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/idioms.js)|構圖、文字、答案通過；無|本機驗收通過，待正式部署|
-|rebus-v1-22|rebus-art-022.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/idioms.js)|構圖、文字、答案通過；無|本機驗收通過，待正式部署|
-|rebus-v1-23|rebus-art-023.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/idioms.js)|構圖、文字、答案通過；信／疑中心(89,162)/(231,162)，98px，上半clip至y162|本機驗收通過，待正式部署|
-|rebus-v1-24|rebus-art-024.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/idioms.js)|構圖、文字、答案通過；四個空心大，x86/234、y82/232、100px|本機驗收通過，待正式部署|
-|rebus-v1-25|rebus-art-025.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/rebus-extra.js)|構圖、文字、答案通過；無|本機驗收通過，待正式部署|
-|rebus-v1-26|rebus-art-026.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/rebus-extra.js)|構圖、文字、答案通過；無|本機驗收通過，待正式部署|
-|rebus-v1-27|rebus-art-027.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/rebus-extra.js)|構圖、文字、答案通過；無|本機驗收通過，待正式部署|
-|rebus-v1-28|rebus-art-028.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/rebus-extra.js)|構圖、文字、答案通過；得，(49,139)/(269,139)，60px|本機驗收通過，待正式部署|
-|rebus-v1-29|rebus-art-029.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/rebus-extra.js)|構圖、文字、答案通過；字(86,142)110px，1000金(258,152)29px|本機驗收通過，待正式部署|
-|rebus-v1-30|rebus-art-030.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/rebus-extra.js)|構圖、文字、答案通過；行，x148/250、y109+26*i，25px|本機驗收通過，待正式部署|
+|rebus-v1-21|rebus-art-021.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/idioms.js)|構圖、文字、答案通過；無|已上線並驗證（2f08fd0）|
+|rebus-v1-22|rebus-art-022.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/idioms.js)|構圖、文字、答案通過；無|已上線並驗證（2f08fd0）|
+|rebus-v1-23|rebus-art-023.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/idioms.js)|構圖、文字、答案通過；信／疑中心(89,162)/(231,162)，98px，上半clip至y162|已上線並驗證（2f08fd0）|
+|rebus-v1-24|rebus-art-024.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/idioms.js)|構圖、文字、答案通過；四個空心大，x86/234、y82/232、100px|已上線並驗證（2f08fd0）|
+|rebus-v1-25|rebus-art-025.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/rebus-extra.js)|構圖、文字、答案通過；無|已上線並驗證（2f08fd0）|
+|rebus-v1-26|rebus-art-026.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/rebus-extra.js)|構圖、文字、答案通過；無|已上線並驗證（2f08fd0）|
+|rebus-v1-27|rebus-art-027.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/rebus-extra.js)|構圖、文字、答案通過；無|已上線並驗證（2f08fd0）|
+|rebus-v1-28|rebus-art-028.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/rebus-extra.js)|構圖、文字、答案通過；得，(49,139)/(269,139)，60px|已上線並驗證（2f08fd0）|
+|rebus-v1-29|rebus-art-029.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/rebus-extra.js)|構圖、文字、答案通過；字(86,142)110px，1000金(258,152)29px|已上線並驗證（2f08fd0）|
+|rebus-v1-30|rebus-art-030.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/rebus-extra.js)|構圖、文字、答案通過；行，x148/250、y109+26*i，25px|已上線並驗證（2f08fd0）|
 
 驗證：test-idiom-art3.cjs通過；390×664、844×390、768×940、1024×650、1366×900五尺寸共50次答對→閱讀→下一題，固定題數與限時閱讀停表、圖片載入、44px以上選項、返回通過。瀏覽器模擬，非iPad或電子白板實機。test-sorting.cjs：20主題357題保留。
 
 目前仍以正式驗證數40/160計算；本批部署成功後才增至50/160（成語30/100、歇後語10/30、俗語／格言10/30）。下一批必須先確認本批部署，再續31～40。
+
+
+### art3 正式部署驗證（2026-12-06晚間）
+
+發布提交 `2f08fd01928254d9b34397dd3af2edaa89368467`；Pages [run 47661983390](https://github.com/sinhua-school/sinhua-monster/actions/runs/47661983390) 結果 success。正式站index.html、idioms.js、rebus-cards.js、rebus-extra.js及十張圖片SHA-256全部與測試檔一致。正式站四類選單100/10/10/120正確；實際答對→解說→倒數維持56秒→下一題通過。五尺寸50次題卡互動為本機Chromium模擬，非實機。
+
+本批rebus-v1-21～30完成；已圖像化並上線：成語30/100、歇後語10/30、俗語／格言10/30，合計50/160。現有語句120項，仍待擴充40項。下一批依序rebus-v1-31～40，不重做21～30。

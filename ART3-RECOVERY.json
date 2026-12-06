@@ -3,7 +3,7 @@
   "batch": "art3",
   "style": "square768px WebP, cream paper watercolor, clean dark teal outlines, simple background, complete subjects, no generated text or full answer",
   "base": "98b59a70cdf0db7300fa63d3e4318daffbcc66b6",
-  "status": "local-validation-passed-awaiting-publication",
+  "status": "published-and-verified",
   "historicalLocalCommit": "13e2f2a (not pushed; local runtime reset; do not assume retrievable)",
   "historicalTests": "100 originals preserved; 120 IDs/options/readings; 50 answer/review/next flows across390x664,844x390,768x940,1024x650,1366x900; timed/fixed reading pause; four categories. Passed before reset, must rerun after recovery.",
   "items": [
@@ -16,8 +16,9 @@
       "clue": "門打開後，正前方立刻看見什麼？",
       "solution": "打開的木門後直接看見一座山，提示開門見山；成語表示說話或寫文章直接切入重點。",
       "overlay320": "無",
-      "deployment": "not-published",
-      "source": "https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/idioms.js"
+      "deployment": "published-and-verified",
+      "source": "https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/idioms.js",
+      "releaseCommit": "2f08fd01928254d9b34397dd3af2edaa89368467"
     },
     {
       "id": "rebus-v1-22",
@@ -28,8 +29,9 @@
       "clue": "眼睛也叫「目」。外面有人，眼睛中間卻有沒有人的影像？",
       "solution": "兩位孩子在眼睛外，眼睛中間卻沒有任何人，用圖像提示目中無人；成語是形容驕傲、看不起別人，不是視力問題。",
       "overlay320": "無",
-      "deployment": "not-published",
-      "source": "https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/idioms.js"
+      "deployment": "published-and-verified",
+      "source": "https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/idioms.js",
+      "releaseCommit": "2f08fd01928254d9b34397dd3af2edaa89368467"
     },
     {
       "id": "rebus-v1-23",
@@ -40,8 +42,9 @@
       "clue": "「信」和「疑」的字卡，各有多少被套袋遮住？",
       "solution": "兩張字卡各有一半藏在袋子裡，只露出半個「信」、半個「疑」，提示有點相信又有點懷疑。",
       "overlay320": "信／疑中心(89,162)/(231,162)，98px，上半clip至y162",
-      "deployment": "not-published",
-      "source": "https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/idioms.js"
+      "deployment": "published-and-verified",
+      "source": "https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/idioms.js",
+      "releaseCommit": "2f08fd01928254d9b34397dd3af2edaa89368467"
     },
     {
       "id": "rebus-v1-24",
@@ -52,8 +55,9 @@
       "clue": "有幾個「大」？它們的字形裡面是實心還是空心？",
       "solution": "四個展示盒中的「大」全是空心字，提示四大皆空。這是字謎線索，不是佛教「四大」的真正含義。",
       "overlay320": "四個空心大，x86/234、y82/232、100px",
-      "deployment": "not-published",
-      "source": "https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/idioms.js"
+      "deployment": "published-and-verified",
+      "source": "https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/idioms.js",
+      "releaseCommit": "2f08fd01928254d9b34397dd3af2edaa89368467"
     },
     {
       "id": "rebus-v1-25",
@@ -64,8 +68,9 @@
       "clue": "一把刀切下後，繩子斷成幾段？",
       "solution": "一把刀把繩子切成分離的兩段，提示一刀兩斷；成語比喻堅決斷絕關係，也可表示和壞習慣告別。",
       "overlay320": "無",
-      "deployment": "not-published",
-      "source": "https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/rebus-extra.js"
+      "deployment": "published-and-verified",
+      "source": "https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/rebus-extra.js",
+      "releaseCommit": "2f08fd01928254d9b34397dd3af2edaa89368467"
     },
     {
       "id": "rebus-v1-26",
@@ -76,8 +81,9 @@
       "clue": "數一數石頭與小鳥，各有幾個？",
       "solution": "一塊石頭、兩隻小鳥，提示一石二鳥；成語比喻做一件事，同時達成兩個目的。",
       "overlay320": "無",
-      "deployment": "not-published",
-      "source": "https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/rebus-extra.js"
+      "deployment": "published-and-verified",
+      "source": "https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/rebus-extra.js",
+      "releaseCommit": "2f08fd01928254d9b34397dd3af2edaa89368467"
     },
     {
       "id": "rebus-v1-27",
@@ -88,8 +94,9 @@
       "clue": "同一支箭穿過幾個雕形紙板靶？",
       "solution": "一支玩具箭同時穿過兩個雕形紙板靶，提示一箭雙雕。成語比喻做一件事得到兩方面的成果；圖中是紙板靶，不是真的鳥。",
       "overlay320": "無",
-      "deployment": "not-published",
-      "source": "https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/rebus-extra.js"
+      "deployment": "published-and-verified",
+      "source": "https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/rebus-extra.js",
+      "releaseCommit": "2f08fd01928254d9b34397dd3af2edaa89368467"
     },
     {
       "id": "rebus-v1-28",
@@ -100,8 +107,9 @@
       "clue": "小怪獸一次舉起木棒，得到幾枚「得」字獎章？",
       "solution": "一次舉起木棒，兩枚獎章各寫一個「得」，用一舉、兩得提示答案；表示一次行動獲得兩種好處。",
       "overlay320": "得，(49,139)/(269,139)，60px",
-      "deployment": "not-published",
-      "source": "https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/rebus-extra.js"
+      "deployment": "published-and-verified",
+      "source": "https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/rebus-extra.js",
+      "releaseCommit": "2f08fd01928254d9b34397dd3af2edaa89368467"
     },
     {
       "id": "rebus-v1-29",
@@ -112,8 +120,9 @@
       "clue": "展示架只有一個字，旁邊的標價是多少金？",
       "solution": "展示架上的一個「字」標價「1000金」，提示一字千金；這是字謎誇張標價，不是真實交易價格。",
       "overlay320": "字(86,142)110px，1000金(258,152)29px",
-      "deployment": "not-published",
-      "source": "https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/rebus-extra.js"
+      "deployment": "published-and-verified",
+      "source": "https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/rebus-extra.js",
+      "releaseCommit": "2f08fd01928254d9b34397dd3af2edaa89368467"
     },
     {
       "id": "rebus-v1-30",
@@ -124,9 +133,12 @@
       "clue": "一隻眼睛同時看到書上幾個「行」？左右頁各數一數。",
       "solution": "一隻眼睛代表一目，書上左右各五個「行」，共十個，提示一目十行。成語形容閱讀很快，不是每個人真的一次讀十行。",
       "overlay320": "行，x148/250、y109+26*i，25px",
-      "deployment": "not-published",
-      "source": "https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/rebus-extra.js"
+      "deployment": "published-and-verified",
+      "source": "https://github.com/sinhua-school/sinhua-monster/blob/79c3a4b88c60f1920e7ca5e5ad13d1a91a2a4bde/rebus-extra.js",
+      "releaseCommit": "2f08fd01928254d9b34397dd3af2edaa89368467"
     }
   ],
-  "currentTests": "2026-12-06重新驗證：100原題保留、50次作答/閱讀/下一題、五尺寸、固定題數/限時閱讀停表、357分貨題保留；非實機。"
+  "currentTests": "2026-12-06重新驗證：100原題保留、50次作答/閱讀/下一題、五尺寸、固定題數/限時閱讀停表、357分貨題保留；非實機。",
+  "releaseCommit": "2f08fd01928254d9b34397dd3af2edaa89368467",
+  "pagesRun": "47661983390"
 }

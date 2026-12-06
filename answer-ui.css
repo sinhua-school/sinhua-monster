@@ -1,0 +1,86 @@
+/* Batch 2: common question/answer hierarchy. Keep scenes, scoring and fonts intact. */
+body.gameScreen { --answer-ink:#173e3a; --answer-edge:#8db7a9; }
+body.gameScreen #gameScreen .letter { border-color:#abc9c0; box-shadow:0 3px 0 #d3e3dc; }
+body.gameScreen .letterhead { gap:12px; align-items:center; }
+body.gameScreen .number-tag { color:#24574d; background:#edf6ef; border-color:#c5dcd0; }
+body.gameScreen .clock { color:#67440d; background:#fff4d5; border:1.5px solid #e0bf69; font-variant-numeric:tabular-nums; }
+body.gameScreen #equation:not(.idiomQuestion):not(.proofPaper):not(.sortQuestion):not(.mathVisualQuestion) { border-radius:16px; background:#faf9f2; border:1px solid #e1e6d7; padding:12px; }
+body.gameScreen .answerzone { border-top:1px solid #d5e3db; }
+body.gameScreen #choices .choice { color:var(--answer-ink); border-color:var(--answer-edge); background:#f0f8f1; box-shadow:0 4px 0 #aecbbd; border-radius:15px; transition:background-color .1s,border-color .1s; }
+body.gameScreen #choices .choice:not(:disabled):hover { background:#e1f1e5; transform:none; filter:none; }
+body.gameScreen #choices .choice:not(:disabled):active { transform:translateY(2px); box-shadow:0 2px 0 #aecbbd; }
+body.gameScreen #choices .choice.correct { color:#fff; background:#22684f; border-color:#194d3b; box-shadow:0 4px 0 #194d3b; }
+body.gameScreen #choices .choice.wrong { color:#63534c; background:#f3e9e3; border-color:#c4a99b; box-shadow:0 2px 0 #c4a99b; }
+body.gameScreen #choices .choice:focus-visible,body.gameScreen .hintBtn:focus-visible { outline:3px solid #225da4; outline-offset:3px; }
+body.gameScreen #comboBar { border:1px solid #c5dcd0; background:#edf6ef; color:#24574d; }
+body.gameScreen .hintBtn { border-color:#9ebfb6; background:#fff; color:#24574d; }
+body.gameScreen #hint { background:#fff9e7; border:1px solid #e2ce94; }
+body.gameScreen #companion { border-color:#c5dcd0; background:#f5faf5; }
+/* Stop tall tablets/desktops stretching short answer labels into giant buttons. */
+@media(min-width:761px) and (min-height:521px) {
+ body.gameScreen .answerzone { justify-content:center; }
+ body.gameScreen #choices { flex:0 0 auto; align-content:center; align-items:stretch; }
+ body.gameScreen #choices .choice { min-height:88px; padding:12px; font-size:clamp(36px,3.4vw,48px); }
+ body.gameScreen #choices.zhChoices .choice,
+ body.gameScreen #choices.zhChoices .choice:has(.wordRuby),
+ body.gameScreen #choices.zhChoices.wordPairChoices .choice { min-height:88px; padding:10px 12px; font-size:clamp(32px,3.2vw,42px); }
+ body.gameScreen #choices.formulaChoices .choice,
+ body.gameScreen #choices.wideAnswerRows .choice { min-height:58px; padding:10px 12px; font-size:28px; }
+ body.gameScreen #equation:not(.chapterQuestion):not(.zhQuestion):not(.idiomQuestion):not(.sortQuestion) { font-size:clamp(54px,5.2vw,76px); }
+ body.gameScreen .prompt { margin-bottom:12px; font-size:20px; }
+ body.gameScreen .hintBtn { min-height:48px; font-size:17px; }
+ body.gameScreen .clock { min-width:116px; font-size:26px; }
+ body.gameScreen #comboBar strong { font-size:20px; }
+}
+@media(max-width:760px) and (min-height:521px) {
+ body.gameScreen #choices .choice { min-height:56px; }
+ body.gameScreen .clock { font-size:23px; }
+ body.gameScreen #comboBar { min-height:46px; }
+ body.gameScreen #comboBar strong { font-size:18px; }
+ body.gameScreen .hintBtn { font-size:16px; }
+}
+/* Landscape phones: question above answers; reserve a separate row for combo/hint. */
+@media(min-width:560px) and (max-height:520px) {
+ body.gameScreen:not(.idiomMode):not(.sortingMode) .letter-body { grid-template-rows:auto auto minmax(50px,1fr) auto auto auto; }
+ body.gameScreen .answerzone { padding-top:4px; }
+ body.gameScreen #choices { flex:0 0 auto; gap:7px; }
+ body.gameScreen #choices .choice { min-height:44px; padding:3px 8px; }
+ body.gameScreen #equation:not(.idiomQuestion):not(.proofPaper):not(.sortQuestion):not(.mathVisualQuestion) { padding:4px 8px; }
+ body.gameScreen #comboBar,body.gameScreen .letterfoot { margin-top:8px; }
+ body.gameScreen .prompt { margin-bottom:5px; }
+}
+@media(prefers-reduced-motion:reduce) {
+ body.gameScreen #choices .choice { transition:none; }
+ body.gameScreen #choices .choice:not(:disabled):active { transform:none; }
+}
+body.reducedEffects.gameScreen #choices .choice { transition:none; }
+body.reducedEffects.gameScreen #choices .choice:not(:disabled):active { transform:none; }
+@media(min-width:560px) and (max-height:520px) {
+ body.gameScreen .bar { min-height:54px; }
+ body.gameScreen .sinhuaLogo { width:40px; height:40px; }
+ body.gameScreen #companion { min-height:44px; padding:3px 8px; }
+ body.gameScreen #companion strong { display:none; }
+ body.gameScreen #companionMessage { font-size:14px; margin:0; }
+ body.gameScreen .answerzone { min-height:min-content; }
+ body.gameScreen .prompt { font-size:16px; line-height:1.4; }
+ body.gameScreen #battleHero { width:58px; left:6px; bottom:4px; }
+ body.gameScreen #battleHero .familyPortrait { width:58px; height:77px; }
+ body.gameScreen #worldCard[data-world=monster] .beastImage { width:58px; height:77px; right:6px; bottom:4px; }
+}
+@media(min-width:560px) and (max-height:520px) {
+ body.gameScreen #gameHeading { display:none; }
+ body.gameScreen:not(.idiomMode) .answerzone { display:block; min-height:0; }
+}
+@media(min-width:560px) and (max-height:520px) {
+ body.gameScreen #choices.zhChoices .choice,
+ body.gameScreen #choices.zhChoices .choice:has(.wordRuby),
+ body.gameScreen #choices.zhChoices.wordPairChoices .choice { min-height:48px; font-size:26px; padding:2px 6px; line-height:1.4; }
+}
+/* Keep the streak visible beside Next/Hint even in compact idiom landscape view. */
+@media(min-width:560px) and (max-height:520px) {
+ body.gameScreen.idiomMode #gameScreen .letter-body { grid-template-columns:170px minmax(0,1fr) auto!important; }
+ body.gameScreen.sayingMode #gameScreen .letter-body { grid-template-columns:minmax(220px,.8fr) minmax(0,1fr) auto!important; }
+ body.gameScreen.idiomMode .answerzone,body.gameScreen.idiomMode #idiomReview { grid-area:2/2/3/4!important; }
+ body.gameScreen.idiomMode #comboBar { display:flex; grid-area:3/2/4/3!important; margin-top:4px; min-height:44px; }
+ body.gameScreen.idiomMode .letterfoot { grid-area:3/3/4/4!important; margin-top:4px; }
+}
