@@ -58,6 +58,21 @@ const RebusCards=(()=>{
    }
    return svg;
   }
+  // art4: generated illustrations; exact glyphs remain selectable SVG text.
+  if(kind>=31&&kind<=40){
+   el('image',{href:'rebus-art-'+String(kind).padStart(3,'0')+'.webp',x:0,y:0,width:320,height:320,preserveAspectRatio:'xMidYMid meet'});
+   const ink={fill:'#173d39','font-weight':700};
+   switch(kind){
+    case 33:text('清',148,71,66,ink);text('楚',71,217,66,ink);text('楚',219,217,66,ink);break;
+    case 35:for(const [x,y]of [[160,44],[249,72],[274,159],[249,248],[160,273],[70,248],[46,159],[70,72]])text('方',x,y,46,ink);break;
+    case 36:
+     for(const [x,y]of [[160,105],[106,158],[214,158],[160,214]])text('通',x,y,20,ink);
+     for(const [x,y]of [[110,21],[210,21],[33,104],[287,104],[33,176],[287,176],[110,270],[210,270]])text('達',x,y,17,ink);
+     break;
+    case 39:for(const [x,y]of [[65,70],[58,164],[59,260],[259,69],[262,163],[263,262]])text('神',x,y,24,ink);break;
+   }
+   return svg;
+  }
   if(Array.isArray(diagram)){
    for(const item of diagram){
     const stroke=item.color||'#183e40';

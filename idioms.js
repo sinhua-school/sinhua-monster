@@ -36,7 +36,7 @@ const Idioms=(()=>{
  }
  function render(q){document.body.classList.remove('idiomReading');$('equation').classList.toggle('idiomQuestion',!!q.idiom);document.body.classList.toggle('idiomMode',world==='idiom');document.body.classList.toggle('sayingMode',!!q.saying);document.body.classList.toggle('idiomLower',!!q.idiom&&$('idiomRuby').checked);if(!q.idiom)return;if($('idiomRuby').checked){[...$('choices').children].forEach((b,i)=>b.innerHTML=WordZhuyin.html(q.options[i]));}
   const picture=q.saying?SayingsCards.create(q):RebusCards.create(q.kind,q.clue,q.diagram);
-  const label=document.createElement('span');label.className='idiomSource';label.textContent=(q.saying?categoryNames[q.category]:(q.kind<=30?'插畫成語':'成語圖謎'))+' · '+(q.level==='warmup'?'入門':'進階');
+  const label=document.createElement('span');label.className='idiomSource';label.textContent=(q.saying?categoryNames[q.category]:(q.kind<=40?'插畫成語':'成語圖謎'))+' · '+(q.level==='warmup'?'入門':'進階');
   if(q.saying){const lead=document.createElement('div');lead.className='sayingLead';if($('idiomRuby').checked)lead.innerHTML=WordZhuyin.html(q.lead);else lead.textContent=q.lead;const blank=document.createElement('span');blank.className='sayingBlank';blank.textContent=q.category==='xiehou'?'——？':'，？';lead.append(blank);$('equation').replaceChildren(lead,picture,label);}else $('equation').replaceChildren(picture,label);
   $('equation').setAttribute('aria-label',(q.saying?q.lead+'，接下句':'看圖猜成語')+'，'+q.clue);$('choices').classList.add('zhChoices');
   $('choices').classList.toggle('sayingFour',q.saying&&q.options.length===4);

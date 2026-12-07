@@ -108,3 +108,25 @@
 發布提交 `2f08fd01928254d9b34397dd3af2edaa89368467`；Pages [run 47661983390](https://github.com/sinhua-school/sinhua-monster/actions/runs/47661983390) 結果 success。正式站index.html、idioms.js、rebus-cards.js、rebus-extra.js及十張圖片SHA-256全部與測試檔一致。正式站四類選單100/10/10/120正確；實際答對→解說→倒數維持56秒→下一題通過。五尺寸50次題卡互動為本機Chromium模擬，非實機。
 
 本批rebus-v1-21～30完成；已圖像化並上線：成語30/100、歇後語10/30、俗語／格言10/30，合計50/160。現有語句120項，仍待擴充40項。下一批依序rebus-v1-31～40，不重做21～30。
+
+
+## art4：31～40 插畫整合（2026-12-07）
+
+本批十張獨立內建生成插畫已整合；原始PNG另存工作目錄 generated_images，正式素材為根目錄 rebus-art-031.webp～040.webp（768×768、不裁切）。精確文字由SVG疊加；逐題來源、生成規格與圖檔SHA-256見 idiom-art4-manifest.json。原100題答案、難度、注音、意思與例句保留。新增語句0，現有語句仍120。保留今日 idiom-review.css 修正及題庫、美術更新。
+
+|ID|圖檔|來源|數量／方向／文字／邏輯檢查|狀態|
+|---|---|---|---|---|
+|rebus-v1-31|rebus-art-031.webp|[教育部](https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=549&la=0&webMd=2)|單一水流三回彎；非典故，三個右／左／右回彎；通過|本機已驗證、尚未發布|
+|rebus-v1-32|rebus-art-032.webp|[教育部](https://dict.revised.moe.edu.tw/dictView.jsp?ID=148541&la=0&powerMode=0)|一個完整橘子→兩個分離半圓；通過|本機已驗證、尚未發布|
+|rebus-v1-33|rebus-art-033.webp|[教育部](https://dict.concised.moe.edu.tw/dictView.jsp?ID=40129)|三面完整放大鏡；SVG一清二楚字數1/2，未印完整成語；通過|本機已驗證、尚未發布|
+|rebus-v1-34|rebus-art-034.webp|[教育部](https://dict.concised.moe.edu.tw/dictView.jsp?ID=38919)|上3人、下5人，八人完整肢體不重疊；通過|本機已驗證、尚未發布|
+|rebus-v1-35|rebus-art-035.webp|[教育部](https://dict.concised.moe.edu.tw/dictView.jsp?ID=38644)|中央四張面孔、外圈八方字；每個牌子一字；通過|本機已驗證、尚未發布|
+|rebus-v1-36|rebus-art-036.webp|[教育部](https://dict.concised.moe.edu.tw/dictView.jsp?ID=38651)|四條主路各分兩支通八房；4通8達，路線連通無交叉；通過|本機已驗證、尚未發布|
+|rebus-v1-37|rebus-art-037.webp|[教育部](https://dict.concised.moe.edu.tw/dictView.jsp?ID=42911)|五道獨立燈光、兩排各五色盤，共十色；通過|本機已驗證、尚未發布|
+|rebus-v1-38|rebus-art-038.webp|[教育部](https://dict.concised.moe.edu.tw/dictView.jsp?ID=42913)|五朵花、兩排各四門，共八門；非成語典故；通過|本機已驗證、尚未發布|
+|rebus-v1-39|rebus-art-039.webp|[教育部](https://dict.concised.moe.edu.tw/dictView.jsp?ID=14605)|六角色各二手二腳；六神字、中央空主位，非生理說明；通過|本機已驗證、尚未發布|
+|rebus-v1-40|rebus-art-040.webp|[教育部](https://dict.concised.moe.edu.tw/dictView.jsp?ID=24362)|七個手印（4+3）、八個腳印（4+4），每印五指／趾；通過|本機已驗證、尚未發布|
+
+驗證：test-idiom-art4.cjs（100題保留欄位、ID、選項、注音、10圖檔），test-sayings.cjs（120語句及均衡混合），test-sorting.cjs（20主題357題）通過。test-idiom-art4-browser.cjs：390×664、844×390、768×940、1024×650、1366×900共50次新題作答／閱讀／下一題、固定題數與限時停表、圖片連結、44px選項與無橫向溢出通過。test-idiom-review-layout.cjs：七尺寸70次閱讀流程通過，保留大圖、解說捲動和下一題可達。以上為Chromium瀏覽器模擬，非實機。
+
+待正式部署並驗證前，累計仍是成語30/100、歇後語10/30、俗語／格言10/30＝50/160；本批成功後才改為40/100＋10/30＋10/30＝60/160。下一步先發布並核對本批，不跳批；其後41～50。
