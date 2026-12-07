@@ -11,7 +11,7 @@ function record(id,meta,questions){
  }
  const qs=[...local.values()],distribution=field=>Object.fromEntries([...new Set(qs.map(q=>q[field]||'未標記'))].map(v=>[v,qs.filter(q=>(q[field]||'未標記')===v).length]));
  const added=qs.filter(q=>(q.id||'').startsWith('qb80-v1:')).length;
- units.push({id,...meta,term:'上',existing:qs.length-added,added,total:qs.length,gap:Math.max(0,80-qs.length),questionIds:[...local.keys()].map(k=>canonical.get(k).canonicalId),sources:[...new Set(qs.map(q=>q.source).filter(Boolean))],types:distribution('questionType'),difficulty:distribution('difficulty'),checks:{exactDedup:true,semanticDedup:'待人工複核',curriculum:added?'沿用已建置單元，出版社頁面核對':'沿用既有標記，尚未重新逐單元核實'},deployment:id==='g1kfinal6'?'已發布4e7d93b':id==='g2kfinal6'?'待本批部署確認':'既有main',approvedShared:0});
+ units.push({id,...meta,term:'上',existing:qs.length-added,added,total:qs.length,gap:Math.max(0,80-qs.length),questionIds:[...local.keys()].map(k=>canonical.get(k).canonicalId),sources:[...new Set(qs.map(q=>q.source).filter(Boolean))],types:distribution('questionType'),difficulty:distribution('difficulty'),checks:{exactDedup:true,semanticDedup:'待人工複核',curriculum:added?'沿用已建置單元，出版社頁面核對':'沿用既有標記，尚未重新逐單元核實'},deployment:id==='g1kfinal6'?'已發布4e7d93b':id==='g2kfinal6'?'已發布6c2d42b；Pages47738451751成功':'既有main',approvedShared:0});
 }
 for(const name of ['ChapterMath','TermSubjects']){
  for(const [id,u]of run(`Object.entries(${name}.units)`)){
