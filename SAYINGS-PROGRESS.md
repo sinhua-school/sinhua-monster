@@ -137,17 +137,26 @@
 
 |ID|圖檔|來源|數量／方向／文字／邏輯檢查|狀態|
 |---|---|---|---|---|
-|rebus-v1-31|rebus-art-031.webp|[教育部](https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=549&la=0&webMd=2)|單一水流三回彎；非典故，三個右／左／右回彎；通過|本機已驗證、尚未發布|
-|rebus-v1-32|rebus-art-032.webp|[教育部](https://dict.revised.moe.edu.tw/dictView.jsp?ID=148541&la=0&powerMode=0)|一個完整橘子→兩個分離半圓；通過|本機已驗證、尚未發布|
-|rebus-v1-33|rebus-art-033.webp|[教育部](https://dict.concised.moe.edu.tw/dictView.jsp?ID=40129)|三面完整放大鏡；SVG一清二楚字數1/2，未印完整成語；通過|本機已驗證、尚未發布|
-|rebus-v1-34|rebus-art-034.webp|[教育部](https://dict.concised.moe.edu.tw/dictView.jsp?ID=38919)|上3人、下5人，八人完整肢體不重疊；通過|本機已驗證、尚未發布|
-|rebus-v1-35|rebus-art-035.webp|[教育部](https://dict.concised.moe.edu.tw/dictView.jsp?ID=38644)|中央四張面孔、外圈八方字；每個牌子一字；通過|本機已驗證、尚未發布|
-|rebus-v1-36|rebus-art-036.webp|[教育部](https://dict.concised.moe.edu.tw/dictView.jsp?ID=38651)|四條主路各分兩支通八房；4通8達，路線連通無交叉；通過|本機已驗證、尚未發布|
-|rebus-v1-37|rebus-art-037.webp|[教育部](https://dict.concised.moe.edu.tw/dictView.jsp?ID=42911)|五道獨立燈光、兩排各五色盤，共十色；通過|本機已驗證、尚未發布|
-|rebus-v1-38|rebus-art-038.webp|[教育部](https://dict.concised.moe.edu.tw/dictView.jsp?ID=42913)|五朵花、兩排各四門，共八門；非成語典故；通過|本機已驗證、尚未發布|
-|rebus-v1-39|rebus-art-039.webp|[教育部](https://dict.concised.moe.edu.tw/dictView.jsp?ID=14605)|六角色各二手二腳；六神字、中央空主位，非生理說明；通過|本機已驗證、尚未發布|
-|rebus-v1-40|rebus-art-040.webp|[教育部](https://dict.concised.moe.edu.tw/dictView.jsp?ID=24362)|七個手印（4+3）、八個腳印（4+4），每印五指／趾；通過|本機已驗證、尚未發布|
+|rebus-v1-31|rebus-art-031.webp|[教育部](https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=549&la=0&webMd=2)|單一水流三回彎；非典故，三個右／左／右回彎；通過|已上線並驗證（dbfad0e）|
+|rebus-v1-32|rebus-art-032.webp|[教育部](https://dict.revised.moe.edu.tw/dictView.jsp?ID=148541&la=0&powerMode=0)|一個完整橘子→兩個分離半圓；通過|已上線並驗證（dbfad0e）|
+|rebus-v1-33|rebus-art-033.webp|[教育部](https://dict.concised.moe.edu.tw/dictView.jsp?ID=40129)|三面完整放大鏡；SVG一清二楚字數1/2，未印完整成語；通過|已上線並驗證（dbfad0e）|
+|rebus-v1-34|rebus-art-034.webp|[教育部](https://dict.concised.moe.edu.tw/dictView.jsp?ID=38919)|上3人、下5人，八人完整肢體不重疊；通過|已上線並驗證（dbfad0e）|
+|rebus-v1-35|rebus-art-035.webp|[教育部](https://dict.concised.moe.edu.tw/dictView.jsp?ID=38644)|中央四張面孔、外圈八方字；每個牌子一字；通過|已上線並驗證（dbfad0e）|
+|rebus-v1-36|rebus-art-036.webp|[教育部](https://dict.concised.moe.edu.tw/dictView.jsp?ID=38651)|四條主路各分兩支通八房；4通8達，路線連通無交叉；通過|已上線並驗證（dbfad0e）|
+|rebus-v1-37|rebus-art-037.webp|[教育部](https://dict.concised.moe.edu.tw/dictView.jsp?ID=42911)|五道獨立燈光、兩排各五色盤，共十色；通過|已上線並驗證（dbfad0e）|
+|rebus-v1-38|rebus-art-038.webp|[教育部](https://dict.concised.moe.edu.tw/dictView.jsp?ID=42913)|五朵花、兩排各四門，共八門；非成語典故；通過|已上線並驗證（dbfad0e）|
+|rebus-v1-39|rebus-art-039.webp|[教育部](https://dict.concised.moe.edu.tw/dictView.jsp?ID=14605)|六角色各二手二腳；六神字、中央空主位，非生理說明；通過|已上線並驗證（dbfad0e）|
+|rebus-v1-40|rebus-art-040.webp|[教育部](https://dict.concised.moe.edu.tw/dictView.jsp?ID=24362)|七個手印（4+3）、八個腳印（4+4），每印五指／趾；通過|已上線並驗證（dbfad0e）|
 
 驗證：test-idiom-art4.cjs（100題保留欄位、ID、選項、注音、10圖檔），test-sayings.cjs（120語句及均衡混合），test-sorting.cjs（20主題357題）通過。test-idiom-art4-browser.cjs：390×664、844×390、768×940、1024×650、1366×900共50次新題作答／閱讀／下一題、固定題數與限時停表、圖片連結、44px選項與無橫向溢出通過。test-idiom-review-layout.cjs：七尺寸70次閱讀流程通過，保留大圖、解說捲動和下一題可達。以上為Chromium瀏覽器模擬，非實機。
 
 待正式部署並驗證前，累計仍是成語30/100、歇後語10/30、俗語／格言10/30＝50/160；本批成功後才改為40/100＋10/30＋10/30＝60/160。下一步先發布並核對本批，不跳批；其後41～50。
+
+
+### art4 正式部署驗證（2026-12-07）
+
+發布提交 `dbfad0ed302ffbbcda292c14eac9ae95a295b366`；Pages [run 47808160956](https://github.com/sinhua-school/sinhua-monster/actions/runs/47808160956) 已 completed/success。正式 index.html、idioms.js、rebus-cards.js、rebus-extra.js、idiom-review.css 及本批10張WebP共15個檔案SHA-256與驗證版一致。正式網站透過實際點選確認四類選單（100／10／10／120）、連續答對與下一題；實際抽到 rebus-v1-37，畫面載入 rebus-art-037.webp，五燈十色、修訂解圖、意思例句與注音呈現正常，閱讀時倒數持續維持26秒。
+
+另在本機390×664完成5題整局結算、3秒限時局（閱讀超過3秒仍不停局、點下一題恢復後時間到結算）、既有localStorage重整保留。腳本見 test-idiom-art4-settlement.cjs。直接由命令列Chromium連正式站遇 ERR_EMPTY_RESPONSE，因此正式互動採已登入雲端瀏覽器點選驗證；未將其稱作iPad／手機實機。
+
+累計已插畫化、驗證並上線：**成語40/100、歇後語10/30、俗語／格言10/30，共60/160**。語句總量仍120（原100＋10＋10），尚待新增40則；成語尚餘60張未插畫化。下一批 **rebus-v1-41～50**。本排程未完成總目標，保持啟用；其他排程未改動。

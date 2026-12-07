@@ -15,7 +15,8 @@
       "visualCheck": "單一水流三回彎；非典故，三個右／左／右回彎",
       "promptSpecification": "One continuous watercourse, exactly three hairpin turns right-left-right, no branches or text.",
       "generationTool": "built-in image_gen",
-      "status": "tested-local-not-deployed"
+      "status": "published-verified",
+      "publishedCommit": "dbfad0ed302ffbbcda292c14eac9ae95a295b366"
     },
     {
       "id": "rebus-v1-32",
@@ -29,7 +30,8 @@
       "visualCheck": "一個完整橘子→兩個分離半圓",
       "promptSpecification": "One whole orange above, downward arrow, two equal semicircle orange pieces below.",
       "generationTool": "built-in image_gen",
-      "status": "tested-local-not-deployed"
+      "status": "published-verified",
+      "publishedCommit": "dbfad0ed302ffbbcda292c14eac9ae95a295b366"
     },
     {
       "id": "rebus-v1-33",
@@ -43,7 +45,8 @@
       "visualCheck": "三面完整放大鏡；SVG一清二楚字數1/2，未印完整成語",
       "promptSpecification": "Three blank-lens magnifiers in triangular 1+2 arrangement for exact glyph overlays.",
       "generationTool": "built-in image_gen",
-      "status": "tested-local-not-deployed"
+      "status": "published-verified",
+      "publishedCommit": "dbfad0ed302ffbbcda292c14eac9ae95a295b366"
     },
     {
       "id": "rebus-v1-34",
@@ -57,7 +60,8 @@
       "visualCheck": "上3人、下5人，八人完整肢體不重疊",
       "promptSpecification": "Exactly eight whole-body schoolchildren in two separate groups: three above, five below.",
       "generationTool": "built-in image_gen",
-      "status": "tested-local-not-deployed"
+      "status": "published-verified",
+      "publishedCommit": "dbfad0ed302ffbbcda292c14eac9ae95a295b366"
     },
     {
       "id": "rebus-v1-35",
@@ -71,7 +75,8 @@
       "visualCheck": "中央四張面孔、外圈八方字；每個牌子一字",
       "promptSpecification": "Four central theatrical face masks, eight blank square wooden plaques around compass positions.",
       "generationTool": "built-in image_gen",
-      "status": "tested-local-not-deployed"
+      "status": "published-verified",
+      "publishedCommit": "dbfad0ed302ffbbcda292c14eac9ae95a295b366"
     },
     {
       "id": "rebus-v1-36",
@@ -85,7 +90,8 @@
       "visualCheck": "四條主路各分兩支通八房；4通8達，路線連通無交叉",
       "promptSpecification": "Central plaza, four roads each fork twice to eight houses; blank road and destination signs.",
       "generationTool": "built-in image_gen",
-      "status": "tested-local-not-deployed"
+      "status": "published-verified",
+      "publishedCommit": "dbfad0ed302ffbbcda292c14eac9ae95a295b366"
     },
     {
       "id": "rebus-v1-37",
@@ -99,7 +105,8 @@
       "visualCheck": "五道獨立燈光、兩排各五色盤，共十色",
       "promptSpecification": "Exactly five spotlights casting five distinct beams, ten different watercolor paint pans in 2x5 grid.",
       "generationTool": "built-in image_gen",
-      "status": "tested-local-not-deployed"
+      "status": "published-verified",
+      "publishedCommit": "dbfad0ed302ffbbcda292c14eac9ae95a295b366"
     },
     {
       "id": "rebus-v1-38",
@@ -113,7 +120,8 @@
       "visualCheck": "五朵花、兩排各四門，共八門；非成語典故",
       "promptSpecification": "Five flowers above, eight complete doors below in 2x4 grid.",
       "generationTool": "built-in image_gen",
-      "status": "tested-local-not-deployed"
+      "status": "published-verified",
+      "publishedCommit": "dbfad0ed302ffbbcda292c14eac9ae95a295b366"
     },
     {
       "id": "rebus-v1-39",
@@ -127,7 +135,8 @@
       "visualCheck": "六角色各二手二腳；六神字、中央空主位，非生理說明",
       "promptSpecification": "Six friendly fantasy guardian figures in two columns of three with blank badges, empty throne center.",
       "generationTool": "built-in image_gen",
-      "status": "tested-local-not-deployed"
+      "status": "published-verified",
+      "publishedCommit": "dbfad0ed302ffbbcda292c14eac9ae95a295b366"
     },
     {
       "id": "rebus-v1-40",
@@ -141,7 +150,16 @@
       "visualCheck": "七個手印（4+3）、八個腳印（4+4），每印五指／趾",
       "promptSpecification": "Seven paint handprints (4+3), eight paint footprints (4+4), each with five digits, not severed limbs.",
       "generationTool": "built-in image_gen",
-      "status": "tested-local-not-deployed"
+      "status": "published-verified",
+      "publishedCommit": "dbfad0ed302ffbbcda292c14eac9ae95a295b366"
     }
-  ]
+  ],
+  "deployment": {
+    "commit": "dbfad0ed302ffbbcda292c14eac9ae95a295b366",
+    "pagesRun": 47808160956,
+    "status": "success",
+    "liveHashMatches": 15,
+    "liveInteraction": "category menus; answer/read/pause/next; new card 37 and 26-second reading pause observed",
+    "validatedAt": "2026-12-07"
+  }
 }
