@@ -1,0 +1,33 @@
+/* Batch 3: generated warehouse assets. Only sorting visuals are overridden. */
+.sortingMode .sortScene{padding:14px;gap:8px;background:#fff8e9;justify-content:center}
+.sortingMode .sortDepotStage{position:relative;width:100%;max-width:510px;aspect-ratio:3/2;flex:none}
+.sortingMode .sortWarehouseArt{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.sortingMode .deliveryTruck{position:absolute;left:8%;bottom:0;width:70%;height:auto;aspect-ratio:3/2;max-width:none;border:0;margin:0;display:block}
+.sortingMode .sortTruckArt{display:block;width:100%;height:100%;object-fit:contain}
+.sortingMode .truckLoad{position:absolute;left:7%;top:36%;width:46%;height:25%;padding:0;gap:2px;border:0;background:none;grid-template-columns:repeat(5,minmax(0,1fr));align-content:end}
+.sortingMode .truckLoad>span{height:auto;aspect-ratio:1;font:700 clamp(10px,1.2vw,16px)/1 sans-serif;border:1px solid #997234;background:#ffe1a0;box-shadow:0 2px 2px #4d46272a}
+.sortingMode .sortDriver.familyPortrait{position:absolute;left:64%;top:23%;width:16%!important;height:32%!important;background-color:transparent!important;border-radius:0;box-shadow:none}
+.sortingMode .sortTruckLevel{padding:4px 12px;background:#e1f0e6;border-radius:12px}
+.sortingMode .sortBelt{border-bottom:0;background:transparent url('sorting-belt-v1.webp') center bottom / 100% 46px no-repeat;padding-bottom:30px}
+body.gameScreen.sortingMode #choices.sortBins .choice{border:0!important;background:transparent!important;border-radius:14px;padding:26px 13% 10px 8%!important;isolation:isolate;color:#244f48!important;box-shadow:none}
+body.gameScreen.sortingMode #choices.sortBins .choice::before{content:'';position:absolute;inset:0;z-index:-1;width:100%;height:100%;background:url('sorting-bin-v1.webp') center / 100% 100% no-repeat;pointer-events:none}
+body.gameScreen.sortingMode #choices.sortBins .choice .sortBinLabel{display:block;width:100%;background:#fff8e7ed;border-radius:8px;padding:3px 0}
+body.gameScreen.sortingMode #choices.sortBins .choice[data-bin="1"] .sortBinLabel{background:#edf4ffed;color:#274c78}
+body.gameScreen.sortingMode #choices.sortBins .choice[data-bin="2"] .sortBinLabel{background:#edf4daed;color:#495925}
+body.gameScreen.sortingMode #choices.sortBins .choice.correct{outline:3px solid #288263;outline-offset:1px}
+body.gameScreen.sortingMode #choices.sortBins .choice.correct .sortBinLabel{background:#d7f2df}
+body.gameScreen.sortingMode #choices.sortBins .choice.wrong{opacity:.65}
+body.gameScreen.sortingMode #choices.sortBins .choice.wrong .sortBinLabel{background:#fce9e4}
+@media(max-width:600px){body.gameScreen.sortingMode #choices.sortBins .choice{padding:23px 12% 9px 7%!important}.sortingMode .sortBelt{background-size:100% 30px;padding-bottom:22px}}
+@media(max-height:760px){.sortingMode .sortScene{gap:5px;padding:10px}.sortingMode .sortDepotStage{width:min(100%,330px)}.sortingMode .sortBelt{background-size:100% 30px;padding-bottom:22px}.sortingMode .sortScene>p{font-size:15px}.sortingMode .sortScene>strong{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.sortingMode .deliveryTruck,.sortingMode .truckLoad>span,.sortingMode .sortTicket{animation:none!important;transition:none!important}}
+.reducedEffects.sortingMode .deliveryTruck,.reducedEffects.sortingMode .truckLoad>span,.reducedEffects.sortingMode .sortTicket{animation:none!important;transition:none!important}
+/* Short tablets: put the cargo picture beside its word, keeping the prompt clear. */
+@media(min-width:901px) and (max-height:760px){
+ .sortingMode .sortTicket:has(.sortCargoIcon){display:flex;align-items:center;gap:10px;padding:7px 12px;font-size:25px}
+ .sortingMode .sortTicket .sortCargoIcon{font-size:40px;margin:0;flex:none}
+ .sortingMode .sortRuby{font-size:14px;margin-top:2px}
+ body.gameScreen.sortingMode #choices.sortBins .choice{padding-top:20px!important;padding-bottom:6px!important}
+ body.gameScreen.sortingMode #choices .sortBinIcon{font-size:24px;margin:0}
+ body.gameScreen.sortingMode #comboBar{margin-top:6px;padding:7px 10px}
+}

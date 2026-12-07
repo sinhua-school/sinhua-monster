@@ -70,6 +70,7 @@ const Sorting = (() => {
   if(!q.sorting){el('choices').setAttribute('aria-label','答案選項');return;}
   let ticket=el('sortTicket');
   if(!ticket){el('equation').innerHTML='<span class="sortCargoTag">待分貨物</span><div class="sortBelt"><div id="sortTicket" class="sortTicket"></div></div>';ticket=el('sortTicket');}
+  ticket.getAnimations?.().forEach(a=>a.cancel());
   ticket.classList.remove('sorted');ticket.removeAttribute('data-bin');
   ticket.innerHTML=cargoHTML(q);
   ticket.classList.toggle('sortSingle',!q.icon&&!q.dots&&q.text.length<=2);
@@ -81,6 +82,7 @@ const Sorting = (() => {
   buttons.sort((a,b)=>bins.indexOf(a.getAttribute('aria-label'))-bins.indexOf(b.getAttribute('aria-label')));
   el('choices').replaceChildren(...buttons);el('choices').style.setProperty('--sort-bins',bins.length);
   buttons.forEach((b,i)=>{b.dataset.bin=i;b.setAttribute('aria-label',bins[i]);if(topics[q.topic].binIcons||topics[q.topic].binRuby)b.innerHTML=binHTML(topics[q.topic],i);else if(q.topic==='sort-radical')b.innerHTML=WordZhuyin.glyphHTML(bins[i][0],readings[bins[i][0]])+WordZhuyin.glyphHTML('部','ㄅㄨˋ');});
+  for(const b of buttons){if(b.querySelector('.sortBinLabel'))continue;const label=document.createElement('span');label.className='sortBinLabel';label.append(...b.childNodes);b.append(label);}
   status();
  }
  function status(){
@@ -89,11 +91,21 @@ const Sorting = (() => {
  function drawScene(){
   const scene=el('worldScene');scene.className='sortScene';scene.setAttribute('aria-label','薪樺配送站，已配送 '+completed+' 件');
   if(!scene.querySelector('.deliveryTruck')){
-   scene.innerHTML='<div class="sortDepotTitle">薪樺配送站</div><div class="deliveryTruck"><div class="truckLoad"></div><div class="truckCab"><span class="familyPortrait sortDriver"></span></div><i class="truckWheel wheelOne"></i><i class="truckWheel wheelTwo"></i></div><strong class="sortTruckLevel"></strong><p class="sortTruckNote"></p>';
-   const source=el('heroPortrait');if(source)scene.querySelector('.sortDriver').style.cssText=source.style.cssText;
+   scene.innerHTML='<div class="sortDepotTitle">薪樺配送站</div><div class="sortDepotStage"><img class="sortWarehouseArt" src="sorting-warehouse-v1.webp" alt="" aria-hidden="true"><div class="deliveryTruck"><img class="sortTruckArt" src="sorting-truck-v1.webp" alt="" aria-hidden="true"><div class="truckLoad" aria-hidden="true"></div><span class="familyPortrait sortDriver" aria-hidden="true"></span></div></div><strong class="sortTruckLevel"></strong><p class="sortTruckNote"></p>';
   }
+  const source=el('heroPortrait');if(source)scene.querySelector('.sortDriver').style.cssText=source.style.cssText;
   const tier=Math.min(3,Math.floor(bestCombo/3));scene.dataset.tier=tier;
-  scene.querySelector('.truckLoad').replaceChildren(...Array.from({length:Math.min(10,completed===0?0:(completed-1)%10+1)},()=>{const box=document.createElement('span');box.textContent='✓';return box;}));
+  // Repaint and animate only a newly completed cargo, never on the render tick.
+  if(scene.dataset.delivered!==String(completed)){
+   const previous=Number(scene.dataset.delivered||0);scene.dataset.delivered=completed;
+   const load=scene.querySelector('.truckLoad'),truck=scene.querySelector('.deliveryTruck');
+   load.replaceChildren(...Array.from({length:Math.min(10,completed===0?0:(completed-1)%10+1)},()=>{const box=document.createElement('span');box.textContent='✓';return box;}));
+   truck.getAnimations?.().forEach(a=>a.cancel());
+   if(completed>previous&&!document.body.classList.contains('reducedEffects')&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&truck.animate){
+    truck.animate([{transform:'translateX(0)'},{transform:'translateX(18%)',offset:.55},{transform:'translateX(0)'}],{duration:260,easing:'ease-in-out'});
+    load.lastElementChild?.animate([{transform:'translateY(-18px)',opacity:0},{transform:'translateY(0)',opacity:1}],{duration:180,easing:'ease-out'});
+   }
+  }
   scene.querySelector('.sortTruckLevel').textContent=['配送小卡車','星星配送車','閃亮配送車','超級配送車'][tier];
   scene.querySelector('.sortTruckNote').textContent=completed+' 件完成配送'+(completed?'・第 '+Math.ceil(completed/10)+' 車':'');
   el('stage').textContent='把貨物送對地方';el('beastName').textContent='怪獸分貨站';el('hpLabel').textContent=completed+' 件';el('defeated').textContent=completed;
@@ -105,6 +117,7 @@ const Sorting = (() => {
    const a=el('sortTicket').getBoundingClientRect(),b=button.getBoundingClientRect();
    el('sortTicket').animate([{transform:'translate(0,0) scale(1)',opacity:1},{transform:'translate('+(b.x+b.width/2-a.x-a.width/2)+'px,'+(b.y-a.y)+'px) scale(.4)',opacity:0}],{duration:240});
   }
+  if(!reduced&&button.animate)button.animate([{filter:'brightness(1)'},{filter:'brightness(1.12)',offset:.5},{filter:'brightness(1)'}],{duration:240});
   lastCorrection=usedHelp?correctionText(q):lastCorrection;
   feedback(usedHelp?'訂正完成：'+q.value+'。':combo%3===0?'三連擊！貨物順利送達！':'送對了！'+combo+' 連擊','good');
   status();
