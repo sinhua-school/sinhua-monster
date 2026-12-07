@@ -11,7 +11,7 @@ function record(id,meta,questions){
  }
  const qs=[...local.values()],distribution=field=>Object.fromEntries([...new Set(qs.map(q=>q[field]||'未標記'))].map(v=>[v,qs.filter(q=>(q[field]||'未標記')===v).length]));
  const added=qs.filter(q=>(q.id||'').startsWith('qb80-v1:')).length;
- units.push({id,...meta,term:'上',existing:qs.length-added,added,total:qs.length,gap:Math.max(0,80-qs.length),questionIds:[...local.keys()].map(k=>canonical.get(k).canonicalId),sources:[...new Set(qs.map(q=>q.source).filter(Boolean))],types:distribution('questionType'),difficulty:distribution('difficulty'),checks:{exactDedup:true,semanticDedup:'待人工複核',curriculum:added?'沿用已建置單元，出版社頁面核對':'沿用既有標記，尚未重新逐單元核實'},deployment:added?'待畫面驗收與發布':'既有main'});
+ units.push({id,...meta,term:'上',existing:qs.length-added,added,total:qs.length,gap:Math.max(0,80-qs.length),questionIds:[...local.keys()].map(k=>canonical.get(k).canonicalId),sources:[...new Set(qs.map(q=>q.source).filter(Boolean))],types:distribution('questionType'),difficulty:distribution('difficulty'),checks:{exactDedup:true,semanticDedup:'待人工複核',curriculum:added?'沿用已建置單元，出版社頁面核對':'沿用既有標記，尚未重新逐單元核實'},deployment:id==='g1kfinal6'?'已發布4e7d93b':id==='g2kfinal6'?'待本批部署確認':'既有main',approvedShared:0});
 }
 for(const name of ['ChapterMath','TermSubjects']){
  for(const [id,u]of run(`Object.entries(${name}.units)`)){
@@ -24,6 +24,6 @@ for(const [id,m]of run('Object.entries(Mandarin.modes)'))if(m.type==='mix'){
 }
 const shared=[...canonical.values()].filter(x=>x.unitIds.length>1);
 const summary={units:units.length,atLeast80:units.filter(u=>u.total>=80).length,below80:units.filter(u=>u.total<80).length,gap:units.reduce((s,u)=>s+u.gap,0),exactSharedGroups:shared.length};
-fs.writeFileSync('question-bank-unit-stats.json',JSON.stringify({checkedAt:'2026-12-05',base:'1efc468',method:'exact text/prompt/answer/proof dedup; not full curriculum or semantic audit',summary,units},null,2)+'\n');
-fs.writeFileSync('question-bank-shared-map.json',JSON.stringify({checkedAt:'2026-12-05',status:'候選對照，未核定者不可跨版本擴大抽題',groups:shared},null,2)+'\n');
+fs.writeFileSync('question-bank-unit-stats.json',JSON.stringify({checkedAt:'2026-12-07',base:'7f44415',method:'exact text/prompt/answer/proof dedup; not full curriculum or semantic audit',summary,units},null,2)+'\n');
+fs.writeFileSync('question-bank-shared-map.json',JSON.stringify({checkedAt:'2026-12-07',status:'候選對照，未核定者不可跨版本擴大抽題',groups:shared},null,2)+'\n');
 console.log(summary);

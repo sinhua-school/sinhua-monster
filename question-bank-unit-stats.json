@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-05",
-  "base": "1efc468",
+  "checkedAt": "2026-12-07",
+  "base": "7f44415",
   "method": "exact text/prompt/answer/proof dedup; not full curriculum or semantic audit",
   "summary": {
     "units": 158,
     "atLeast80": 47,
     "below80": 111,
-    "gap": 7362,
+    "gap": 7303,
     "exactSharedGroups": 371
   },
   "units": [
@@ -60,7 +60,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4nfinal7",
@@ -112,7 +113,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4nfinal8",
@@ -303,7 +305,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4nfinal9",
@@ -362,7 +365,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4nfinal10",
@@ -414,7 +418,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4hfinal6",
@@ -466,7 +471,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4hfinal7",
@@ -513,7 +519,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4hfinal8",
@@ -558,7 +565,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4hfinal9",
@@ -617,7 +625,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4hfinal10",
@@ -663,7 +672,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5nfinal6",
@@ -704,7 +714,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5nfinal7",
@@ -763,7 +774,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5nfinal8",
@@ -829,7 +841,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5nfinal9",
@@ -881,7 +894,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5nfinal10",
@@ -928,7 +942,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5hfinal6",
@@ -987,7 +1002,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5hfinal7",
@@ -1032,7 +1048,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5hfinal8",
@@ -1098,7 +1115,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5hfinal9",
@@ -1143,7 +1161,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5hfinal10",
@@ -1189,7 +1208,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6nfinal6",
@@ -1235,7 +1255,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6nfinal7",
@@ -1295,7 +1316,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6nfinal8",
@@ -1347,7 +1369,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6kfinal6",
@@ -1388,7 +1411,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6kfinal7",
@@ -1434,7 +1458,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6kfinal8",
@@ -1494,7 +1519,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6kfinal9",
@@ -1547,7 +1573,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g1kfinal6",
@@ -1670,7 +1697,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用已建置單元，出版社頁面核對"
       },
-      "deployment": "待畫面驗收與發布"
+      "deployment": "已發布4e7d93b",
+      "approvedShared": 0
     },
     {
       "id": "g1kfinal7",
@@ -1706,7 +1734,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g1kfinal8",
@@ -1742,7 +1771,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g1kfinal9",
@@ -1778,7 +1808,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g2kfinal6",
@@ -1789,31 +1820,110 @@
       "subject": "math",
       "term": "上",
       "existing": 5,
-      "added": 0,
-      "total": 5,
-      "gap": 75,
+      "added": 59,
+      "total": 64,
+      "gap": 16,
       "questionIds": [
         "lower-v1:g2kmath:u6:q1",
         "lower-v1:g2kmath:u6:q2",
         "lower-v1:g2kmath:u6:q3",
         "lower-v1:g2kmath:u6:q4",
-        "lower-v1:g2kmath:u6:q5"
+        "lower-v1:g2kmath:u6:q5",
+        "qb80-v1:g2-two-step:連加:1",
+        "qb80-v1:g2-two-step:連減:2",
+        "qb80-v1:g2-two-step:先加後減:3",
+        "qb80-v1:g2-two-step:先減後加:4",
+        "qb80-v1:g2-two-step:合成再比較:5",
+        "qb80-v1:g2-two-step:比多合計:6",
+        "qb80-v1:g2-two-step:比少合計:7",
+        "qb80-v1:g2-two-step:合計找零:8",
+        "qb80-v1:g2-two-step:第二步:9",
+        "qb80-v1:g2-two-step:兩次支出:10",
+        "qb80-v1:g2-two-step:借還紀錄:11",
+        "qb80-v1:g2-two-step:連加:12",
+        "qb80-v1:g2-two-step:連減:13",
+        "qb80-v1:g2-two-step:先加後減:14",
+        "qb80-v1:g2-two-step:先減後加:15",
+        "qb80-v1:g2-two-step:合成再比較:16",
+        "qb80-v1:g2-two-step:比多合計:17",
+        "qb80-v1:g2-two-step:比少合計:18",
+        "qb80-v1:g2-two-step:合計找零:19",
+        "qb80-v1:g2-two-step:第二步:20",
+        "qb80-v1:g2-two-step:兩次支出:21",
+        "qb80-v1:g2-two-step:借還紀錄:22",
+        "qb80-v1:g2-two-step:連加:23",
+        "qb80-v1:g2-two-step:連減:24",
+        "qb80-v1:g2-two-step:先加後減:25",
+        "qb80-v1:g2-two-step:先減後加:26",
+        "qb80-v1:g2-two-step:合成再比較:27",
+        "qb80-v1:g2-two-step:比多合計:28",
+        "qb80-v1:g2-two-step:比少合計:29",
+        "qb80-v1:g2-two-step:合計找零:30",
+        "qb80-v1:g2-two-step:第二步:31",
+        "qb80-v1:g2-two-step:兩次支出:32",
+        "qb80-v1:g2-two-step:借還紀錄:33",
+        "qb80-v1:g2-two-step:連加:34",
+        "qb80-v1:g2-two-step:連減:35",
+        "qb80-v1:g2-two-step:先加後減:36",
+        "qb80-v1:g2-two-step:先減後加:37",
+        "qb80-v1:g2-two-step:合成再比較:38",
+        "qb80-v1:g2-two-step:比多合計:39",
+        "qb80-v1:g2-two-step:比少合計:40",
+        "qb80-v1:g2-two-step:合計找零:41",
+        "qb80-v1:g2-two-step:第二步:42",
+        "qb80-v1:g2-two-step:兩次支出:43",
+        "qb80-v1:g2-two-step:借還紀錄:44",
+        "qb80-v1:g2-two-step:連加:45",
+        "qb80-v1:g2-two-step:連減:46",
+        "qb80-v1:g2-two-step:先加後減:47",
+        "qb80-v1:g2-two-step:先減後加:48",
+        "qb80-v1:g2-two-step:合成再比較:49",
+        "qb80-v1:g2-two-step:比多合計:50",
+        "qb80-v1:g2-two-step:比少合計:51",
+        "qb80-v1:g2-two-step:合計找零:52",
+        "qb80-v1:g2-two-step:第二步:53",
+        "qb80-v1:g2-two-step:兩次支出:54",
+        "qb80-v1:g2-two-step:借還紀錄:55",
+        "qb80-v1:g2-two-step:漏算:56",
+        "qb80-v1:g2-two-step:加數順序:57",
+        "qb80-v1:g2-two-step:淨變化:58",
+        "qb80-v1:g2-two-step:錯誤辨識:59"
       ],
       "sources": [
-        "https://www.pubu.com.tw/ebook/686985"
+        "https://www.pubu.com.tw/ebook/686985",
+        "https://www.cp.ptc.edu.tw/storage/134656/134656_114_B-04_2A.pdf?1767726836="
       ],
       "types": {
-        "觀念選擇": 5
+        "觀念選擇": 5,
+        "連加": 5,
+        "連減": 5,
+        "先加後減": 5,
+        "先減後加": 5,
+        "合成再比較": 5,
+        "比多合計": 5,
+        "比少合計": 5,
+        "合計找零": 5,
+        "第二步": 5,
+        "兩次支出": 5,
+        "借還紀錄": 5,
+        "漏算": 1,
+        "加數順序": 1,
+        "淨變化": 1,
+        "錯誤辨識": 1
       },
       "difficulty": {
-        "未標記": 5
+        "未標記": 5,
+        "基礎": 20,
+        "標準": 38,
+        "進階": 1
       },
       "checks": {
         "exactDedup": true,
         "semanticDedup": "待人工複核",
-        "curriculum": "沿用既有標記，尚未重新逐單元核實"
+        "curriculum": "沿用已建置單元，出版社頁面核對"
       },
-      "deployment": "既有main"
+      "deployment": "待本批部署確認",
+      "approvedShared": 0
     },
     {
       "id": "g2kfinal7",
@@ -1848,7 +1958,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g2kfinal8",
@@ -1883,7 +1994,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g2kfinal9",
@@ -1918,7 +2030,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g2kfinal10",
@@ -1953,7 +2066,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3kfinal5",
@@ -1988,7 +2102,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3kfinal6",
@@ -2023,7 +2138,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3kfinal7",
@@ -2058,7 +2174,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3kfinal8",
@@ -2093,7 +2210,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3kfinal9",
@@ -2128,7 +2246,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3nfinal6",
@@ -2164,7 +2283,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3nfinal7",
@@ -2200,7 +2320,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3nfinal8",
@@ -2236,7 +2357,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3nfinal9",
@@ -2272,7 +2394,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4scienceku3",
@@ -2323,7 +2446,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4scienceku4",
@@ -2374,7 +2498,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4sciencehu2",
@@ -2425,7 +2550,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4sciencehu4",
@@ -2476,7 +2602,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5scienceku3",
@@ -2527,7 +2654,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5scienceku4",
@@ -2578,7 +2706,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5sciencehu3",
@@ -2629,7 +2758,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5sciencehu4",
@@ -2680,7 +2810,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6scienceku3",
@@ -2731,7 +2862,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6scienceku4",
@@ -2782,7 +2914,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6sciencehu3",
@@ -2833,7 +2966,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6sciencehu4",
@@ -2884,7 +3018,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4socialku3",
@@ -2931,7 +3066,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4socialku4",
@@ -2978,7 +3114,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4socialhu4",
@@ -3027,7 +3164,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5socialku3",
@@ -3074,7 +3212,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5socialku4",
@@ -3121,7 +3260,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5socialhu3",
@@ -3168,7 +3308,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5socialhu4",
@@ -3215,7 +3356,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6socialku3",
@@ -3262,7 +3404,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6socialku4",
@@ -3309,7 +3452,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6socialnu3",
@@ -3356,7 +3500,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6socialnu4",
@@ -3403,7 +3548,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6socialhu3",
@@ -3450,7 +3596,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6socialhu4",
@@ -3496,7 +3643,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3scienceku3",
@@ -3539,7 +3687,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3scienceku4",
@@ -3582,7 +3731,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3sciencehu3",
@@ -3625,7 +3775,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3sciencehu4",
@@ -3668,7 +3819,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3socialku3",
@@ -3711,7 +3863,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3socialku4",
@@ -3754,7 +3907,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3socialhu3",
@@ -3793,7 +3947,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3socialhu4",
@@ -3832,7 +3987,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3socialhu5",
@@ -3871,7 +4027,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4zhn7-mix",
@@ -3996,7 +4153,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4zhn8-mix",
@@ -4118,7 +4276,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4zhk7-mix",
@@ -4240,7 +4399,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4zhk8-mix",
@@ -4372,7 +4532,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4zhh7-mix",
@@ -4496,7 +4657,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4zhh8-mix",
@@ -4634,7 +4796,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5zhn7-mix",
@@ -4754,7 +4917,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5zhn8-mix",
@@ -4858,7 +5022,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5zhk7-mix",
@@ -5003,7 +5168,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5zhk8-mix",
@@ -5133,7 +5299,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5zhh7-mix",
@@ -5258,7 +5425,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5zhh8-mix",
@@ -5368,7 +5536,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6zhn7-mix",
@@ -5497,7 +5666,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6zhn8-mix",
@@ -5610,7 +5780,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6zhk7-mix",
@@ -5740,7 +5911,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6zhk8-mix",
@@ -5863,7 +6035,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6zhk9-mix",
@@ -5986,7 +6159,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6zhk10-mix",
@@ -6115,7 +6289,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6zhk11-mix",
@@ -6234,7 +6409,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6zhk12-mix",
@@ -6356,7 +6532,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4zhh9-mix",
@@ -6492,7 +6669,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4zhh10-mix",
@@ -6615,7 +6793,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4zhh11-mix",
@@ -6733,7 +6912,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4zhh12-mix",
@@ -6863,7 +7043,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5zhk9-mix",
@@ -6989,7 +7170,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5zhk10-mix",
@@ -7120,7 +7302,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5zhk11-mix",
@@ -7253,7 +7436,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5zhk12-mix",
@@ -7383,7 +7567,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5zhh9-mix",
@@ -7492,7 +7677,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5zhh10-mix",
@@ -7619,7 +7805,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5zhh11-mix",
@@ -7724,7 +7911,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5zhh12-mix",
@@ -7841,7 +8029,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4zhn9-mix",
@@ -7949,7 +8138,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4zhn10-mix",
@@ -8067,7 +8257,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4zhn11-mix",
@@ -8190,7 +8381,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4zhn12-mix",
@@ -8314,7 +8506,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6zhn9-mix",
@@ -8428,7 +8621,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6zhn10-mix",
@@ -8548,7 +8742,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6zhn11-mix",
@@ -8661,7 +8856,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g6zhn12-mix",
@@ -8788,7 +8984,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5zhn9-mix",
@@ -8893,7 +9090,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5zhn10-mix",
@@ -9028,7 +9226,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5zhn11-mix",
@@ -9159,7 +9358,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g5zhn12-mix",
@@ -9274,7 +9474,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4zhk9-mix",
@@ -9406,7 +9607,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4zhk10-mix",
@@ -9547,7 +9749,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4zhk11-mix",
@@ -9678,7 +9881,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g4zhk12-mix",
@@ -9817,7 +10021,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g1zhn1-mix",
@@ -9852,7 +10057,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g1zhn2-mix",
@@ -9887,7 +10093,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g1zhn3-mix",
@@ -9922,7 +10129,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g1zhn4-mix",
@@ -9957,7 +10165,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g1zhn5-mix",
@@ -9992,7 +10201,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g1zhn6-mix",
@@ -10027,7 +10237,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g1zhn7-mix",
@@ -10062,7 +10273,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g2zhk7-mix",
@@ -10097,7 +10309,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g2zhk8-mix",
@@ -10132,7 +10345,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g2zhk9-mix",
@@ -10167,7 +10381,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g2zhk10-mix",
@@ -10202,7 +10417,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g2zhk11-mix",
@@ -10237,7 +10453,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g2zhk12-mix",
@@ -10272,7 +10489,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g2zhh7-mix",
@@ -10307,7 +10525,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g2zhh8-mix",
@@ -10342,7 +10561,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g2zhh9-mix",
@@ -10377,7 +10597,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g2zhh10-mix",
@@ -10412,7 +10633,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g2zhh11-mix",
@@ -10447,7 +10669,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g2zhh12-mix",
@@ -10482,7 +10705,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3zhk7-mix",
@@ -10517,7 +10741,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3zhk8-mix",
@@ -10552,7 +10777,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3zhk9-mix",
@@ -10587,7 +10813,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3zhk10-mix",
@@ -10622,7 +10849,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3zhk11-mix",
@@ -10657,7 +10885,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3zhk12-mix",
@@ -10692,7 +10921,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3zhn7-mix",
@@ -10727,7 +10957,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3zhn8-mix",
@@ -10762,7 +10993,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3zhn9-mix",
@@ -10797,7 +11029,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3zhn10-mix",
@@ -10832,7 +11065,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3zhn11-mix",
@@ -10867,7 +11101,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     },
     {
       "id": "g3zhn12-mix",
@@ -10902,7 +11137,8 @@
         "semanticDedup": "待人工複核",
         "curriculum": "沿用既有標記，尚未重新逐單元核實"
       },
-      "deployment": "既有main"
+      "deployment": "既有main",
+      "approvedShared": 0
     }
   ]
 }
