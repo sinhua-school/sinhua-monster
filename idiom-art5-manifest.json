@@ -5,10 +5,10 @@
     "file": "rebus-art-041.webp",
     "sha256": "0b438138d5c5728eab529fa5f86a06bb8e42124c4dc77ee97ec53796e621da68",
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/8533f73c42c6c9279f505b2deabc21da81fcc1d4/rebus-extra.js",
-    "status": "local-integrated-not-published",
+    "status": "published-verified",
     "check": "八面鏡；中央玲瓏字加淺底提高辨識；非典故",
-    "publishedCommit": null,
-    "deployment": "not-published"
+    "publishedCommit": "b375654b353e0bd75264836154ea18701c42a6f1",
+    "deployment": "Pages 48062278710 completed/success; local 5 viewport checks; production browser sample rebus-v1-48 passed"
   },
   {
     "id": 42,
@@ -16,10 +16,10 @@
     "file": "rebus-art-042.webp",
     "sha256": "0e4883117b4d4a620c79334a951e501d65f6c937c76a7f97b4c42816498371a8",
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/8533f73c42c6c9279f505b2deabc21da81fcc1d4/rebus-extra.js",
-    "status": "local-integrated-not-published",
+    "status": "published-verified",
     "check": "九牛與放大的一根毛，四肢完整",
-    "publishedCommit": null,
-    "deployment": "not-published"
+    "publishedCommit": "b375654b353e0bd75264836154ea18701c42a6f1",
+    "deployment": "Pages 48062278710 completed/success; local 5 viewport checks; production browser sample rebus-v1-48 passed"
   },
   {
     "id": 43,
@@ -27,10 +27,10 @@
     "file": "rebus-art-043.webp",
     "sha256": "e6e4be56929c1f9af908d656c087f70412ca8d569d7e56d0a825bc8279424b81",
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/8533f73c42c6c9279f505b2deabc21da81fcc1d4/rebus-extra.js",
-    "status": "local-integrated-not-published",
+    "status": "published-verified",
     "check": "九死路、一生路；不是機率教學",
-    "publishedCommit": null,
-    "deployment": "not-published"
+    "publishedCommit": "b375654b353e0bd75264836154ea18701c42a6f1",
+    "deployment": "Pages 48062278710 completed/success; local 5 viewport checks; production browser sample rebus-v1-48 passed"
   },
   {
     "id": 44,
@@ -38,10 +38,10 @@
     "file": "rebus-art-044.webp",
     "sha256": "2cb995e0b1fd8fdf5c6719e8f911b0f87e9923eda9c243740ac746a3080f3e7c",
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/8533f73c42c6c9279f505b2deabc21da81fcc1d4/rebus-extra.js",
-    "status": "local-integrated-not-published",
+    "status": "published-verified",
     "check": "十全字獎章、十美字花章；20字精確排版",
-    "publishedCommit": null,
-    "deployment": "not-published"
+    "publishedCommit": "b375654b353e0bd75264836154ea18701c42a6f1",
+    "deployment": "Pages 48062278710 completed/success; local 5 viewport checks; production browser sample rebus-v1-48 passed"
   },
   {
     "id": 45,
@@ -49,10 +49,10 @@
     "file": "rebus-art-045.webp",
     "sha256": "eb4d66c6d00a9dabd7bd41ed02d139a34a9db569534ffee66aecf0150d5604f0",
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/8533f73c42c6c9279f505b2deabc21da81fcc1d4/rebus-extra.js",
-    "status": "local-integrated-not-published",
+    "status": "published-verified",
     "check": "初稿長箭不合理已重生成；短箭留靶心，發出/命中各100次",
-    "publishedCommit": null,
-    "deployment": "not-published"
+    "publishedCommit": "b375654b353e0bd75264836154ea18701c42a6f1",
+    "deployment": "Pages 48062278710 completed/success; local 5 viewport checks; production browser sample rebus-v1-48 passed"
   },
   {
     "id": 46,
@@ -60,10 +60,10 @@
     "file": "rebus-art-046.webp",
     "sha256": "b9bc9e04535dd3fb9e9cd3c151631c9bb6cc3bf4dbadc3388c355e6d6ede7117",
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/8533f73c42c6c9279f505b2deabc21da81fcc1d4/rebus-extra.js",
-    "status": "local-integrated-not-published",
+    "status": "published-verified",
     "check": "計畫本與計算架輔助方法/計策，1000方/100計精確標示",
-    "publishedCommit": null,
-    "deployment": "not-published"
+    "publishedCommit": "b375654b353e0bd75264836154ea18701c42a6f1",
+    "deployment": "Pages 48062278710 completed/success; local 5 viewport checks; production browser sample rebus-v1-48 passed"
   },
   {
     "id": 47,
@@ -71,10 +71,10 @@
     "file": "rebus-art-047.webp",
     "sha256": "81410cc2070c585f81987f40c9a1f92c9fe4042848a1db372731d0c4decb3d03",
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/8533f73c42c6c9279f505b2deabc21da81fcc1d4/rebus-extra.js",
-    "status": "local-integrated-not-published",
+    "status": "published-verified",
     "check": "兩人完整肢體、兩個對話框，1000言/10000語",
-    "publishedCommit": null,
-    "deployment": "not-published"
+    "publishedCommit": "b375654b353e0bd75264836154ea18701c42a6f1",
+    "deployment": "Pages 48062278710 completed/success; local 5 viewport checks; production browser sample rebus-v1-48 passed"
   },
   {
     "id": 48,
@@ -82,10 +82,10 @@
     "file": "rebus-art-048.webp",
     "sha256": "7e8c44d66182d66bf0a94365ca26dc8417ec2bd05141929e4a495d7fc57d94d5",
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/8533f73c42c6c9279f505b2deabc21da81fcc1d4/rebus-extra.js",
-    "status": "local-integrated-not-published",
+    "status": "published-verified",
     "check": "十二人示意眾人，共捧一心；10000人為符號非實際人頭數",
-    "publishedCommit": null,
-    "deployment": "not-published"
+    "publishedCommit": "b375654b353e0bd75264836154ea18701c42a6f1",
+    "deployment": "Pages 48062278710 completed/success; local 5 viewport checks; production browser sample rebus-v1-48 passed"
   },
   {
     "id": 49,
@@ -93,10 +93,10 @@
     "file": "rebus-art-049.webp",
     "sha256": "59bc7ebb2b5b87247b59a351d1646b10b30639d91456b642b9fc8fb36226144c",
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/8533f73c42c6c9279f505b2deabc21da81fcc1d4/rebus-extra.js",
-    "status": "local-integrated-not-published",
+    "status": "published-verified",
     "check": "上下一對手與其字；可見手指合理，並說明貶義",
-    "publishedCommit": null,
-    "deployment": "not-published"
+    "publishedCommit": "b375654b353e0bd75264836154ea18701c42a6f1",
+    "deployment": "Pages 48062278710 completed/success; local 5 viewport checks; production browser sample rebus-v1-48 passed"
   },
   {
     "id": 50,
@@ -104,9 +104,9 @@
     "file": "rebus-art-050.webp",
     "sha256": "16be82f78fe256db4c50de0bbe5f6e07dd8ec1208cfa1b83f2f657abb6552940",
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/8533f73c42c6c9279f505b2deabc21da81fcc1d4/rebus-extra.js",
-    "status": "local-integrated-not-published",
+    "status": "published-verified",
     "check": "老師在上學生在下，姿勢相同，行/效字配合上下方向",
-    "publishedCommit": null,
-    "deployment": "not-published"
+    "publishedCommit": "b375654b353e0bd75264836154ea18701c42a6f1",
+    "deployment": "Pages 48062278710 completed/success; local 5 viewport checks; production browser sample rebus-v1-48 passed"
   }
 ]

@@ -182,3 +182,22 @@
 發布阻礙：GitHub create_tree 403 Resource not accessible by integration；Git CLI dry-run推送因無可用Username憑證失敗。沒有成功遠端提交、Pages run或正式互動驗證，不宣稱已上線。其他任務先前同日網頁上傳工具曾失效，未把它當作成功發布。所有改動保持本機續作，不跳至51～60。
 正式已驗收累計仍為成語40/100、歇後語10/30、俗語／格言10/30，共60/160。待本批正式發布確認後才可增加到70/160。語句總數仍120，尚待擴充40則。下一步：取得有效發布管道，同步最新main、整合本批差異、重新驗證、發布及正式站操作後，才續51～60。
 查詢時本任務已處於暫停狀態，未另外修改排程；其他排程未更動。
+
+
+## art5 正式發布補記（2026-12-08，取代上方未發布狀態）
+透過 GitHub 網頁僅上傳本批18個差異檔案，發布前再次同步確認main為8533f73。發布提交 `b375654b353e0bd75264836154ea18701c42a6f1`；Pages [run 48062278710](https://github.com/sinhua-school/sinhua-monster/actions/runs/48062278710) completed/success。遠端提交檔案與本機已驗證內容完全一致；正式站18個本批檔案SHA-256全部相符。
+正式站雲端瀏覽器實際連續作答8題、閱讀及下一題；抽到 rebus-v1-48，確認載入 rebus-art-048.webp，10000人符號與十二人示意、解圖、原意思例句及注音正常；閱讀倒數維持19秒。五尺寸50次逐題驗收為先前本機Chromium模擬，非手機/iPad實機。命令列Chromium直連正式站遇ERR_EMPTY_RESPONSE，未將此測試宣稱通過，改用雲端瀏覽器正式互動驗證。
+累計已插畫化、驗收並上線：成語50/100、歇後語10/30、俗語／格言10/30，共70/160。語句總數仍120，沒有新增語句。下一批rebus-v1-51～60；本次未更動任何排程狀態。
+
+|題目ID|圖檔|發布狀態|
+|---|---|---|
+|rebus-v1-41|rebus-art-041.webp|b375654；Pages成功；本機逐題五尺寸通過|
+|rebus-v1-42|rebus-art-042.webp|b375654；Pages成功；本機逐題五尺寸通過|
+|rebus-v1-43|rebus-art-043.webp|b375654；Pages成功；本機逐題五尺寸通過|
+|rebus-v1-44|rebus-art-044.webp|b375654；Pages成功；本機逐題五尺寸通過|
+|rebus-v1-45|rebus-art-045.webp|b375654；Pages成功；本機逐題五尺寸通過|
+|rebus-v1-46|rebus-art-046.webp|b375654；Pages成功；本機逐題五尺寸通過|
+|rebus-v1-47|rebus-art-047.webp|b375654；Pages成功；本機逐題五尺寸通過|
+|rebus-v1-48|rebus-art-048.webp|b375654；Pages成功；本機逐題五尺寸通過|
+|rebus-v1-49|rebus-art-049.webp|b375654；Pages成功；本機逐題五尺寸通過|
+|rebus-v1-50|rebus-art-050.webp|b375654；Pages成功；本機逐題五尺寸通過|
