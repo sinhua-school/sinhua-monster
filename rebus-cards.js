@@ -58,6 +58,21 @@ const RebusCards=(()=>{
    }
    return svg;
   }
+  // art5: generated subjects with deterministic clue typography.
+  if(kind>=41&&kind<=50){
+   el('image',{href:'rebus-art-'+String(kind).padStart(3,'0')+'.webp',x:0,y:0,width:320,height:320,preserveAspectRatio:'xMidYMid meet'});
+   const ink={fill:'#173d39','font-weight':700};
+   if(kind===41){for(const [x,y]of [[160,42],[248,74],[280,157],[248,243],[160,273],[72,243],[40,157],[72,74]])text('面',x,y,26,ink);rect(123,142,74,36,{rx:8,fill:'#fffce7',stroke:'none'});text('玲瓏',160,160,28,ink);}
+   if(kind===43){for(let i=0;i<10;i++)text(i===9?'生':'死',40+60*(i%5),i<5?23:173,22,ink);}
+   if(kind===44){for(const y of [59,121])for(const x of [50,104,160,214,269])text('全',x,y,22,ink);for(const y of [205,266])for(const x of [50,104,160,214,269])text('美',x,y,22,ink);}
+   if(kind===45){text('發出100次',90,54,23,ink);text('命中100次',230,54,23,ink);}
+   if(kind===46){text('1000方',80,70,29,ink);text('100計',240,70,29,ink);}
+   if(kind===47){text('1000言',80,70,32,ink);text('10000語',240,70,30,ink);}
+   if(kind===48)text('10000人',160,38,30,ink);
+   if(kind===49)text('其',160,160,65,ink);
+   if(kind===50){text('行',218,77,56,ink);text('效',218,235,56,ink);}
+   return svg;
+  }
   // art4: generated illustrations; exact glyphs remain selectable SVG text.
   if(kind>=31&&kind<=40){
    el('image',{href:'rebus-art-'+String(kind).padStart(3,'0')+'.webp',x:0,y:0,width:320,height:320,preserveAspectRatio:'xMidYMid meet'});

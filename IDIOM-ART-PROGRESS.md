@@ -139,3 +139,25 @@
 另在本機390×664完成5題整局結算、3秒限時局（閱讀超過3秒仍不停局、點下一題恢復後時間到結算）、既有localStorage重整保留。腳本見 test-idiom-art4-settlement.cjs。直接由命令列Chromium連正式站遇 ERR_EMPTY_RESPONSE，因此正式互動採已登入雲端瀏覽器點選驗證；未將其稱作iPad／手機實機。
 
 累計已插畫化、驗證並上線：**成語40/100、歇後語10/30、俗語／格言10/30，共60/160**。語句總量仍120（原100＋10＋10），尚待新增40則；成語尚餘60張未插畫化。下一批 **rebus-v1-41～50**。本排程未完成總目標，保持啟用；其他排程未改動。
+
+
+## art5 本機續作 checkpoint（2026-12-08，未發布）
+開工及發布前同步 main 8533f73c42c6c9279f505b2deabc21da81fcc1d4。正式首頁及040圖檔雜湊與main一致。下一批41～50已生成、整合，新增語句0；未改原100題答案、難度、注音、意思、例句，也未動歇後語/俗語資料、遊戲評分或其他模式。
+採內建圖片生成工具，參考032圖卡風格，每題獨立生成；精確字謎由SVG排版，主體保留完整。生成規格、來源和圖片SHA256見idiom-art5-manifest.json。45初稿箭矢跨越弓與靶面不合理，已重新生成修正。
+|ID|圖檔|來源|檢查|發布|
+|---|---|---|---|---|
+|rebus-v1-41|rebus-art-041.webp|[既有原題](https://github.com/sinhua-school/sinhua-monster/blob/8533f73c42c6c9279f505b2deabc21da81fcc1d4/rebus-extra.js)|八面鏡；中央玲瓏字加淺底提高辨識；非典故|未發布|
+|rebus-v1-42|rebus-art-042.webp|[既有原題](https://github.com/sinhua-school/sinhua-monster/blob/8533f73c42c6c9279f505b2deabc21da81fcc1d4/rebus-extra.js)|九牛與放大的一根毛，四肢完整|未發布|
+|rebus-v1-43|rebus-art-043.webp|[既有原題](https://github.com/sinhua-school/sinhua-monster/blob/8533f73c42c6c9279f505b2deabc21da81fcc1d4/rebus-extra.js)|九死路、一生路；不是機率教學|未發布|
+|rebus-v1-44|rebus-art-044.webp|[既有原題](https://github.com/sinhua-school/sinhua-monster/blob/8533f73c42c6c9279f505b2deabc21da81fcc1d4/rebus-extra.js)|十全字獎章、十美字花章；20字精確排版|未發布|
+|rebus-v1-45|rebus-art-045.webp|[既有原題](https://github.com/sinhua-school/sinhua-monster/blob/8533f73c42c6c9279f505b2deabc21da81fcc1d4/rebus-extra.js)|初稿長箭不合理已重生成；短箭留靶心，發出/命中各100次|未發布|
+|rebus-v1-46|rebus-art-046.webp|[既有原題](https://github.com/sinhua-school/sinhua-monster/blob/8533f73c42c6c9279f505b2deabc21da81fcc1d4/rebus-extra.js)|計畫本與計算架輔助方法/計策，1000方/100計精確標示|未發布|
+|rebus-v1-47|rebus-art-047.webp|[既有原題](https://github.com/sinhua-school/sinhua-monster/blob/8533f73c42c6c9279f505b2deabc21da81fcc1d4/rebus-extra.js)|兩人完整肢體、兩個對話框，1000言/10000語|未發布|
+|rebus-v1-48|rebus-art-048.webp|[既有原題](https://github.com/sinhua-school/sinhua-monster/blob/8533f73c42c6c9279f505b2deabc21da81fcc1d4/rebus-extra.js)|十二人示意眾人，共捧一心；10000人為符號非實際人頭數|未發布|
+|rebus-v1-49|rebus-art-049.webp|[既有原題](https://github.com/sinhua-school/sinhua-monster/blob/8533f73c42c6c9279f505b2deabc21da81fcc1d4/rebus-extra.js)|上下一對手與其字；可見手指合理，並說明貶義|未發布|
+|rebus-v1-50|rebus-art-050.webp|[既有原題](https://github.com/sinhua-school/sinhua-monster/blob/8533f73c42c6c9279f505b2deabc21da81fcc1d4/rebus-extra.js)|老師在上學生在下，姿勢相同，行/效字配合上下方向|未發布|
+
+驗證：test-idiom-art5.cjs通過100題保留欄位、唯一ID、唯一正解/選項、注音與10圖存在；test-sayings.cjs通過120項與混合均衡；test-sorting.cjs通過20主題357題保留。本機五尺寸390×664、844×390、768×940、1024×650、1366×900共50次答對→閱讀→下一題，固定/限時閱讀停表、完整圖像、44px選項和返回通過。Chromium模擬，非手機/iPad/電子白板實機。41中央文字對比修正後，相同五尺寸50次互動再次全數通過。
+發布阻礙：GitHub create_tree 403 Resource not accessible by integration；Git CLI dry-run推送因無可用Username憑證失敗。沒有成功遠端提交、Pages run或正式互動驗證，不宣稱已上線。其他任務先前同日網頁上傳工具曾失效，未把它當作成功發布。所有改動保持本機續作，不跳至51～60。
+正式已驗收累計仍為成語40/100、歇後語10/30、俗語／格言10/30，共60/160。待本批正式發布確認後才可增加到70/160。語句總數仍120，尚待擴充40則。下一步：取得有效發布管道，同步最新main、整合本批差異、重新驗證、發布及正式站操作後，才續51～60。
+查詢時本任務已處於暫停狀態，未另外修改排程；其他排程未更動。
