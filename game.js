@@ -351,7 +351,7 @@ function start() {
   GameAudio.unlock();GameAudio.play("start");
   Family.say("start");
   phase = "playing";
-  if(!reviewMode)rescue={pending:new Map(),rescued:0,target,duration};
+  if(!reviewMode)rescue={pending:new Map(),rescued:0,target,duration,originId:typeof crypto.randomUUID === "function" ? crypto.randomUUID() : Date.now()+"-"+Math.random().toString(36).slice(2)};
   playerName = $("playerName").value.trim().slice(0,12) || "小勇士";
   setPlayControls(true);
   startedAt = performance.now();
@@ -641,7 +641,7 @@ function finish() {
   if (phase !== "playing") return;
   phase = "finished";
   if(reviewMode && rescue){
-    for(const key of rescueBatch.slice(0,completed))if(rescue.pending.delete(key))rescue.rescued++;
+    for(const key of rescueBatch.slice(0,completed))if(rescue.pending.delete(key)){rescue.rescued++;if(typeof ParkCollection!=="undefined")ParkCollection.correct(rescue.originId,key);}
     rescueBatch=[];
   }
   Family.say("finish");
@@ -655,6 +655,7 @@ function finish() {
     curriculumRules:upgradedRanking(mode)?2:undefined,
     ...(world==='sorting'?Sorting.record():{}),quickRules:Object.hasOwn(ChapterMath.labels,mode)?1:undefined, wordRules:mode.startsWith("words")?2:undefined, polyphoneRules:mode.startsWith("polyphones")?3:undefined, vocabRules:["mix","compose","poly"].includes(Mandarin.modes[mode]?.type)?1:undefined, name:playerName, mode, duration, target, elapsedTenths, completed, independent, bestCombo, mistakes, defeated, world, date:Date.now()
   };
+  if(typeof ParkCollection!=="undefined")ParkCollection.settle(result,reviewMode);
   saveResult();
   remaining = 0;
   advanceAt = 0;
@@ -697,6 +698,7 @@ function showResults() {
   const board = readRecords();
   const same = board.records.filter(r=>r.mode===mode && (r.rangeKey||"")===(result.rangeKey||"") && groupKey(r)===groupKey(result));
   const place = 1+same.filter(r=>compareRecords(r,result)<0).length;
+  const stampNote=document.createElement("p");stampNote.className="parkResultNotice";stampNote.textContent=typeof ParkCollection!=="undefined"?ParkCollection.notice():"";$("dialogBody").append(stampNote);
   notice.textContent = Sorting.practice() ? "練習完成！不計時、不列入排名。" : reviewMode ? "錯題複習完成，這局不列入競速排名。" : saveError || board.error || "已記錄，本機同組第 "+place+" 名。";
   $("dialogBody").appendChild(notice);
   if (!saved && !reviewMode && !Sorting.practice()) mainAction("重試儲存",()=>{ saveResult(); showResults(); });

@@ -11,7 +11,7 @@ const Family = (() => {
   let selected=3;
   try {const n=Number(localStorage.getItem("sinhua-companion"));if(localStorage.getItem("sinhua-companion")!==null&&Number.isInteger(n)&&n>=0&&n<members.length)selected=n;}catch{}
   const el=id=>document.getElementById(id);
-  function portrait(node,m){node.style.backgroundPosition=(members.indexOf(m)*20)+"% 0%";node.style.backgroundColor=m.color;}
+  function portrait(node,m){node.dataset.member=members.indexOf(m);if(typeof ParkCollection!=="undefined")ParkCollection.decorate(node);node.style.backgroundPosition=(members.indexOf(m)*20)+"% 0%";node.style.backgroundColor=m.color;}
   const styles=['細心觀察','熱血加油','語文引導','分步思考','勇敢嘗試','找出線索'];
   const cheers=[['看清楚了，你找到答案！','先讀完整句，再看選項。'],['漂亮的一擊！再接再厲！','深呼吸，下一次再試！'],['語詞小高手，繼續前進！','看看前後文，意思就藏在裡面。'],['一步一步想，你做到了！','先找題目告訴你的線索。'],['勇敢挑戰，這題過關！','慢慢來，每一次嘗試都算數。'],['線索找到了，答得好！','先觀察，再比較，最後選答案。']];
   let reminders=true,lastLine='';
