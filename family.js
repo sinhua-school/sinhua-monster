@@ -11,19 +11,39 @@ const Family = (() => {
   let selected=3;
   try {const n=Number(localStorage.getItem("sinhua-companion"));if(localStorage.getItem("sinhua-companion")!==null&&Number.isInteger(n)&&n>=0&&n<members.length)selected=n;}catch{}
   const el=id=>document.getElementById(id);
-  function portrait(node,m){node.dataset.member=members.indexOf(m);if(typeof ParkCollection!=="undefined")ParkCollection.decorate(node);node.style.backgroundPosition=(members.indexOf(m)*20)+"% 0%";node.style.backgroundColor=m.color;}
+  const poses=['idle','encourage','correct','victory'];
+  const warmed=new Set();
+  let currentPose='idle';
+  function preload(index){
+    if(warmed.has(index))return;warmed.add(index);
+    for(const pose of poses){const image=new Image();image.src='companion-v1-'+index+'-'+pose+'.webp';}
+  }
+  function portrait(node,m,pose='idle'){
+    if(!node)return;
+    node.dataset.member=members.indexOf(m);node.dataset.pose=pose;
+    if(typeof ParkCollection!=="undefined")ParkCollection.decorate(node);
+  }
+  function paintPortrait(node,pose=currentPose){portrait(node,members[selected],pose);}
+  function setPose(pose){
+    currentPose=poses.includes(pose)?pose:'idle';
+    for(const node of [el('companionPortrait'),el('heroPortrait'),document.querySelector('#worldScene .sortDriver')]){
+      if(node){node.getAnimations?.().forEach(a=>a.cancel());paintPortrait(node);}
+    }
+  }
+  function question(){el('battleHero')?.getAnimations?.().forEach(a=>a.cancel());setPose('idle');}
   const styles=['細心觀察','熱血加油','語文引導','分步思考','勇敢嘗試','找出線索'];
   const cheers=[['看清楚了，你找到答案！','先讀完整句，再看選項。'],['漂亮的一擊！再接再厲！','深呼吸，下一次再試！'],['語詞小高手，繼續前進！','看看前後文，意思就藏在裡面。'],['一步一步想，你做到了！','先找題目告訴你的線索。'],['勇敢挑戰，這題過關！','慢慢來，每一次嘗試都算數。'],['線索找到了，答得好！','先觀察，再比較，最後選答案。']];
   let reminders=true,lastLine='';
   try{reminders=localStorage.getItem('sinhua-companion-reminders')!=='off';}catch{}
   function say(kind){
+    setPose(({ready:'idle',start:'idle',retry:'encourage',hint:'encourage',correct:'correct',combo:'correct',finish:'victory'})[kind]||'idle');
     const lines={ready:members[selected].quote,start:'看清楚題目，需要幫忙就點「夥伴提示」。',correct:cheers[selected][0],combo:'連續答對！穩穩讀題，繼續加油！',retry:cheers[selected][1],hint:'一起找線索，提示會記錄在本局成績。',finish:'挑戰完成！看看這次的稱號與學習紀錄。'};
     const line=lines[kind]||members[selected].quote;
     if(line!==lastLine){el('companionMessage').textContent=line;lastLine=line;}
     el('companionMessage').hidden=!reminders;
   }
   function select(index){
-    selected=index;const m=members[index];
+    selected=index;const m=members[index];preload(index);
     portrait(el("companionPortrait"),m);el("companionName").textContent=m.name+"陪你學";
     [...el("familyChoices").children].forEach((b,i)=>b.setAttribute("aria-pressed",String(i===index)));
     el("familyHome").querySelector("summary").textContent="我的夥伴："+m.name+"・更換角色";renderHero();say("ready");try{localStorage.setItem("sinhua-companion",String(index));}catch{}
@@ -55,13 +75,14 @@ const Family = (() => {
   function renderHero(){
     const arena=el("arena");let hero=el("battleHero");
     if(!hero){hero=document.createElement("div");hero.id="battleHero";hero.innerHTML='<span class="heroLabel">我的夥伴</span><span id="heroPortrait" class="familyPortrait"></span><strong id="heroName"></strong>';arena.append(hero);}
-    portrait(el("heroPortrait"),members[selected]);el("heroName").textContent=members[selected].name;
+    paintPortrait(el("heroPortrait"));el("heroName").textContent=members[selected].name;
   }
   function strike(critical){
     const hero=el("battleHero");
     if(critical)say("combo");
-    if(hero?.animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)hero.animate([{transform:'translateX(0)'},{transform:'translateX(18px)',offset:.4},{transform:'translateX(0)'}],{duration:critical?420:280});
+    hero?.getAnimations?.().forEach(a=>a.cancel());
+    if(hero?.animate&&!document.body.classList.contains('reducedEffects')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)hero.animate([{transform:'translateX(0)'},{transform:'translateX(8px)',offset:.4},{transform:'translateX(0)'}],{duration:220});
     return members[selected].name;
   }
-  return {init,say,playing,renderHero,strike};
+  return {init,say,playing,renderHero,strike,question,paintPortrait};
 })();

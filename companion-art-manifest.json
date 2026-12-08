@@ -1,0 +1,133 @@
+{
+  "batch": 4,
+  "tool": "image_gen",
+  "reference": "family-poster.jpeg",
+  "states": [
+    "idle",
+    "encourage",
+    "correct",
+    "victory"
+  ],
+  "files": [
+    {
+      "file": "companion-v1-0-correct.webp",
+      "bytes": 34824,
+      "sha256": "58f034cd757ea039d31de8dd91801bc8893f1b73d5ab48ab4d798aefcc7c24e0"
+    },
+    {
+      "file": "companion-v1-0-encourage.webp",
+      "bytes": 34102,
+      "sha256": "3c87fa3e18646c446ada06a3439b926bc20f421e2e0d1dad08f459cfe2f6e00b"
+    },
+    {
+      "file": "companion-v1-0-idle.webp",
+      "bytes": 32262,
+      "sha256": "c2b9c5e6b5e59d3aa061a28effa720df8286583ba7bc9ef289c395a844f1b1af"
+    },
+    {
+      "file": "companion-v1-0-victory.webp",
+      "bytes": 37590,
+      "sha256": "901c06baeab0d96cfa4efe52224a3a829f6567031336e615fd6df657e33ffe36"
+    },
+    {
+      "file": "companion-v1-1-correct.webp",
+      "bytes": 38134,
+      "sha256": "ef39d3f65556776fc1ac7a631337d55df1b5a30ad1a3168f2fe0a45b2cda8985"
+    },
+    {
+      "file": "companion-v1-1-encourage.webp",
+      "bytes": 35958,
+      "sha256": "7499caf4aa2e713236b6eaa20da516c719a39410d3ba13913f219860b8be34e0"
+    },
+    {
+      "file": "companion-v1-1-idle.webp",
+      "bytes": 34832,
+      "sha256": "7d3a780d97201caf749c93dfcb26f16a9804e9f00941fe1179abf7f3896f21c6"
+    },
+    {
+      "file": "companion-v1-1-victory.webp",
+      "bytes": 41328,
+      "sha256": "59ae349648d8b2cc72069b9b94a14241f78c4f917fc8b08f52b0e9ab2bb704ad"
+    },
+    {
+      "file": "companion-v1-2-correct.webp",
+      "bytes": 38930,
+      "sha256": "9a1539e6a5d29e66b420a33348251d2f062f1d848e7dd5f6917e160c9be34036"
+    },
+    {
+      "file": "companion-v1-2-encourage.webp",
+      "bytes": 37292,
+      "sha256": "a7562fd8d690d349f55563d78bd3dae2f920c16ad60c66a9a58fb4c77f00ac76"
+    },
+    {
+      "file": "companion-v1-2-idle.webp",
+      "bytes": 36908,
+      "sha256": "66f41518a3160a041b7f95e141d64213acd0078fdb8d4c860d708afff762fed5"
+    },
+    {
+      "file": "companion-v1-2-victory.webp",
+      "bytes": 40014,
+      "sha256": "cce380c492a779341b67dd58a8c128cd55f13172f267468a82c9c3179ccfcb8b"
+    },
+    {
+      "file": "companion-v1-3-correct.webp",
+      "bytes": 34078,
+      "sha256": "20c10397e91a37e34806b3e8394eecc1bf30a42a7b1183534b25015d5087712f"
+    },
+    {
+      "file": "companion-v1-3-encourage.webp",
+      "bytes": 33864,
+      "sha256": "dea743b37ed3d764dfd8c6b4ce9fac229801ed52866d949dbaf95bf54459dafe"
+    },
+    {
+      "file": "companion-v1-3-idle.webp",
+      "bytes": 32596,
+      "sha256": "992887f0a08622137ec1fde7f79c171cea14cd31207be404255e36915ecc1bf3"
+    },
+    {
+      "file": "companion-v1-3-victory.webp",
+      "bytes": 38344,
+      "sha256": "0b19ed2f6743e65b37be7cc1d27a231874b55389a0d5766b0882bc8577b580b5"
+    },
+    {
+      "file": "companion-v1-4-correct.webp",
+      "bytes": 31210,
+      "sha256": "f759c649bcc501cd9504929c876b5d32d3a20a98f56faaba67f366473853c8f5"
+    },
+    {
+      "file": "companion-v1-4-encourage.webp",
+      "bytes": 28624,
+      "sha256": "659e5cd55e05f20f189ce8dfd546b4eaa553f713ea7046c2f96021b66fc33d12"
+    },
+    {
+      "file": "companion-v1-4-idle.webp",
+      "bytes": 28798,
+      "sha256": "b8660724bbe0ccd05a62eee930664ac1121e1cfaf00d7c57c0b5df2c068c0c56"
+    },
+    {
+      "file": "companion-v1-4-victory.webp",
+      "bytes": 33492,
+      "sha256": "068cafb0ad3bb7cc7c854f9932e9febe9e0b1fcdc437ed74f3d10fea48fa8107"
+    },
+    {
+      "file": "companion-v1-5-correct.webp",
+      "bytes": 38016,
+      "sha256": "061b549c562f0e4cd678dfe7a01c5420a3efe4f0a620a623b7d7156e46984951"
+    },
+    {
+      "file": "companion-v1-5-encourage.webp",
+      "bytes": 37872,
+      "sha256": "b0e6ff2e0bbafec57e268f6701e811d0fe7a19e7eb15b676fe91fb4d032bfdf8"
+    },
+    {
+      "file": "companion-v1-5-idle.webp",
+      "bytes": 34376,
+      "sha256": "c977a17b038228a13f4c51dede8b74bd04fcda5a321ac94c57721b53e93973e7"
+    },
+    {
+      "file": "companion-v1-5-victory.webp",
+      "bytes": 41022,
+      "sha256": "e753778b9dd06a3e7b386682166694972a88c40824d099e9c7f2fc698097f281"
+    }
+  ]
+}

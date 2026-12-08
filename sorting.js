@@ -93,7 +93,7 @@ const Sorting = (() => {
   if(!scene.querySelector('.deliveryTruck')){
    scene.innerHTML='<div class="sortDepotTitle">薪樺配送站</div><div class="sortDepotStage"><img class="sortWarehouseArt" src="sorting-warehouse-v1.webp" alt="" aria-hidden="true"><div class="deliveryTruck"><img class="sortTruckArt" src="sorting-truck-v1.webp" alt="" aria-hidden="true"><div class="truckLoad" aria-hidden="true"></div><span class="familyPortrait sortDriver" aria-hidden="true"></span></div></div><strong class="sortTruckLevel"></strong><p class="sortTruckNote"></p>';
   }
-  const source=el('heroPortrait');if(source)scene.querySelector('.sortDriver').style.cssText=source.style.cssText;
+  Family.paintPortrait(scene.querySelector('.sortDriver'));
   const tier=Math.min(3,Math.floor(bestCombo/3));scene.dataset.tier=tier;
   // Repaint and animate only a newly completed cargo, never on the render tick.
   if(scene.dataset.delivered!==String(completed)){

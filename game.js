@@ -387,6 +387,7 @@ function feedback(message, kind="") {
   else $("prompt").textContent = message;
 }
 function showQuestion(continuing=false) {
+  Family.question();
   $("idiomReview").hidden=true;$("buddyHint").disabled=false;
   const q = questions[turn];
   if(!continuing)rescueRoot=structuredClone(q);

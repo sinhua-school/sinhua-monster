@@ -1,0 +1,40 @@
+/* Art batch 4: complete individual transparent sprites; old enemy atlas is retained. */
+.familyPortrait[data-member] {
+ background-image:var(--companion-art)!important;
+ background-position:center!important;background-size:contain!important;
+ background-repeat:no-repeat;background-color:transparent!important;
+ border-radius:0;box-shadow:none;
+}
+.familyPortrait[data-member="0"] { --companion-art:url("companion-v1-0-idle.webp"); }
+.familyPortrait[data-member="0"][data-pose="encourage"] { --companion-art:url("companion-v1-0-encourage.webp"); }
+.familyPortrait[data-member="0"][data-pose="correct"] { --companion-art:url("companion-v1-0-correct.webp"); }
+.familyPortrait[data-member="0"][data-pose="victory"] { --companion-art:url("companion-v1-0-victory.webp"); }
+.familyPortrait[data-member="1"] { --companion-art:url("companion-v1-1-idle.webp"); }
+.familyPortrait[data-member="1"][data-pose="encourage"] { --companion-art:url("companion-v1-1-encourage.webp"); }
+.familyPortrait[data-member="1"][data-pose="correct"] { --companion-art:url("companion-v1-1-correct.webp"); }
+.familyPortrait[data-member="1"][data-pose="victory"] { --companion-art:url("companion-v1-1-victory.webp"); }
+.familyPortrait[data-member="2"] { --companion-art:url("companion-v1-2-idle.webp"); }
+.familyPortrait[data-member="2"][data-pose="encourage"] { --companion-art:url("companion-v1-2-encourage.webp"); }
+.familyPortrait[data-member="2"][data-pose="correct"] { --companion-art:url("companion-v1-2-correct.webp"); }
+.familyPortrait[data-member="2"][data-pose="victory"] { --companion-art:url("companion-v1-2-victory.webp"); }
+.familyPortrait[data-member="3"] { --companion-art:url("companion-v1-3-idle.webp"); }
+.familyPortrait[data-member="3"][data-pose="encourage"] { --companion-art:url("companion-v1-3-encourage.webp"); }
+.familyPortrait[data-member="3"][data-pose="correct"] { --companion-art:url("companion-v1-3-correct.webp"); }
+.familyPortrait[data-member="3"][data-pose="victory"] { --companion-art:url("companion-v1-3-victory.webp"); }
+.familyPortrait[data-member="4"] { --companion-art:url("companion-v1-4-idle.webp"); }
+.familyPortrait[data-member="4"][data-pose="encourage"] { --companion-art:url("companion-v1-4-encourage.webp"); }
+.familyPortrait[data-member="4"][data-pose="correct"] { --companion-art:url("companion-v1-4-correct.webp"); }
+.familyPortrait[data-member="4"][data-pose="victory"] { --companion-art:url("companion-v1-4-victory.webp"); }
+.familyPortrait[data-member="5"] { --companion-art:url("companion-v1-5-idle.webp"); }
+.familyPortrait[data-member="5"][data-pose="encourage"] { --companion-art:url("companion-v1-5-encourage.webp"); }
+.familyPortrait[data-member="5"][data-pose="correct"] { --companion-art:url("companion-v1-5-correct.webp"); }
+.familyPortrait[data-member="5"][data-pose="victory"] { --companion-art:url("companion-v1-5-victory.webp"); }
+
+/* A complete, contained small buddy stays outside the question/answer panel. */
+body.gameScreen #companion #companionPortrait { display:block;width:52px;height:56px;zoom:1; }
+body.gameScreen #companion { gap:8px; }
+body.reducedEffects .familyPortrait { animation:none!important;transition:none!important; }
+@media(prefers-reduced-motion:reduce){.familyPortrait {animation:none!important;transition:none!important;}}
+@media(max-width:560px),(max-height:520px){
+ body.gameScreen #companion #companionPortrait {width:36px;height:40px;}
+}
