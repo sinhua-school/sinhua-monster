@@ -1,0 +1,63 @@
+{
+  "batch": 5,
+  "date": "2026-12-09",
+  "reference": "home-monster-v1.webp",
+  "tool": "built-in image_gen",
+  "assets": [
+    {
+      "id": "arena",
+      "storage": "monster-art.js embedded WebP",
+      "width": 800,
+      "height": 450,
+      "bytes": 27058,
+      "sha256": "1c875ffb5946591dc7649411d20ff1001ed0a66dbb2de90c6f1b3b59deb8e1b0",
+      "generated": true,
+      "alpha": false,
+      "inspection": "pass: full subject, two arms/two legs, props, no generated text"
+    },
+    {
+      "id": "math",
+      "storage": "monster-art.js embedded WebP",
+      "width": 384,
+      "height": 384,
+      "bytes": 19092,
+      "sha256": "2c4f8c67b095cb2142eaf9f3f3ba5bda8e1108a3d2f6858afb9c7849ffa8e9a3",
+      "generated": true,
+      "alpha": true,
+      "inspection": "pass: full subject, two arms/two legs, props, no generated text"
+    },
+    {
+      "id": "chinese",
+      "storage": "monster-art.js embedded WebP",
+      "width": 384,
+      "height": 384,
+      "bytes": 21772,
+      "sha256": "efb3c7d62402883b4bce50c5d5e34ca29a3b0e7af4b02bf99f89d8aa6fb99b70",
+      "generated": true,
+      "alpha": true,
+      "inspection": "pass: full subject, two arms/two legs, props, no generated text"
+    },
+    {
+      "id": "science",
+      "storage": "monster-art.js embedded WebP",
+      "width": 384,
+      "height": 384,
+      "bytes": 21872,
+      "sha256": "16e2b14f2868595f9a344e0393116c7d6ec054f4ea3d7dee9a7b7797075f21fe",
+      "generated": true,
+      "alpha": true,
+      "inspection": "pass: full subject, two arms/two legs, props, no generated text"
+    },
+    {
+      "id": "social",
+      "storage": "monster-art.js embedded WebP",
+      "width": 384,
+      "height": 384,
+      "bytes": 23636,
+      "sha256": "e047379dd66073032f7562bc5e5b35a03059810e9e814759536ced7aa5adc582",
+      "generated": true,
+      "alpha": true,
+      "inspection": "pass: full subject, two arms/two legs, props, no generated text"
+    }
+  ]
+}
