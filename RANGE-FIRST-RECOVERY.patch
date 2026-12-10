@@ -1,0 +1,353 @@
+diff --git a/RANGE-FIRST-PROGRESS.md b/RANGE-FIRST-PROGRESS.md
+new file mode 100644
+index 0000000..9d17bef
+--- /dev/null
++++ b/RANGE-FIRST-PROGRESS.md
+@@ -0,0 +1,24 @@
++# 先選範圍，再選遊戲
++
++日期：2026-12-10（台灣）
++基底：da057c8345b4ac276a32bf8eae74b4e541a46e93
++狀態：本機驗收通過，待遠端保存與正式部署確認。
++
++## 本批變更
++- 流程改為學期 → 年級／科目／版本／單元及題型 → 相容遊戲 → 開始。
++- 上學期維持預設。最新 main 沒有已接入的下學期資料模組，下學期標示準備中並阻止開始；不替換成上學期。
++- 共用妙語、分貨與專業批改另列不分學期練習。
++- 只顯示支援所選題型的遊戲；保留範圍，不隱性擴大。心算仍可選擇怪獸挑戰、堆積木、神祕照片及適用接力賽。
++- 設定集中暱稱、賽制、音效、音量、注音、全螢幕、動態效果、夥伴、收藏冊、排行榜、玩法說明及來源。
++- 遊戲中設定僅提供不改動當局範圍的偏好；開啟暫停時間與自動切題，關閉後延續原題。妙語解說原有閱讀暫停保留。
++- 原題庫、答案、計分、排行榜與存檔鍵沒有更動；六款入口插畫保留。
++
++## 驗證
++`node test-range-first.cjs`：40 次模式啟動／操作通過。
++瀏覽器模擬：390×664、844×390、768×940、1024×650、1366×900；不是實機驗證。
++涵蓋範圍優先入口、未上線學期防護、心算跨模式保留範圍、一般／專業／數學批改、四類妙語範圍、分貨入口、設定暫停與恢復、限時與固定題數、注音切換、妙語解說／下一題、返回範圍及無水平溢出。所有尺寸無執行期錯誤。
++保留測試腳本與 TEST_URL 正式站驗證入口。
++
++## 保存與發布
++待補遠端提交、Pages 部署及正式站操作結果。未確認前不標示已上線。
++其他題庫、美術、妙語與樂園排程不變。
+diff --git a/course-picker.js b/course-picker.js
+index 4e5223a..16fa57b 100644
+--- a/course-picker.js
++++ b/course-picker.js
+@@ -23,7 +23,7 @@ window.CoursePicker=(()=>{
+  const practiceField=document.createElement('div');practiceField.className='courseField';practiceField.id='courseMathField';practiceField.innerHTML='<label for=courseMathPractice>練習內容</label><select id=courseMathPractice></select>';el('courseEdition').parentElement.before(practiceField);
+  const practiceNames={mental:'心算快答',visual:'數學看圖',course:'課程複習'};
+  const unique=(list,field,label)=>[...new Map(list.map(r=>[r[field],r[label]])).entries()];
+- const pool=()=>world==='proof'?rows.filter(r=>el('proofLevel').value==='math'?MathVisual.modes[r.key]?.proof:r.subject==='zh'&&r.type==='word'):rows.filter(r=>!MathVisual.modes[r.key]?.proof);
++ const pool=()=>window.RangeFlow?rows:world==='proof'?rows.filter(r=>el('proofLevel').value==='math'?MathVisual.modes[r.key]?.proof:r.subject==='zh'&&r.type==='word'):rows.filter(r=>!MathVisual.modes[r.key]?.proof);
+  const current=()=>rows.find(r=>r.key===mode);
+  function options(id,entries,value){el(id).replaceChildren(...entries.map(([v,t])=>new Option(t,v)));el(id).value=entries.some(([v])=>v===value)?value:entries[0]?.[0]||'';}
+  function choose(changed){
+@@ -40,6 +40,7 @@ window.CoursePicker=(()=>{
+   for(const field of order){const wanted=field==='type'?wantedType:wantedScope;if(available.some(r=>r[field]===wanted))available=available.filter(r=>r[field]===wanted);}
+   const selected=available[0];if(!selected)return;
+   el('gradeSelect').value=selected.grade;
++  window.RangeFlow?.prepare(selected.key);
+   newRound(selected.key);
+  }
+  function sync(){
+@@ -49,7 +50,7 @@ window.CoursePicker=(()=>{
+   el('courseSummary').hidden=shared;
+   el('courseRangeTools').hidden=shared||world==='proof'||!!MentalMath.pools[mode];
+   el('courseNotice').hidden=shared;
+-  el('courseMathField').hidden=shared||current()?.subject!=='math'||world==='proof';
++  el('courseMathField').hidden=shared||current()?.subject!=='math'||(world==='proof'&&!window.RangeFlow);
+   el('teacherSettings').querySelector('summary').textContent=world==='sorting'?'分貨設定':world==='idiom'?'妙語設定':mode==='proof-pro'?'挑戰設定':'課程與範圍';
+   // These remain connected for the original game handlers, but are no longer shown.
+   el('gradeSelect').parentElement.classList.add('courseLegacy');
+@@ -65,7 +66,7 @@ window.CoursePicker=(()=>{
+    const editionRows=subjectRows.filter(r=>r.edition===row.edition);
+    const custom=!!activeRange(mode);
+    options('courseType',unique(editionRows,'type','typeName').filter(([t])=>t),row.type);
+-   el('courseTypeField').hidden=row.subject!=='zh'||world==='proof';
++   el('courseTypeField').hidden=row.subject!=='zh'||(world==='proof'&&!window.RangeFlow);
+    el('courseType').disabled=custom;
+    const scopes=editionRows.filter(r=>!row.type||r.type===row.type);
+    options('courseScope',custom?[['custom','已自訂多個範圍']]:unique(scopes,'scope','scopeName'),custom?'custom':row.scope);
+@@ -76,6 +77,7 @@ window.CoursePicker=(()=>{
+    el('courseNotice').textContent=MathVisual.modes[mode]?'共用扇形概念練習，不指定版本課次。看解說時暫停計時。':MentalMath.pools[mode]?'各年級短題快答；怪獸、堆積木、神祕照片都能練。':'';
+    el('courseSummary').textContent=[gradeNames[Number(row.grade[1])-1],subjectNames[row.subject],row.editionName,custom?rangeLabel(mode,activeRange(mode)):row.scopeName,...(row.type?[row.typeName]:[])].join(' · ');
+   }
++  window.RangeFlow?.sync();
+   el('modeName').textContent=groupName()+'・調整';
+   el('modeButton').setAttribute('aria-label','調整題數或秒數，目前'+groupName());
+  }
+@@ -88,5 +90,5 @@ window.CoursePicker=(()=>{
+  challenge.append(el('raceType').parentElement,el('modeButton'));
+  el('homeLaunch').after(el('familyHome'),document.querySelector('.experienceSettings'));
+  sync();
+- return {sync};
++ return {sync,rows,current};
+ })();
+diff --git a/game.js b/game.js
+index b9797b6..d8b35ae 100644
+--- a/game.js
++++ b/game.js
+@@ -366,7 +366,7 @@ function start() {
+   $("gameScreen").focus({preventScroll:true});
+ }
+ function tick() {
+-  if (phase !== "playing" || idiomReading) return;
++  if (phase !== "playing" || idiomReading || window.RangeFlow?.paused) return;
+   const now = Date.now();
+   if (target) elapsedTenths = Math.floor(((readingPauseStart||performance.now())-startedAt)/100);
+   else remaining = Math.max(0,deadline-now);
+diff --git a/index.html b/index.html
+index 99b6eb2..b438880 100644
+--- a/index.html
++++ b/index.html
+@@ -6,7 +6,7 @@
+ <title>薪樺小怪獸家族｜一起學習・一起成長・一起發光</title>
+ <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="polish.css"><link rel="stylesheet" href="adventure.css?v=20261204park1"><script src="math.js" defer></script><script src="practice.js" defer></script><script src="strokes.js" defer></script><script src="radicals.js" defer></script><script src="chapter-math.js" defer></script><script src="mandarin.js" defer></script><script src="worlds.js?v=20261203say1" defer></script><script src="ranges.js?v=20261204math2" defer></script><script src="family.js?v=20261208art4" defer></script><script src="word-zhuyin.js?v=20261202r134" defer></script><script src="first-words.js" defer></script><script src="polyphones.js" defer></script><script src="final-math.js" defer></script><script src="upper-mandarin.js" defer></script><script src="concise-vocabulary.js" defer></script><script src="first-math.js" defer></script><script src="term-math.js" defer></script><script src="term-subjects.js" defer></script><script src="term-mandarin.js" defer></script><script src="curriculum-upgrade.js" defer></script><script src="proof-professional.js"></script>
+ <script src="proofreading.js?v=20261204math2" defer></script>
+-<script src="lower-curriculum.js?v=20261202r134" defer></script><script src="rebus-cards.js?v=20261208art5" defer></script><script src="rebus-extra.js?v=20261208art5" defer></script><script src="sayings-data.js?v=20261203say1" defer></script><script src="sayings-cards.js?v=20261203say1" defer></script><script src="idioms.js?v=20261208art5" defer></script><script src="audio.js?v=20261202r134" defer></script><script src="sorting-data.js?v=20261203sort2" defer></script><script src="mental-math.js?v=20261204math2" defer></script><script src="math-visual.js?v=20261204math2" defer></script><script src="math-sorting.js?v=20261204math2" defer></script><script src="sorting.js?v=20261208art4" defer></script><script src="question-bank-80-math.js?v=20261205a" defer></script><script src="question-bank-80-two-step.js?v=20261207b" defer></script><script src="game.js?v=20261208art4" defer></script><script src="fullscreen.js" defer></script>
++<script src="lower-curriculum.js?v=20261202r134" defer></script><script src="rebus-cards.js?v=20261208art5" defer></script><script src="rebus-extra.js?v=20261208art5" defer></script><script src="sayings-data.js?v=20261203say1" defer></script><script src="sayings-cards.js?v=20261203say1" defer></script><script src="idioms.js?v=20261208art5" defer></script><script src="audio.js?v=20261202r134" defer></script><script src="sorting-data.js?v=20261203sort2" defer></script><script src="mental-math.js?v=20261204math2" defer></script><script src="math-visual.js?v=20261204math2" defer></script><script src="math-sorting.js?v=20261204math2" defer></script><script src="sorting.js?v=20261208art4" defer></script><script src="question-bank-80-math.js?v=20261205a" defer></script><script src="question-bank-80-two-step.js?v=20261207b" defer></script><script src="game.js?v=20261210flow1" defer></script><script src="fullscreen.js" defer></script>
+ 
+ <link rel="stylesheet" href="proofreading.css"><link rel="stylesheet" href="experience.css?v=20261203say1">
+ <link rel="stylesheet" href="sorting.css?v=20261203sort2">
+@@ -119,4 +119,4 @@
+ </div>
+ <footer class="familyFooter" id="familyFooter"><strong>快樂學習 ★ 多元發展 ★ 自信成長</strong><p>薪樺文教，用愛陪伴每個孩子發光！</p></footer></main>
+ <dialog id="dialog" aria-labelledby="dialogTitle"><div class="dialoginner"><div class="dialogtop"><span class="mini-icon"><svg class="ic"><use id="dlgIcon" href="#i-star"/></svg></span><button type="button" class="tool dialogHome" id="dialogHome">返回主頁</button><button type="button" class="close" id="dismiss" aria-label="關閉"><svg class="ic"><use href="#i-close"/></svg></button></div><h2 id="dialogTitle"></h2><div id="dialogBody"></div></div></dialog>
+-<details class="smallnote"><summary>教材、素材與字型來源</summary><p>更新版本：2026.12.04・心算整合與扇形看圖</p><p>怪獸分貨站：27 個分類主題、477 張貨物卡；新增生活倉、數學倉三段難度，全年級可自由選擇，原有語文、自然與社會主題也保留。不是各出版社課次題庫。練習不計時、不排名；限時挑戰依主題、秒數與換題節奏分組排名。首次答對與提示／訂正完成分開統計，箱子位置固定。</p><p>數學看圖：60 題扇形邊界、全圓占比、弧長與周長、面積、拼合與挖空；另有12題數學批改。圖形以程式精確繪製；屬共用觀念練習，不指定出版社課次。分貨新增120張心算分類與扇形概念卡，其中102張沿用心算題幹，不能當作全新不同題目計數。</p><p id="newContentSource">新增題庫以教育部教育百科115上各版生字語詞與出版社、學校公開單元資料為依據，題目、解釋及例句另行編寫。期末界線依學校而異，可使用自訂範圍。看圖猜妙語參考使用者提供的字形圖謎方式，保留100題成語，新增10則歇後語與10則俗語／格言；新語句依教育部辭典核對，解說及例句另行編寫。使用共用題庫，不分年級版本。解圖與成語本義分開說明，音效為原創合成音。</p><p>本輪補強：國語新增48篇原創主題短讀（非課文原文）、每篇3題；自然社會加入情境、條件比較與資料判讀。國語混合每10題配置語詞／造詞3題、閱讀2題、批改2題、多音字1題、部首1題、筆畫1題；題型不足時由其餘題型補足。專業校對80題為32題單錯、32題無錯、16題雙錯任務；共用部分語料，不等於80篇不同文章。更新題庫與抽題方式的模式只比較新版排名，舊紀錄仍保留在本機。</p><p>期末題庫：國語沿用四～六年級既有八版第7～12課；數學沿用六版範圍（四、五年級第6～10單元，六南第6～8單元、六康第6～9單元）。自然依六版增補整合文字稿，社會依七版期末複習文字稿（2026-11-12）另編快答題。九德四年級社會課次／單元待核，僅列文化與節日補充；尚未視為期末範圍已確認。題庫涵蓋短題觀念，不等同全部紙筆、實驗、作圖及閱讀考點。</p><p>造詞與多音字以教育部《國語辭典簡編本》（2026-09-29 資料）的常用詞及讀音為主；原有課內詞與簡短口語搭配另依教材保留。四至六年級依各版本第 7～12 課語詞延伸；部首與總筆畫核對教育部《重編國語辭典修訂本》。屬重點練習，不代表完整生字表或全部考點。</p><p><a href="https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/dict_reviseddict_download.html" target="_blank" rel="noopener">教育部重編本來源</a>｜<a href="https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/dict_concised_download.html" target="_blank" rel="noopener">教育部簡編本來源</a>｜辭典原始資料採姓名標示－禁止改作 3.0 臺灣授權；本遊戲題目另行編寫。</p><p>備用字型：<a href="https://language.moe.gov.tw/material/info?m=9fe3fe82-8bbf-44c0-961d-873ea079e284" target="_blank" rel="noopener">中華民國教育部・教育部標準楷書</a>。<a href="https://creativecommons.org/licenses/by-nd/3.0/tw/" target="_blank" rel="noopener">創用 CC 姓名標示－禁止改作 3.0 臺灣</a>；保留原始字型檔，未修改。</p><p>中式建築：danielbuechele；花朵：vultilion。<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>，經縮放、轉檔及顯示裁切。<a href="https://www.flickr.com/photos/danielbuechele/6061409035/" target="_blank" rel="noopener">建築原作</a>・<a href="https://www.flickr.com/photos/vultilion/6056698931/" target="_blank" rel="noopener">花朵原作</a></p></details><script src="adventure.js?v=20261203say1" defer></script><script src="course-picker.js?v=20261204math2" defer></script><script src="mental-entry.js?v=20261204math2" defer></script><script src="monster-art.js?v=20261209art5" defer></script></body></html>
++<details class="smallnote"><summary>教材、素材與字型來源</summary><p>更新版本：2026.12.04・心算整合與扇形看圖</p><p>怪獸分貨站：27 個分類主題、477 張貨物卡；新增生活倉、數學倉三段難度，全年級可自由選擇，原有語文、自然與社會主題也保留。不是各出版社課次題庫。練習不計時、不排名；限時挑戰依主題、秒數與換題節奏分組排名。首次答對與提示／訂正完成分開統計，箱子位置固定。</p><p>數學看圖：60 題扇形邊界、全圓占比、弧長與周長、面積、拼合與挖空；另有12題數學批改。圖形以程式精確繪製；屬共用觀念練習，不指定出版社課次。分貨新增120張心算分類與扇形概念卡，其中102張沿用心算題幹，不能當作全新不同題目計數。</p><p id="newContentSource">新增題庫以教育部教育百科115上各版生字語詞與出版社、學校公開單元資料為依據，題目、解釋及例句另行編寫。期末界線依學校而異，可使用自訂範圍。看圖猜妙語參考使用者提供的字形圖謎方式，保留100題成語，新增10則歇後語與10則俗語／格言；新語句依教育部辭典核對，解說及例句另行編寫。使用共用題庫，不分年級版本。解圖與成語本義分開說明，音效為原創合成音。</p><p>本輪補強：國語新增48篇原創主題短讀（非課文原文）、每篇3題；自然社會加入情境、條件比較與資料判讀。國語混合每10題配置語詞／造詞3題、閱讀2題、批改2題、多音字1題、部首1題、筆畫1題；題型不足時由其餘題型補足。專業校對80題為32題單錯、32題無錯、16題雙錯任務；共用部分語料，不等於80篇不同文章。更新題庫與抽題方式的模式只比較新版排名，舊紀錄仍保留在本機。</p><p>期末題庫：國語沿用四～六年級既有八版第7～12課；數學沿用六版範圍（四、五年級第6～10單元，六南第6～8單元、六康第6～9單元）。自然依六版增補整合文字稿，社會依七版期末複習文字稿（2026-11-12）另編快答題。九德四年級社會課次／單元待核，僅列文化與節日補充；尚未視為期末範圍已確認。題庫涵蓋短題觀念，不等同全部紙筆、實驗、作圖及閱讀考點。</p><p>造詞與多音字以教育部《國語辭典簡編本》（2026-09-29 資料）的常用詞及讀音為主；原有課內詞與簡短口語搭配另依教材保留。四至六年級依各版本第 7～12 課語詞延伸；部首與總筆畫核對教育部《重編國語辭典修訂本》。屬重點練習，不代表完整生字表或全部考點。</p><p><a href="https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/dict_reviseddict_download.html" target="_blank" rel="noopener">教育部重編本來源</a>｜<a href="https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/dict_concised_download.html" target="_blank" rel="noopener">教育部簡編本來源</a>｜辭典原始資料採姓名標示－禁止改作 3.0 臺灣授權；本遊戲題目另行編寫。</p><p>備用字型：<a href="https://language.moe.gov.tw/material/info?m=9fe3fe82-8bbf-44c0-961d-873ea079e284" target="_blank" rel="noopener">中華民國教育部・教育部標準楷書</a>。<a href="https://creativecommons.org/licenses/by-nd/3.0/tw/" target="_blank" rel="noopener">創用 CC 姓名標示－禁止改作 3.0 臺灣</a>；保留原始字型檔，未修改。</p><p>中式建築：danielbuechele；花朵：vultilion。<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>，經縮放、轉檔及顯示裁切。<a href="https://www.flickr.com/photos/danielbuechele/6061409035/" target="_blank" rel="noopener">建築原作</a>・<a href="https://www.flickr.com/photos/vultilion/6056698931/" target="_blank" rel="noopener">花朵原作</a></p></details><script src="adventure.js?v=20261203say1" defer></script><script src="course-picker.js?v=20261210flow1" defer></script><script src="mental-entry.js?v=20261204math2" defer></script><script src="monster-art.js?v=20261209art5" defer></script><link rel="stylesheet" href="range-first.css?v=20261210flow1"><script src="range-first.js?v=20261210flow1" defer></script></body></html>
+diff --git a/range-first.css b/range-first.css
+new file mode 100644
+index 0000000..396bddf
+--- /dev/null
++++ b/range-first.css
+@@ -0,0 +1,42 @@
++/* Scope first, then compatible games. Existing game artwork and typography stay intact. */
++.rangeFirst .rangeFlowLegacy,.rangeFirst #backToGames{display:none!important}
++.rangeFirst #adventureHub .adventureCard[hidden],.rangeFirst #sharedContentField[hidden],.rangeFirst #semesterUnavailable[hidden],.rangeFirst #scopeActions[hidden],.rangeFirst #parkRelayButton[hidden]{display:none!important}
++.rangeFirst header .bar{gap:12px}.rangeFirst header .tools{flex-wrap:nowrap;gap:8px}
++.rangeFirst #setupScreen{max-width:1000px;margin:0 auto}
++.rangeFirst .setupHeading{margin-bottom:16px}.rangeFirst .setupHeading p{font-size:16px}
++.semesterFields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:14px}
++.rangeFirst #teacherSettings{padding:16px;background:#fffef9;border:1px solid #cbded3;border-radius:18px}
++.rangeFirst #teacherSettings>summary{font-size:18px;cursor:default;pointer-events:none;list-style:none;padding:0 0 12px}
++.rangeFirst #teacherSettings>summary::after{display:none}
++.rangeFirst #coursePicker{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
++.rangeFirst #coursePicker [hidden]{display:none!important}
++.rangeFirst .courseScopeField{grid-column:span 2}
++.rangeFirst .scopeActions{display:flex;justify-content:flex-end;padding:16px 0}
++.scopeActions .primary{min-height:52px;min-width:210px;font-size:20px}
++.semesterUnavailable{padding:22px;background:#fff7de;border:1px solid #e2ce91;border-radius:18px;line-height:1.7}
++.semesterUnavailable h2{font-size:23px;margin:0 0 8px}
++.selectedScopeSummary{padding:12px 16px;margin:8px 0;background:#eaf3ee;border-radius:12px;color:#214c42;font-size:18px;line-height:1.6;overflow-wrap:anywhere}
++#changeScope{margin:0 0 16px;min-height:44px}.compatibleNote{font-size:16px;line-height:1.6;color:#456258;margin:14px 0}
++.rangeFirst #homeLaunch{gap:12px;margin-top:14px;padding:16px;flex-wrap:wrap}.launchInfo{flex:1 1 240px;margin:0;font-size:18px;line-height:1.6}
++.rangeFirst #homeLaunch #launchGame{min-width:150px;min-height:52px;margin:0}
++.appSettings{width:min(720px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;border:1px solid #adc7be;border-radius:20px;padding:22px;color:#254b43;background:#fffef9;box-sizing:border-box}
++.appSettings::backdrop{background:#1a384680}
++.settingsHeading{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:-22px;background:#fffef9;padding:12px 0;z-index:2}.settingsHeading h2{font-size:26px;margin:0}
++.settingsNote{font-size:17px;line-height:1.6;margin:8px 0 16px}
++.settingsButtons{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.appSettings button{min-height:44px;font-size:18px;white-space:normal}
++.appSettings details{display:block!important;width:100%!important;margin:12px 0!important;border:1px solid #d2e0d7;border-radius:12px;padding:12px;box-sizing:border-box}
++.appSettings details[hidden]{display:none!important}.appSettings summary{font-size:18px;min-height:36px;cursor:pointer}
++.appSettings .soundSettings{display:flex;flex-wrap:wrap;align-items:center;gap:14px}.appSettings .soundSettings label{font-size:18px}.appSettings input[type=range]{max-width:100%;min-height:44px}
++.appSettings .playerEntry{display:block;max-width:none}.appSettings .playerEntry[hidden]{display:none}.appSettings select,.appSettings input[type=text]{max-width:100%;min-height:46px}
++.appSettings #courseChallenge{flex-wrap:wrap}.appSettings #familyHome{display:block!important}.appSettings #familyHome[hidden]{display:none!important}
++.appSettings .familyChoices{grid-template-columns:repeat(3,minmax(0,1fr))}.appSettings .familyHeading{display:block}.appSettings .familyHeading h2{font-size:20px}.appSettings .familyHeading p{font-size:16px}
++.appSettings .smallnote{font-size:16px}.appSettings #globalRubyToggle{margin:0}.appSettings .globalRubyToggle{flex:0 1 auto}
++@media(max-width:600px){
++ .rangeFirst .brand{font-size:18px}.rangeFirst .sinhuaLogo{width:42px;height:42px}.rangeFirst header .bar{padding:8px 12px}.rangeFirst header .tools .tool{font-size:16px;padding:8px}
++ .rangeFirst .setupProgress{margin-bottom:16px;gap:5px;font-size:14px}.rangeFirst .setupProgress span{padding:7px 10px}
++ .semesterFields{grid-template-columns:1fr}.rangeFirst #coursePicker{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.rangeFirst .courseScopeField{grid-column:1/-1;grid-row:auto}.rangeFirst #courseTypeField{grid-column:auto;grid-row:auto}
++ .rangeFirst #teacherSettings{padding:14px}.rangeFirst .scopeActions .primary{width:100%}.rangeFirst #homeLaunch{align-items:stretch;gap:12px}.launchInfo{flex:auto}
++ .appSettings{padding:16px}.settingsHeading{top:-16px}.appSettings .familyChoices{grid-template-columns:repeat(2,minmax(0,1fr))}.appSettings #courseChallenge{align-items:stretch;flex-direction:column}
++ .rangeFirst #adventureHub .adventureCard{min-height:98px}.rangeFirst .hubHeading{flex-wrap:wrap}
++}
++@media(max-height:440px){.appSettings{max-height:calc(100dvh - 12px)}.rangeFirst .setupHeading{margin-bottom:10px}.rangeFirst .setupProgress{margin-bottom:10px}}
+diff --git a/range-first.js b/range-first.js
+new file mode 100644
+index 0000000..8d2e0b4
+--- /dev/null
++++ b/range-first.js
+@@ -0,0 +1,125 @@
++'use strict';
++// Selection order only. Question banks, score rules and storage keys are unchanged.
++document.addEventListener('DOMContentLoaded',()=>{
++ const el=id=>document.getElementById(id);
++ const make=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
++ const button=(text,fn,cls='tool')=>{const n=make('button',text,cls);n.type='button';n.onclick=fn;return n;};
++ let step='scope',semester='s1',kind='course',courseMode=mode,paused=false,pauseWall=0,pausePerf=0,chosen=false;
++ const cards=[...document.querySelectorAll('[data-adventure]')];
++ const settings=make('dialog',undefined,'appSettings');settings.id='appSettings';settings.setAttribute('aria-labelledby','appSettingsTitle');
++ const settingsHead=make('div',undefined,'settingsHeading'),heading=make('h2','設定');heading.id='appSettingsTitle';
++ settingsHead.append(heading,button('完成',()=>settings.close()));settings.append(settingsHead);
++ const settingsNote=make('p','聲音、注音與顯示可隨時調整。遊戲中開啟設定會暫停計時。','settingsNote');settings.append(settingsNote);
++ const basic=make('section',undefined,'settingsButtons');basic.setAttribute('aria-label','聲音與顯示');
++ basic.append(el('sound'),el('globalRubyToggle'),el('fullscreenButton'));settings.append(basic,document.querySelector('.experienceSettings'));
++ const challenge=make('details');challenge.open=true;challenge.append(make('summary','挑戰與暱稱'),el('playerEntry'),el('courseChallenge'));settings.append(challenge);
++ const sortingChallenge=make('div');sortingChallenge.id='sortingChallengeSettings';
++ sortingChallenge.append(el('sortingPlay').parentElement,el('sortingPace').parentElement);challenge.append(sortingChallenge);
++ settings.append(el('familyHome'));
++ const extras=make('section',undefined,'settingsButtons');extras.setAttribute('aria-label','更多功能');
++ for(const id of ['parkCollectionButton','rankButton','help']){
++  const n=el(id);if(!n)continue;const old=n.onclick;n.onclick=()=>{settings.close();old?.call(n);};extras.append(n);
++ }
++ settings.append(extras);const sources=document.querySelector('body>details.smallnote');if(sources)settings.append(sources);document.body.append(settings);
++ const editChallenge=el('modeButton').onclick;el('modeButton').onclick=()=>{settings.close();editChallenge();};
++ const settingsButton=button('設定',openSettings);settingsButton.id='appSettingsButton';settingsButton.setAttribute('aria-haspopup','dialog');document.querySelector('header .tools').append(settingsButton);
++ // Encouragement is a preference, while the hint action stays beside the question.
++ const reminders=el('buddyReminders');if(reminders)basic.append(reminders);
++ function openSettings(){
++  if(settings.open)return;
++  paused=phase==='playing';pauseWall=Date.now();pausePerf=performance.now();
++  settingsNote.textContent=paused?'已暫停作答與計時。關閉設定後繼續原題。':'聲音、注音、夥伴和挑戰條件集中在這裡。';
++  challenge.hidden=paused;el('familyHome').hidden=paused;
++  el('sortingChallengeSettings').hidden=world!=='sorting';
++  settings.showModal();
++ }
++ settings.addEventListener('close',()=>{
++  if(paused&&phase==='playing'&&!idiomReading){
++   const wall=Date.now()-pauseWall,perf=performance.now()-pausePerf;
++   if(!readingPauseStart)startedAt+=perf;
++   deadline+=wall;if(advanceAt)advanceAt+=wall;
++  }
++  paused=false;sync();settingsButton.focus({preventScroll:true});
++ });
++ const semesterBox=make('div',undefined,'semesterFields');
++ semesterBox.innerHTML='<div class="courseField"><label for="courseSemester">學期</label><select id="courseSemester"><option value="s1">115 學年度上學期</option><option value="s2">115 學年度下學期（準備中）</option><option value="shared">共用練習・不分學期</option></select></div><div class="courseField" id="sharedContentField" hidden><label for="sharedContent">練習內容</label><select id="sharedContent"><option value="idiom">成語／歇後語／俗語</option><option value="sorting">分類練習</option><option value="professional">專業語境批改</option></select></div>';
++ el('teacherSettings').before(semesterBox);
++ const unavailable=make('section',undefined,'semesterUnavailable');unavailable.id='semesterUnavailable';unavailable.hidden=true;
++ unavailable.append(make('h2','下學期題庫準備中'),make('p','尚無通過驗收並上線的下學期單元，現在不會抽取上學期題目代替。'),button('先練上學期',()=>changeSemester('s1')));semesterBox.after(unavailable);
++ const scopeActions=make('div',undefined,'scopeActions');scopeActions.id='scopeActions';
++ const next=button('下一步：選遊戲',()=>show('games'),'primary');next.id='scopeNext';scopeActions.append(next);el('teacherSettings').after(scopeActions);
++ const professionalNote=make('p','專業語境校對：不分年級版本，包含單錯字、無錯句與雙錯字完整任務。','courseNotice');professionalNote.id='professionalScopeNote';el('teacherSettings').append(professionalNote);
++ const scopeHeading=el('setupTitle');scopeHeading.textContent='今天要練什麼？';el('selectedGameLabel').textContent='先選學期，再選年級、科目與範圍';el('backToGames').hidden=true;
++ el('setupScreen').setAttribute('aria-label','學期與學習範圍');
++ el('homeScreen').insertBefore(el('setupScreen'),el('adventureHub'));
++ const progress=document.querySelector('.setupProgress');progress.prepend(el('setupStep'));el('setupStep').textContent='1 選範圍';el('gameStep').textContent='2 選遊戲';progress.lastElementChild.textContent='3 開始挑戰';
++ const hub=el('adventureHub');hub.querySelector('h1').textContent='用哪種遊戲練習？';hub.querySelector('.hubBadge').textContent='只顯示支援這個範圍的遊戲';
++ document.querySelector('.mentalGate')?.remove();
++ const summary=make('p',undefined,'selectedScopeSummary');summary.id='selectedScopeSummary';summary.setAttribute('role','status');
++ const back=button('修改範圍',()=>show('scope'));back.id='changeScope';hub.querySelector('.hubHeading').after(summary,back);
++ const compatibleNote=make('p',undefined,'compatibleNote');compatibleNote.id='compatibleNote';hub.append(compatibleNote);
++ const relay=el('parkRelayButton');if(relay)hub.append(relay);document.querySelector('.relayEntryNote')?.remove();
++ const launch=el('homeLaunch');hub.append(launch);const launchInfo=make('p',undefined,'launchInfo');launchInfo.id='launchInfo';launch.prepend(launchInfo);launch.append(button('調整設定',openSettings));
++ el('launchGame').onclick=()=>{if(!chosen||semester==='s2'||!compatible().includes(world))return;if(phase!=='ready')newRound(mode);start();};
++ el('proofLevelBox').classList.add('rangeFlowLegacy');
++ const originalShow=Adventure.showStep;
++ Adventure.showStep=(name,focus=true)=>{if(name==='play'){originalShow(name,focus);return;}show('scope',focus);};
++ function prepare(key){
++  kind='course';chosen=false;courseMode=key;
++  world=MathVisual.modes[key]?.proof?'proof':'monster';el('world').value=world;el('proofLevel').value=MathVisual.modes[key]?.proof?'math':'lesson';
++ }
++ function sharedMode(){
++  kind=el('sharedContent').value;chosen=false;
++  if(kind==='professional'){world='proof';el('proofLevel').value='professional';el('world').value=world;newRound('proof-pro');}
++  else{world=kind;el('world').value=world;newRound(kind==='idiom'?Idioms.resolve(mode):Sorting.resolve(mode,el('gradeSelect').value));}
++ }
++ function changeSemester(value){
++  semester=value;el('courseSemester').value=value;chosen=false;
++  if(value==='shared')sharedMode();
++  else if(value==='s1'){prepare(courseMode);newRound(courseMode);}
++  sync();
++ }
++ function compatible(){
++  if(semester==='s2')return [];
++  if(Idioms.modes[mode])return ['idiom'];if(Sorting.topics[mode])return ['sorting'];
++  if(mode==='proof-pro'||MathVisual.modes[mode]?.proof)return ['proof'];
++  const list=['monster','tower','photo'];
++  if(!activeRange(mode)&&Mandarin.modes[mode]?.type==='word'&&Mandarin.modes[mode].lesson.pools.word?.length)list.push('proof');
++  return list;
++ }
++ function sync(){
++  if(!window.RangeFlow)return;
++  const common=semester==='shared',missing=semester==='s2';
++  el('sharedContentField').hidden=!common;unavailable.hidden=!missing;el('teacherSettings').hidden=missing;
++  el('teacherSettings').open=true;el('teacherSettings').querySelector('summary').textContent=common?'共用範圍':'年級、科目與範圍';
++  el('coursePicker').hidden=common||missing;el('scopeNext').disabled=missing;
++  professionalNote.hidden=!common||kind!=='professional';
++  el('sortingChallengeSettings').hidden=world!=='sorting';
++  if(!common&&!missing)courseMode=mode;
++  const text=common?(labels[mode]||'共用練習'):el('courseSummary').textContent;
++  summary.textContent=(common?'共用練習':el('courseSemester').selectedOptions[0].textContent)+' · '+text;
++  const allowed=compatible();
++  for(const card of cards){const on=allowed.includes(card.dataset.adventure);card.hidden=!on;card.disabled=!on;card.setAttribute('aria-pressed',String(chosen&&world===card.dataset.adventure));card.querySelector('.gateStatus').textContent=chosen&&world===card.dataset.adventure?'已選擇':'選這個遊戲';}
++  compatibleNote.textContent=allowed.length===1?'這個題型使用專用玩法，保留原題與學習範圍。':'選不同遊戲，練習範圍保持相同。';
++  launchInfo.textContent=(chosen?'已選：'+worlds[world][0]:'請先點選遊戲')+' · '+(el('playerName').value.trim()||'小勇士')+' · '+groupName();
++  el('launchGame').disabled=!chosen||missing;el('launchGame').textContent='開始挑戰';
++  if(relay)relay.hidden=missing||common||!['monster','tower','photo'].includes(world)||!CoursePicker.current()||CoursePicker.current().subject!=='math'||!!MathVisual.modes[mode];
++ }
++ function show(name,focus=true){
++  step=name==='games'&&semester!=='s2'?'games':'scope';
++  el('setupScreen').hidden=step!=='scope';hub.hidden=step!=='games';
++  el('setupStep').removeAttribute('aria-current');el('gameStep').removeAttribute('aria-current');el(step==='scope'?'setupStep':'gameStep').setAttribute('aria-current','step');
++  sync();if(focus){window.scrollTo(0,0);const focusNode=step==='scope'?scopeHeading:back;focusNode.focus({preventScroll:true});}
++ }
++ for(const card of cards)card.onclick=()=>{
++  const w=card.dataset.adventure;if(!compatible().includes(w)||semester==='s2')return;
++  const selected=mode;world=w;el('world').value=w;el('proofLevel').value=selected==='proof-pro'?'professional':MathVisual.modes[selected]?.proof?'math':'lesson';
++  newRound(selected);chosen=true;sync();
++ };
++ el('courseSemester').onchange=()=>changeSemester(el('courseSemester').value);
++ el('sharedContent').onchange=sharedMode;
++ el('playerName').addEventListener('input',sync);
++ window.RangeFlow={prepare,sync,show,openSettings,get paused(){return paused;},compatible};
++ // Display all available course types before choosing their compatible gameplay.
++ CoursePicker.sync();show('scope',false);document.body.classList.add('rangeFirst');
++});
+diff --git a/test-range-first.cjs b/test-range-first.cjs
+new file mode 100644
+index 0000000..5128766
+--- /dev/null
++++ b/test-range-first.cjs
+@@ -0,0 +1,52 @@
++/* Browser simulation, not an iPad/iPhone device claim. npm: playwright-core @sparticuz/chromium */
++const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),assert=require('node:assert/strict');
++(async()=>{
++ const deps=process.env.BROWSER_DEPS||'/tmp/sinhua-browser/node_modules';
++ const {chromium}=require(path.join(deps,'playwright-core'));
++ const c=(await import(path.join(deps,'@sparticuz/chromium/build/index.js'))).default;
++ const server=http.createServer((q,r)=>{const url=q.url.split('?')[0],f=path.join(__dirname,url==='/'?'index.html':url);fs.readFile(f,(e,d)=>{r.statusCode=e?404:200;r.setHeader('Content-Type',f.endsWith('.js')?'text/javascript':f.endsWith('.css')?'text/css':f.endsWith('.html')?'text/html':'application/octet-stream');r.end(e?'missing':d);});});
++ await new Promise(r=>server.listen(0,'127.0.0.1',r));
++ const browser=await chromium.launch({executablePath:await c.executablePath(),args:c.args,headless:true});
++ const base=process.env.TEST_URL||'http://127.0.0.1:'+server.address().port;
++ let flows=0;fs.mkdirSync('/tmp/range-first-qa',{recursive:true});
++ for(const [width,height]of [[390,664],[844,390],[768,940],[1024,650],[1366,900]]){
++  const p=await browser.newPage({viewport:{width,height},reducedMotion:'reduce'}),errors=[];p.on('pageerror',e=>errors.push(e.message));
++  await p.goto(base);await p.waitForFunction(()=>!!window.RangeFlow);
++  const layout=async()=>{assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'horizontal overflow '+width);};
++  assert(await p.locator('#setupScreen').isVisible());assert(!(await p.locator('#adventureHub').isVisible()));
++  await p.locator('#courseSemester').selectOption('s2');assert(await p.locator('#semesterUnavailable').isVisible());assert(await p.locator('#scopeNext').isDisabled());
++  await p.locator('#courseSemester').selectOption('s1');
++  await p.locator('#courseGrade').selectOption('g6');await p.locator('#courseSubject').selectOption('math');await p.locator('#courseMathPractice').selectOption('mental');
++  await layout();await p.screenshot({path:`/tmp/range-first-qa/scope-${width}.png`,fullPage:true});
++  const selected=await p.evaluate(()=>mode);
++  await p.locator('#scopeNext').click();assert(await p.locator('#launchGame').isDisabled());
++  assert.equal(await p.locator('[data-adventure]:visible').count(),3);
++  for(const w of ['monster','tower','photo']){await p.locator(`[data-adventure=${w}]`).click();assert.equal(await p.evaluate(()=>mode),selected);}
++  await layout();await p.screenshot({path:`/tmp/range-first-qa/games-${width}.png`,fullPage:true});
++  for(const w of ['monster','tower']){await p.locator(`[data-adventure=${w}]`).click();await p.locator('#launchGame').click();assert.equal(await p.evaluate(()=>phase),'playing');const idx=await p.evaluate(()=>questions[turn].options.indexOf(questions[turn].value));await p.locator('#choices button').nth(idx).click();await p.waitForTimeout(180);assert((await p.evaluate(()=>completed))>=1);flows++;await p.locator('#homeButton').click();await p.locator('#scopeNext').click();}await p.locator('[data-adventure=photo]').click();
++  await p.locator('#appSettingsButton').click();await p.locator('#playerName').fill('流程測試');await p.locator('#raceType').selectOption('race');
++  await p.locator('#globalRubyToggle').click();assert(await p.evaluate(()=>document.documentElement.classList.contains('globalRubyOff')));await p.locator('#globalRubyToggle').click();
++  await p.locator('#appSettings button').filter({hasText:/^完成$/}).click();
++  await p.locator('#launchGame').click();assert.equal(await p.evaluate(()=>phase),'playing');assert.equal(await p.evaluate(()=>playerName),'流程測試');
++  await p.waitForTimeout(150);await p.locator('#appSettingsButton').click();const before=await p.evaluate(()=>({elapsedTenths,remaining,turn,completed,combo}));await p.waitForTimeout(400);assert.deepEqual(await p.evaluate(()=>({elapsedTenths,remaining,turn,completed,combo})),before,'settings pauses fixed timer and state');
++  await layout();await p.screenshot({path:`/tmp/range-first-qa/settings-${width}.png`});await p.locator('#appSettings button').filter({hasText:/^完成$/}).click();await p.waitForTimeout(150);assert((await p.evaluate(()=>elapsedTenths))-before.elapsedTenths<4,'paused time excluded');
++  const ans=await p.evaluate(()=>questions[turn].options.indexOf(questions[turn].value));await p.locator('#choices button').nth(ans).click();await p.waitForTimeout(500);assert((await p.evaluate(()=>completed))>=1);flows++;
++  await p.locator('#homeButton').click();assert(await p.locator('#setupScreen').isVisible());assert.equal(await p.evaluate(()=>mode),selected);
++  // Course-specific proofreading is offered only for an exact compatible word task.
++  await p.locator('#courseGrade').selectOption('g4');await p.locator('#courseSubject').selectOption('zh');await p.locator('#courseType').selectOption('word');
++  const wordMode=await p.evaluate(()=>mode);await p.locator('#scopeNext').click();assert(await p.locator('[data-adventure=proof]').isVisible());await p.locator('[data-adventure=proof]').click();assert.equal(await p.evaluate(()=>mode),wordMode);await p.locator('#launchGame').click();assert.equal(await p.evaluate(()=>world),'proof');assert(await p.locator('#equation button').count()>0);flows++;await p.locator('#homeButton').click();
++  // The exact geometry proofreading pool must remain available from the range form.
++  await p.locator('#courseGrade').selectOption('g6');await p.locator('#courseSubject').selectOption('math');await p.locator('#courseMathPractice').selectOption('visual');await p.locator('#courseScope').selectOption('g6visual-proof');await p.locator('#scopeNext').click();assert.equal(await p.locator('[data-adventure]:visible').count(),1);await p.locator('[data-adventure=proof]').click();await p.locator('#launchGame').click();assert.equal(await p.evaluate(()=>mode),'g6visual-proof');flows++;await p.locator('#homeButton').click();
++  // Shared ranges never silently borrow grade/semester course questions.
++  await p.locator('#courseSemester').selectOption('shared');
++  for(const category of ['idiom','xiehou','proverb','mixed']){await p.locator('#idiomCategory').selectOption(category);assert((await p.evaluate(()=>questions.length))>0);}
++  await p.locator('#idiomCategory').selectOption('idiom');await p.locator('#scopeNext').click();assert.equal(await p.locator('[data-adventure]:visible').count(),1);await p.locator('[data-adventure=idiom]').click();await p.locator('#launchGame').click();
++  const correct=await p.evaluate(()=>questions[turn].options.indexOf(questions[turn].value));await p.locator('#choices button').nth(correct).click();assert(await p.evaluate(()=>idiomReading));const reading=await p.evaluate(()=>({remaining,elapsedTenths}));await p.locator('#appSettingsButton').click();await p.waitForTimeout(200);await p.locator('#appSettings button').filter({hasText:/^完成$/}).click();await p.waitForTimeout(150);assert.deepEqual(await p.evaluate(()=>({remaining,elapsedTenths})),reading,'settings does not resume reading pause');await p.locator('#next').click();assert(!(await p.evaluate(()=>idiomReading)));flows++;await p.locator('#homeButton').click();
++  await p.locator('#sharedContent').selectOption('professional');await p.locator('#scopeNext').click();await p.locator('[data-adventure=proof]').click();assert.equal(await p.evaluate(()=>mode),'proof-pro');await p.locator('#launchGame').click();assert.equal(await p.evaluate(()=>phase),'playing');flows++;await p.locator('#homeButton').click();
++  await p.locator('#sharedContent').selectOption('sorting');await p.locator('#scopeNext').click();await p.locator('[data-adventure=sorting]').click();await p.locator('#launchGame').click();assert.equal(await p.locator('#dialog').getAttribute('data-kind'),'sorting-demo');flows++;await p.locator('#dialogHome').click();
++  // Countdown settings pause, then return without a score or lost range.
++  await p.locator('#courseSemester').selectOption('s1');await p.locator('#courseGrade').selectOption('g6');await p.locator('#courseSubject').selectOption('math');await p.locator('#courseMathPractice').selectOption('mental');await p.locator('#scopeNext').click();await p.locator('[data-adventure=monster]').click();await p.locator('#appSettingsButton').click();await p.locator('#raceType').selectOption('countdown');await p.locator('#appSettings button').filter({hasText:/^完成$/}).click();await p.locator('#launchGame').click();await p.locator('#appSettingsButton').click();const time=await p.evaluate(()=>remaining);await p.waitForTimeout(250);assert.equal(await p.evaluate(()=>remaining),time);await p.keyboard.press('Escape');assert(!(await p.evaluate(()=>RangeFlow.paused)));await p.locator('#homeButton').click();
++  await layout();assert.deepEqual(errors,[],`runtime errors ${width}`);await p.close();
++ }
++ await browser.close();server.close();console.log(`PASS ${flows} mode launches; five viewports; semester guard, exact-scope game switch, settings pause, ruby, idiom reading pause, return. Browser simulation only.`);
++})().catch(e=>{console.error(e);process.exit(1)});
