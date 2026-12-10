@@ -9,7 +9,7 @@ window.GlobalZhuyin=(()=>{
   for(const b of root.querySelectorAll('button'))if(!b.hasAttribute('aria-label')||b.dataset.globalRubyLabel){const copy=b.cloneNode(true);copy.querySelectorAll('.wordPhonetic').forEach(n=>n.remove());b.setAttribute('aria-label',copy.textContent);b.dataset.globalRubyLabel='1';}
 
   const walk=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];
-  while(walk.nextNode()){const n=walk.currentNode;if(/[\u4e00-\u9fff]/.test(n.textContent)&&!n.parentElement.closest(excluded))nodes.push(n);}
+  while(walk.nextNode()){const n=walk.currentNode;if(/[\u4e00-\u9fff]/.test(n.textContent)&&!n.parentElement.closest(excluded)&&!n.parentElement.querySelector(':scope > .sortRuby'))nodes.push(n);}
   for(const n of nodes){const span=document.createElement('span');span.className='globalRubyText';span.innerHTML=WordZhuyin.html(n.textContent);n.replaceWith(span);}
  }
  function control(){const b=document.createElement('button');b.type='button';b.className='tool globalRubyToggle';b.setAttribute('aria-label','全遊戲注音');b.onclick=()=>set(!enabled);return b;}
