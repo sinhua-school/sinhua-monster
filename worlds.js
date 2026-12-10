@@ -96,7 +96,7 @@ function drawTower(scene, animate) {
  }
  if(board._motionFrame)cancelAnimationFrame(board._motionFrame);
  const tile=parseFloat(getComputedStyle(scene).getPropertyValue('--tile'))||24;
- const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches||document.body.classList.contains('reducedEffects');
  const started=performance.now(),from=previousCamera;
  function paint(now){
   const progress=animate&&!reduced?Math.min(1,(now-started)/300):1;
@@ -107,7 +107,10 @@ function drawTower(scene, animate) {
   for(const piece of [...board.children]){
    if(piece.dataset.dropStart){
     const t=reduced?1:Math.min(1,(now-Number(piece.dataset.dropStart))/280);
-    piece.style.transform=`translate3d(0,${-280*(1-t*t)}px,0)`;
+    // Accelerate into contact, then settle 1.5px without a bounce or opacity flash.
+    const fall=Math.min(1,t/.82),settle=Math.max(0,(t-.82)/.18);
+    const y=t<.82?-280*(1-fall*fall):1.5*Math.sin(settle*Math.PI);
+    piece.style.transform=`translate3d(0,${y}px,0)`;
     if(t===1){delete piece.dataset.dropStart;piece.style.transform='translate3d(0,0,0)';}else falling=true;
    }
   }
