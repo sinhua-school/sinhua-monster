@@ -132,10 +132,14 @@ function drawWorld(animate=false) {
   const count = photo ? openTiles.length : tower.blocks ? (tower.blocks-1)%5+1 : 0;
   scene.className = photo ? "photoScene pic"+photoOrder[photoNumber%photoOrder.length] : "towerScene";
   if (photo) {
+    if(window.PhotoArt) {
+      PhotoArt.draw(scene,animate);
+    } else {
     if(scene.children.length!==PHOTO_TILES || !scene.firstElementChild?.matches('i')) {
       scene.replaceChildren(...Array.from({length:PHOTO_TILES},()=>document.createElement('i')));
     }
     [...scene.children].forEach((tile,i)=>{tile.className=openTiles.includes(i)?'clear':'cover';});
+    }
     scene.setAttribute('aria-label','神祕照片，已揭開 '+count+'／'+PHOTO_TILES+' 格');
   } else {
     drawTower(scene,animate);
