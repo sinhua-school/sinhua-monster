@@ -1,0 +1,14 @@
+{
+  "batch": 7,
+  "date": "2026-12-11",
+  "baseCommit": "86f37ed2a3d838bf4eee04bc0e1daaf8a97c4128",
+  "generator": "built-in image generation",
+  "reference": "home-photo-v1.webp (existing Sinhua scientist entrance, derived from family-poster.jpeg)",
+  "assets": [
+    {"file":"photo-desk-v1.webp","width":450,"height":900,"bytes":26758,"sha256":"910cb1ccc805d38edf2272a2610d8cd0901df26f0b31054c605aa316b65daf90","prompt":"Overhead detective desk, portrait 1:2, honey wood and mint watercolor, complete small lamp at top, magnifier/notebook/pencil at bottom, empty center, no text or characters.","check":"Initial landscape rejected because cover cropped props in narrow sidebar; regenerated portrait, displayed contain. Complete lamp, magnifier, notebook and pencil; consistent perspective, no generated text."},
+    {"file":"photo-frame-v1.webp","width":720,"height":540,"bytes":26400,"sha256":"d4835932c4950be02054a655ee5f869e1c0af10608d88ab5edc7aa9c91a96bd4","prompt":"Single complete honey wooden frame, front view, 4:3, four mitered corners, transparent center and exterior, no photo or lettering.","check":"Alpha and composited edges checked; complete frame; original photos displayed contain within opening."},
+    {"file":"photo-paper-v1.webp","width":192,"height":192,"bytes":1076,"sha256":"b2837646ad6b3968f2281bd585ce2773010046afbc658d48c60677c4b0baac64","prompt":"Opaque ivory paper tile, subtle fiber, thin teal edges, tiny folded upper-right corner, no text, objects or holes.","check":"Opaque backing covers original photo; 12 fixed paper tiles; no new question content."}
+  ],
+  "rulesPreserved": ["original nine photo sources","12 tiles per photograph","three-combo clue order","score and storage","question banks","six original companions"],
+  "tests": "test-photo-art.cjs; browser simulation only, not real devices"
+}
