@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-11",
+  "engine": "Chromium browser simulation, not physical devices",
+  "questionChecks": 200,
+  "viewports": [
+    [
+      390,
+      664
+    ],
+    [
+      844,
+      390
+    ],
+    [
+      768,
+      940
+    ],
+    [
+      1024,
+      650
+    ],
+    [
+      1366,
+      900
+    ]
+  ],
+  "status": "pass",
+  "scope": "standalone draft preview only; production games not integrated"
+}

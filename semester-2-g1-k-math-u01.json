@@ -1,0 +1,7632 @@
+{
+  "schemaVersion": 1,
+  "schoolYear": 115,
+  "semester": 2,
+  "unit": {
+    "id": "s115-s2-g1-k-math-u01",
+    "grade": 1,
+    "semester": 2,
+    "schoolYear": 115,
+    "publisher": "康軒",
+    "subject": "math",
+    "order": 1,
+    "title": "50以內的數",
+    "subsections": [
+      "數到50",
+      "2個、5個、10個一數",
+      "表示數量",
+      "排在第幾個",
+      "比大小"
+    ],
+    "sourceIds": [
+      "knsh-115-math-low"
+    ],
+    "status": "outline_verified_release_pending",
+    "target": 80,
+    "existing": 0,
+    "addedDraft": 40,
+    "approvedShared": 0,
+    "accepted": 0,
+    "gap": 80,
+    "release": "not_deployed",
+    "draftGap": 40
+  },
+  "questions": [
+    {
+      "id": "s115-s2-g1-math-count50-001",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "順數",
+      "template": "順數",
+      "difficulty": "基礎",
+      "stem": "29、30、□，下一個數是多少？",
+      "options": [
+        "31",
+        "32",
+        "28"
+      ],
+      "answer": "31",
+      "explanation": "30的下一個數是31。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 31,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "9",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "□",
+            "reading": ""
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "下",
+            "reading": "ㄒㄧㄚˋ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˋ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "多",
+            "reading": "ㄉㄨㄛ"
+          },
+          {
+            "char": "少",
+            "reading": "ㄕㄠˇ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "1",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "2",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "8",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "的",
+            "reading": "˙ㄉㄜ"
+          },
+          {
+            "char": "下",
+            "reading": "ㄒㄧㄚˋ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˋ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "順數",
+      "subsection": "數到50"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-002",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "順數",
+      "template": "順數",
+      "difficulty": "基礎",
+      "stem": "38、39、□，下一個數是多少？",
+      "options": [
+        "40",
+        "30",
+        "41"
+      ],
+      "answer": "40",
+      "explanation": "39再往後數一個是40。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 40,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "8",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "9",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "□",
+            "reading": ""
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "下",
+            "reading": "ㄒㄧㄚˋ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˋ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "多",
+            "reading": "ㄉㄨㄛ"
+          },
+          {
+            "char": "少",
+            "reading": "ㄕㄠˇ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "4",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "4",
+              "reading": ""
+            },
+            {
+              "char": "1",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "9",
+            "reading": ""
+          },
+          {
+            "char": "再",
+            "reading": "ㄗㄞˋ"
+          },
+          {
+            "char": "往",
+            "reading": "ㄨㄤˇ"
+          },
+          {
+            "char": "後",
+            "reading": "ㄏㄡˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˇ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "順數",
+      "subsection": "數到50"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-003",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "倒數",
+      "template": "倒數",
+      "difficulty": "標準",
+      "stem": "42、41、□，下一個數是多少？",
+      "options": [
+        "40",
+        "43",
+        "39"
+      ],
+      "answer": "40",
+      "explanation": "倒著數，每次少1。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 40,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "□",
+            "reading": ""
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "下",
+            "reading": "ㄒㄧㄚˋ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˋ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "多",
+            "reading": "ㄉㄨㄛ"
+          },
+          {
+            "char": "少",
+            "reading": "ㄕㄠˇ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "4",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "4",
+              "reading": ""
+            },
+            {
+              "char": "3",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "9",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "倒",
+            "reading": "ㄉㄠˋ"
+          },
+          {
+            "char": "著",
+            "reading": "˙ㄓㄜ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˇ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "每",
+            "reading": "ㄇㄟˇ"
+          },
+          {
+            "char": "次",
+            "reading": "ㄘˋ"
+          },
+          {
+            "char": "少",
+            "reading": "ㄕㄠˇ"
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "倒數",
+      "subsection": "數到50"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-004",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "數列缺項",
+      "template": "數列缺項",
+      "difficulty": "標準",
+      "stem": "27、□、29，少了哪個數？",
+      "options": [
+        "28",
+        "26",
+        "30"
+      ],
+      "answer": "28",
+      "explanation": "27和29中間是28。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 28,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "7",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "□",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "9",
+            "reading": ""
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "少",
+            "reading": "ㄕㄠˇ"
+          },
+          {
+            "char": "了",
+            "reading": "˙ㄌㄜ"
+          },
+          {
+            "char": "哪",
+            "reading": "ㄋㄚˇ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˋ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "8",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "6",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "7",
+            "reading": ""
+          },
+          {
+            "char": "和",
+            "reading": "ㄏㄢˋ"
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "9",
+            "reading": ""
+          },
+          {
+            "char": "中",
+            "reading": "ㄓㄨㄥ"
+          },
+          {
+            "char": "間",
+            "reading": "ㄐㄧㄢ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "8",
+            "reading": ""
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "數列缺項",
+      "subsection": "數到50"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-005",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "跨十順數",
+      "template": "跨十順數",
+      "difficulty": "基礎",
+      "stem": "49的下一個數是多少？",
+      "options": [
+        "50",
+        "48",
+        "40"
+      ],
+      "answer": "50",
+      "explanation": "49往後數一個是50。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 50,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "9",
+            "reading": ""
+          },
+          {
+            "char": "的",
+            "reading": "˙ㄉㄜ"
+          },
+          {
+            "char": "下",
+            "reading": "ㄒㄧㄚˋ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˋ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "多",
+            "reading": "ㄉㄨㄛ"
+          },
+          {
+            "char": "少",
+            "reading": "ㄕㄠˇ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "5",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "4",
+              "reading": ""
+            },
+            {
+              "char": "8",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "4",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "9",
+            "reading": ""
+          },
+          {
+            "char": "往",
+            "reading": "ㄨㄤˇ"
+          },
+          {
+            "char": "後",
+            "reading": "ㄏㄡˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˇ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "跨十順數",
+      "subsection": "數到50"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-006",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "2個一數",
+      "template": "2個一數",
+      "difficulty": "基礎",
+      "stem": "2、4、6、□，下一個數是多少？",
+      "options": [
+        "8",
+        "7",
+        "10"
+      ],
+      "answer": "8",
+      "explanation": "每次增加2。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 8,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "6",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "□",
+            "reading": ""
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "下",
+            "reading": "ㄒㄧㄚˋ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˋ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "多",
+            "reading": "ㄉㄨㄛ"
+          },
+          {
+            "char": "少",
+            "reading": "ㄕㄠˇ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "8",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "7",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "1",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "每",
+            "reading": "ㄇㄟˇ"
+          },
+          {
+            "char": "次",
+            "reading": "ㄘˋ"
+          },
+          {
+            "char": "增",
+            "reading": "ㄗㄥ"
+          },
+          {
+            "char": "加",
+            "reading": "ㄐㄧㄚ"
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "2個一數",
+      "subsection": "2個、5個、10個一數"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-007",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "2個一數",
+      "template": "2個一數",
+      "difficulty": "標準",
+      "stem": "32、34、36、□，下一個數是多少？",
+      "options": [
+        "38",
+        "37",
+        "40"
+      ],
+      "answer": "38",
+      "explanation": "36再增加2是38。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 38,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "6",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "□",
+            "reading": ""
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "下",
+            "reading": "ㄒㄧㄚˋ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˋ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "多",
+            "reading": "ㄉㄨㄛ"
+          },
+          {
+            "char": "少",
+            "reading": "ㄕㄠˇ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "8",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "7",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "4",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "6",
+            "reading": ""
+          },
+          {
+            "char": "再",
+            "reading": "ㄗㄞˋ"
+          },
+          {
+            "char": "增",
+            "reading": "ㄗㄥ"
+          },
+          {
+            "char": "加",
+            "reading": "ㄐㄧㄚ"
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "8",
+            "reading": ""
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "2個一數",
+      "subsection": "2個、5個、10個一數"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-008",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "5個一數",
+      "template": "5個一數",
+      "difficulty": "基礎",
+      "stem": "5、10、15、□，下一個數是多少？",
+      "options": [
+        "20",
+        "16",
+        "25"
+      ],
+      "answer": "20",
+      "explanation": "每次增加5。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 20,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "□",
+            "reading": ""
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "下",
+            "reading": "ㄒㄧㄚˋ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˋ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "多",
+            "reading": "ㄉㄨㄛ"
+          },
+          {
+            "char": "少",
+            "reading": "ㄕㄠˇ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "1",
+              "reading": ""
+            },
+            {
+              "char": "6",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "5",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "每",
+            "reading": "ㄇㄟˇ"
+          },
+          {
+            "char": "次",
+            "reading": "ㄘˋ"
+          },
+          {
+            "char": "增",
+            "reading": "ㄗㄥ"
+          },
+          {
+            "char": "加",
+            "reading": "ㄐㄧㄚ"
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "5個一數",
+      "subsection": "2個、5個、10個一數"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-009",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "5個一數",
+      "template": "5個一數",
+      "difficulty": "標準",
+      "stem": "30、35、40、□，下一個數是多少？",
+      "options": [
+        "45",
+        "41",
+        "50"
+      ],
+      "answer": "45",
+      "explanation": "40再增加5是45。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 45,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "□",
+            "reading": ""
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "下",
+            "reading": "ㄒㄧㄚˋ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˋ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "多",
+            "reading": "ㄉㄨㄛ"
+          },
+          {
+            "char": "少",
+            "reading": "ㄕㄠˇ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "4",
+              "reading": ""
+            },
+            {
+              "char": "5",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "4",
+              "reading": ""
+            },
+            {
+              "char": "1",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "5",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "再",
+            "reading": "ㄗㄞˋ"
+          },
+          {
+            "char": "增",
+            "reading": "ㄗㄥ"
+          },
+          {
+            "char": "加",
+            "reading": "ㄐㄧㄚ"
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "5個一數",
+      "subsection": "2個、5個、10個一數"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-010",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "10個一數",
+      "template": "10個一數",
+      "difficulty": "基礎",
+      "stem": "10、20、30、□，下一個數是多少？",
+      "options": [
+        "40",
+        "31",
+        "50"
+      ],
+      "answer": "40",
+      "explanation": "每次增加10。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 40,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "□",
+            "reading": ""
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "下",
+            "reading": "ㄒㄧㄚˋ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˋ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "多",
+            "reading": "ㄉㄨㄛ"
+          },
+          {
+            "char": "少",
+            "reading": "ㄕㄠˇ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "4",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "1",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "5",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "每",
+            "reading": "ㄇㄟˇ"
+          },
+          {
+            "char": "次",
+            "reading": "ㄘˋ"
+          },
+          {
+            "char": "增",
+            "reading": "ㄗㄥ"
+          },
+          {
+            "char": "加",
+            "reading": "ㄐㄧㄚ"
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "10個一數",
+      "subsection": "2個、5個、10個一數"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-011",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "漏數辨識",
+      "template": "漏數辨識",
+      "difficulty": "進階",
+      "stem": "每次多2：20、22、26。漏了哪個數？",
+      "options": [
+        "24",
+        "23",
+        "25"
+      ],
+      "answer": "24",
+      "explanation": "22後面應該先數24，再數26。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 24,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "每",
+            "reading": "ㄇㄟˇ"
+          },
+          {
+            "char": "次",
+            "reading": "ㄘˋ"
+          },
+          {
+            "char": "多",
+            "reading": "ㄉㄨㄛ"
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "：",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "6",
+            "reading": ""
+          },
+          {
+            "char": "。",
+            "reading": ""
+          },
+          {
+            "char": "漏",
+            "reading": "ㄌㄡˋ"
+          },
+          {
+            "char": "了",
+            "reading": "˙ㄌㄜ"
+          },
+          {
+            "char": "哪",
+            "reading": "ㄋㄚˇ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˋ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "4",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "3",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "5",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "後",
+            "reading": "ㄏㄡˋ"
+          },
+          {
+            "char": "面",
+            "reading": "ㄇㄧㄢˋ"
+          },
+          {
+            "char": "應",
+            "reading": "ㄧㄥˋ"
+          },
+          {
+            "char": "該",
+            "reading": "ㄍㄞ"
+          },
+          {
+            "char": "先",
+            "reading": "ㄒㄧㄢ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˇ"
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "再",
+            "reading": "ㄗㄞˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˇ"
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "6",
+            "reading": ""
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "漏數辨識",
+      "subsection": "2個、5個、10個一數"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-012",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "分組數量",
+      "template": "分組數量",
+      "difficulty": "標準",
+      "stem": "每盒5顆球，4盒共有幾顆球？",
+      "options": [
+        "20",
+        "9",
+        "15"
+      ],
+      "answer": "20",
+      "explanation": "用5個一數：5、10、15、20。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 20,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "每",
+            "reading": "ㄇㄟˇ"
+          },
+          {
+            "char": "盒",
+            "reading": "ㄏㄜˊ"
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "顆",
+            "reading": "ㄎㄜ"
+          },
+          {
+            "char": "球",
+            "reading": "ㄑㄧㄡˊ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "盒",
+            "reading": "ㄏㄜˊ"
+          },
+          {
+            "char": "共",
+            "reading": "ㄍㄨㄥˋ"
+          },
+          {
+            "char": "有",
+            "reading": "ㄧㄡˇ"
+          },
+          {
+            "char": "幾",
+            "reading": "ㄐㄧˇ"
+          },
+          {
+            "char": "顆",
+            "reading": "ㄎㄜ"
+          },
+          {
+            "char": "球",
+            "reading": "ㄑㄧㄡˊ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "9",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "1",
+              "reading": ""
+            },
+            {
+              "char": "5",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "用",
+            "reading": "ㄩㄥˋ"
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˇ"
+          },
+          {
+            "char": "：",
+            "reading": ""
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "分組數量",
+      "subsection": "2個、5個、10個一數"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-013",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "分組數量",
+      "template": "分組數量",
+      "difficulty": "標準",
+      "stem": "每袋10顆球，3袋共有幾顆球？",
+      "options": [
+        "30",
+        "13",
+        "20"
+      ],
+      "answer": "30",
+      "explanation": "用10個一數：10、20、30。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 30,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "每",
+            "reading": "ㄇㄟˇ"
+          },
+          {
+            "char": "袋",
+            "reading": "ㄉㄞˋ"
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "顆",
+            "reading": "ㄎㄜ"
+          },
+          {
+            "char": "球",
+            "reading": "ㄑㄧㄡˊ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "袋",
+            "reading": "ㄉㄞˋ"
+          },
+          {
+            "char": "共",
+            "reading": "ㄍㄨㄥˋ"
+          },
+          {
+            "char": "有",
+            "reading": "ㄧㄡˇ"
+          },
+          {
+            "char": "幾",
+            "reading": "ㄐㄧˇ"
+          },
+          {
+            "char": "顆",
+            "reading": "ㄎㄜ"
+          },
+          {
+            "char": "球",
+            "reading": "ㄑㄧㄡˊ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "1",
+              "reading": ""
+            },
+            {
+              "char": "3",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "用",
+            "reading": "ㄩㄥˋ"
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˇ"
+          },
+          {
+            "char": "：",
+            "reading": ""
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "分組數量",
+      "subsection": "2個、5個、10個一數"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-014",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "分組與零散",
+      "template": "分組與零散",
+      "difficulty": "進階",
+      "stem": "每袋10顆球，有3袋和另外4顆，共有幾顆？",
+      "options": [
+        "34",
+        "43",
+        "30"
+      ],
+      "answer": "34",
+      "explanation": "3袋有30顆，再數4顆是34顆。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 34,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "每",
+            "reading": "ㄇㄟˇ"
+          },
+          {
+            "char": "袋",
+            "reading": "ㄉㄞˋ"
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "顆",
+            "reading": "ㄎㄜ"
+          },
+          {
+            "char": "球",
+            "reading": "ㄑㄧㄡˊ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "有",
+            "reading": "ㄧㄡˇ"
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "袋",
+            "reading": "ㄉㄞˋ"
+          },
+          {
+            "char": "和",
+            "reading": "ㄏㄢˋ"
+          },
+          {
+            "char": "另",
+            "reading": "ㄌㄧㄥˋ"
+          },
+          {
+            "char": "外",
+            "reading": "ㄨㄞˋ"
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "顆",
+            "reading": "ㄎㄜ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "共",
+            "reading": "ㄍㄨㄥˋ"
+          },
+          {
+            "char": "有",
+            "reading": "ㄧㄡˇ"
+          },
+          {
+            "char": "幾",
+            "reading": "ㄐㄧˇ"
+          },
+          {
+            "char": "顆",
+            "reading": "ㄎㄜ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "4",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "4",
+              "reading": ""
+            },
+            {
+              "char": "3",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "袋",
+            "reading": "ㄉㄞˋ"
+          },
+          {
+            "char": "有",
+            "reading": "ㄧㄡˇ"
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "顆",
+            "reading": "ㄎㄜ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "再",
+            "reading": "ㄗㄞˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˇ"
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "顆",
+            "reading": "ㄎㄜ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "顆",
+            "reading": "ㄎㄜ"
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "分組與零散",
+      "subsection": "表示數量"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-015",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "數量表示",
+      "template": "數量表示",
+      "difficulty": "基礎",
+      "stem": "4個十和2個一合起來是多少？",
+      "options": [
+        "42",
+        "24",
+        "6"
+      ],
+      "answer": "42",
+      "explanation": "4個十是40，和2合起來是42。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 42,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "十",
+            "reading": "ㄕˊ"
+          },
+          {
+            "char": "和",
+            "reading": "ㄏㄢˋ"
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "合",
+            "reading": "ㄏㄜˊ"
+          },
+          {
+            "char": "起",
+            "reading": "ㄑㄧˇ"
+          },
+          {
+            "char": "來",
+            "reading": "ㄌㄞˊ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "多",
+            "reading": "ㄉㄨㄛ"
+          },
+          {
+            "char": "少",
+            "reading": "ㄕㄠˇ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "4",
+              "reading": ""
+            },
+            {
+              "char": "2",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "4",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "6",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "十",
+            "reading": "ㄕˊ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "和",
+            "reading": "ㄏㄢˋ"
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "合",
+            "reading": "ㄏㄜˊ"
+          },
+          {
+            "char": "起",
+            "reading": "ㄑㄧˇ"
+          },
+          {
+            "char": "來",
+            "reading": "ㄌㄞˊ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "pending_formal_tens_ones_terminology",
+        "semantic": "within_unit_manual_review_variants_tagged",
+        "note": "正式幾個十／幾個一用語是否屬第1單元待核；不計驗收可用。"
+      },
+      "practiceFamily": "數量表示",
+      "subsection": "表示數量"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-016",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "數量表示",
+      "template": "數量表示",
+      "difficulty": "標準",
+      "stem": "35可以分成3個十和幾個一？",
+      "options": [
+        "5",
+        "3",
+        "8"
+      ],
+      "answer": "5",
+      "explanation": "35是30和5合起來的。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 5,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "可",
+            "reading": "ㄎㄜˇ"
+          },
+          {
+            "char": "以",
+            "reading": "ㄧˇ"
+          },
+          {
+            "char": "分",
+            "reading": "ㄈㄣ"
+          },
+          {
+            "char": "成",
+            "reading": "ㄔㄥˊ"
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "十",
+            "reading": "ㄕˊ"
+          },
+          {
+            "char": "和",
+            "reading": "ㄏㄢˋ"
+          },
+          {
+            "char": "幾",
+            "reading": "ㄐㄧˇ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "5",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "3",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "8",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "和",
+            "reading": "ㄏㄢˋ"
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "合",
+            "reading": "ㄏㄜˊ"
+          },
+          {
+            "char": "起",
+            "reading": "ㄑㄧˇ"
+          },
+          {
+            "char": "來",
+            "reading": "ㄌㄞˊ"
+          },
+          {
+            "char": "的",
+            "reading": "˙ㄉㄜ"
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "pending_formal_tens_ones_terminology",
+        "semantic": "within_unit_manual_review_variants_tagged",
+        "note": "正式幾個十／幾個一用語是否屬第1單元待核；不計驗收可用。"
+      },
+      "practiceFamily": "數量表示",
+      "subsection": "表示數量"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-017",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "等量分組",
+      "template": "等量分組",
+      "difficulty": "進階",
+      "stem": "20顆球，每10顆裝一袋，可以裝幾袋？",
+      "options": [
+        "2",
+        "10",
+        "20"
+      ],
+      "answer": "2",
+      "explanation": "數10顆裝一袋，再數10顆裝一袋。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 2,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "顆",
+            "reading": "ㄎㄜ"
+          },
+          {
+            "char": "球",
+            "reading": "ㄑㄧㄡˊ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "每",
+            "reading": "ㄇㄟˇ"
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "顆",
+            "reading": "ㄎㄜ"
+          },
+          {
+            "char": "裝",
+            "reading": "ㄓㄨㄤ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "袋",
+            "reading": "ㄉㄞˋ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "可",
+            "reading": "ㄎㄜˇ"
+          },
+          {
+            "char": "以",
+            "reading": "ㄧˇ"
+          },
+          {
+            "char": "裝",
+            "reading": "ㄓㄨㄤ"
+          },
+          {
+            "char": "幾",
+            "reading": "ㄐㄧˇ"
+          },
+          {
+            "char": "袋",
+            "reading": "ㄉㄞˋ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "2",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "1",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "數",
+            "reading": "ㄕㄨˇ"
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "顆",
+            "reading": "ㄎㄜ"
+          },
+          {
+            "char": "裝",
+            "reading": "ㄓㄨㄤ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "袋",
+            "reading": "ㄉㄞˋ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "再",
+            "reading": "ㄗㄞˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˇ"
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "顆",
+            "reading": "ㄎㄜ"
+          },
+          {
+            "char": "裝",
+            "reading": "ㄓㄨㄤ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "袋",
+            "reading": "ㄉㄞˋ"
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "等量分組",
+      "subsection": "表示數量"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-018",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "比較",
+      "template": "比較",
+      "difficulty": "基礎",
+      "stem": "37和42，哪個數較大？",
+      "options": [
+        "42",
+        "37",
+        "一樣大"
+      ],
+      "answer": "42",
+      "explanation": "42排在37後面，所以42較大。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 42,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "7",
+            "reading": ""
+          },
+          {
+            "char": "和",
+            "reading": "ㄏㄢˋ"
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "哪",
+            "reading": "ㄋㄚˇ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˋ"
+          },
+          {
+            "char": "較",
+            "reading": "ㄐㄧㄠˋ"
+          },
+          {
+            "char": "大",
+            "reading": "ㄉㄚˋ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "4",
+              "reading": ""
+            },
+            {
+              "char": "2",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "7",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "一",
+              "reading": "ㄧ"
+            },
+            {
+              "char": "樣",
+              "reading": "ㄧㄤˋ"
+            },
+            {
+              "char": "大",
+              "reading": "ㄉㄚˋ"
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "排",
+            "reading": "ㄆㄞˊ"
+          },
+          {
+            "char": "在",
+            "reading": "ㄗㄞˋ"
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "7",
+            "reading": ""
+          },
+          {
+            "char": "後",
+            "reading": "ㄏㄡˋ"
+          },
+          {
+            "char": "面",
+            "reading": "ㄇㄧㄢˋ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "所",
+            "reading": "ㄙㄨㄛˇ"
+          },
+          {
+            "char": "以",
+            "reading": "ㄧˇ"
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "較",
+            "reading": "ㄐㄧㄠˋ"
+          },
+          {
+            "char": "大",
+            "reading": "ㄉㄚˋ"
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "比較",
+      "subsection": "比大小"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-019",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "比較",
+      "template": "比較",
+      "difficulty": "標準",
+      "stem": "48、39、45，哪個數最小？",
+      "options": [
+        "39",
+        "45",
+        "48"
+      ],
+      "answer": "39",
+      "explanation": "39比45和48都小。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 39,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "8",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "9",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "哪",
+            "reading": "ㄋㄚˇ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˋ"
+          },
+          {
+            "char": "最",
+            "reading": "ㄗㄨㄟˋ"
+          },
+          {
+            "char": "小",
+            "reading": "ㄒㄧㄠˇ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "9",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "4",
+              "reading": ""
+            },
+            {
+              "char": "5",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "4",
+              "reading": ""
+            },
+            {
+              "char": "8",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "9",
+            "reading": ""
+          },
+          {
+            "char": "比",
+            "reading": "ㄅㄧˇ"
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "和",
+            "reading": "ㄏㄢˋ"
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "8",
+            "reading": ""
+          },
+          {
+            "char": "都",
+            "reading": "ㄉㄡ"
+          },
+          {
+            "char": "小",
+            "reading": "ㄒㄧㄠˇ"
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "比較",
+      "subsection": "比大小"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-020",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "範圍判斷",
+      "template": "範圍判斷",
+      "difficulty": "標準",
+      "stem": "哪個數比30大，又比35小？",
+      "options": [
+        "33",
+        "30",
+        "36"
+      ],
+      "answer": "33",
+      "explanation": "33在30和35中間。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 33,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "哪",
+            "reading": "ㄋㄚˇ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˋ"
+          },
+          {
+            "char": "比",
+            "reading": "ㄅㄧˇ"
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "大",
+            "reading": "ㄉㄚˋ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "又",
+            "reading": "ㄧㄡˋ"
+          },
+          {
+            "char": "比",
+            "reading": "ㄅㄧˇ"
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "小",
+            "reading": "ㄒㄧㄠˇ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "3",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "6",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "在",
+            "reading": "ㄗㄞˋ"
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "和",
+            "reading": "ㄏㄢˋ"
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "中",
+            "reading": "ㄓㄨㄥ"
+          },
+          {
+            "char": "間",
+            "reading": "ㄐㄧㄢ"
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "範圍判斷",
+      "subsection": "比大小"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-021",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "排序",
+      "template": "排序",
+      "difficulty": "標準",
+      "stem": "從小排到大，哪一排正確？",
+      "options": [
+        "26、29、32",
+        "29、26、32",
+        "32、29、26"
+      ],
+      "answer": "26、29、32",
+      "explanation": "26最小，32最大。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": null,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "從",
+            "reading": "ㄘㄨㄥˊ"
+          },
+          {
+            "char": "小",
+            "reading": "ㄒㄧㄠˇ"
+          },
+          {
+            "char": "排",
+            "reading": "ㄆㄞˊ"
+          },
+          {
+            "char": "到",
+            "reading": "ㄉㄠˋ"
+          },
+          {
+            "char": "大",
+            "reading": "ㄉㄚˋ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "哪",
+            "reading": "ㄋㄚˇ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "排",
+            "reading": "ㄆㄞˊ"
+          },
+          {
+            "char": "正",
+            "reading": "ㄓㄥˋ"
+          },
+          {
+            "char": "確",
+            "reading": "ㄑㄩㄝˋ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "6",
+              "reading": ""
+            },
+            {
+              "char": "、",
+              "reading": ""
+            },
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "9",
+              "reading": ""
+            },
+            {
+              "char": "、",
+              "reading": ""
+            },
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "2",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "9",
+              "reading": ""
+            },
+            {
+              "char": "、",
+              "reading": ""
+            },
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "6",
+              "reading": ""
+            },
+            {
+              "char": "、",
+              "reading": ""
+            },
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "2",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "、",
+              "reading": ""
+            },
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "9",
+              "reading": ""
+            },
+            {
+              "char": "、",
+              "reading": ""
+            },
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "6",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "6",
+            "reading": ""
+          },
+          {
+            "char": "最",
+            "reading": "ㄗㄨㄟˋ"
+          },
+          {
+            "char": "小",
+            "reading": "ㄒㄧㄠˇ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "最",
+            "reading": "ㄗㄨㄟˋ"
+          },
+          {
+            "char": "大",
+            "reading": "ㄉㄚˋ"
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "排序",
+      "subsection": "比大小"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-022",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "序數",
+      "template": "序數",
+      "difficulty": "基礎",
+      "stem": "從左邊數：甲、乙、丙、丁。丙是第幾個？",
+      "options": [
+        "3",
+        "2",
+        "4"
+      ],
+      "answer": "3",
+      "explanation": "甲是第一個，乙是第二個，丙是第三個。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 3,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "從",
+            "reading": "ㄘㄨㄥˊ"
+          },
+          {
+            "char": "左",
+            "reading": "ㄗㄨㄛˇ"
+          },
+          {
+            "char": "邊",
+            "reading": "ㄅㄧㄢ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˇ"
+          },
+          {
+            "char": "：",
+            "reading": ""
+          },
+          {
+            "char": "甲",
+            "reading": "ㄐㄧㄚˇ"
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "乙",
+            "reading": "ㄧˇ"
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "丙",
+            "reading": "ㄅㄧㄥˇ"
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "丁",
+            "reading": "ㄉㄧㄥ"
+          },
+          {
+            "char": "。",
+            "reading": ""
+          },
+          {
+            "char": "丙",
+            "reading": "ㄅㄧㄥˇ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "第",
+            "reading": "ㄉㄧˋ"
+          },
+          {
+            "char": "幾",
+            "reading": "ㄐㄧˇ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "3",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "2",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "4",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "甲",
+            "reading": "ㄐㄧㄚˇ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "第",
+            "reading": "ㄉㄧˋ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "乙",
+            "reading": "ㄧˇ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "第",
+            "reading": "ㄉㄧˋ"
+          },
+          {
+            "char": "二",
+            "reading": "ㄦˋ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "丙",
+            "reading": "ㄅㄧㄥˇ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "第",
+            "reading": "ㄉㄧˋ"
+          },
+          {
+            "char": "三",
+            "reading": "ㄙㄢ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "序數",
+      "subsection": "排在第幾個"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-023",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "序數方向",
+      "template": "序數方向",
+      "difficulty": "標準",
+      "stem": "從右邊數：甲、乙、丙、丁、戊。乙是第幾個？",
+      "options": [
+        "4",
+        "2",
+        "3"
+      ],
+      "answer": "4",
+      "explanation": "從右邊依序數戊、丁、丙、乙。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 4,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "從",
+            "reading": "ㄘㄨㄥˊ"
+          },
+          {
+            "char": "右",
+            "reading": "ㄧㄡˋ"
+          },
+          {
+            "char": "邊",
+            "reading": "ㄅㄧㄢ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˇ"
+          },
+          {
+            "char": "：",
+            "reading": ""
+          },
+          {
+            "char": "甲",
+            "reading": "ㄐㄧㄚˇ"
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "乙",
+            "reading": "ㄧˇ"
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "丙",
+            "reading": "ㄅㄧㄥˇ"
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "丁",
+            "reading": "ㄉㄧㄥ"
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "戊",
+            "reading": "ㄨˋ"
+          },
+          {
+            "char": "。",
+            "reading": ""
+          },
+          {
+            "char": "乙",
+            "reading": "ㄧˇ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "第",
+            "reading": "ㄉㄧˋ"
+          },
+          {
+            "char": "幾",
+            "reading": "ㄐㄧˇ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "4",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "2",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "3",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "從",
+            "reading": "ㄘㄨㄥˊ"
+          },
+          {
+            "char": "右",
+            "reading": "ㄧㄡˋ"
+          },
+          {
+            "char": "邊",
+            "reading": "ㄅㄧㄢ"
+          },
+          {
+            "char": "依",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "序",
+            "reading": "ㄒㄩˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˇ"
+          },
+          {
+            "char": "戊",
+            "reading": "ㄨˋ"
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "丁",
+            "reading": "ㄉㄧㄥ"
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "丙",
+            "reading": "ㄅㄧㄥˇ"
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "乙",
+            "reading": "ㄧˇ"
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "序數方向",
+      "subsection": "排在第幾個"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-024",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "幾個與第幾個",
+      "template": "幾個與第幾個",
+      "difficulty": "標準",
+      "stem": "從第一個到第五個都拿一顆球，共拿幾顆？",
+      "options": [
+        "5",
+        "4",
+        "1"
+      ],
+      "answer": "5",
+      "explanation": "第一、二、三、四、五個各一顆，共5顆。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 5,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "從",
+            "reading": "ㄘㄨㄥˊ"
+          },
+          {
+            "char": "第",
+            "reading": "ㄉㄧˋ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "到",
+            "reading": "ㄉㄠˋ"
+          },
+          {
+            "char": "第",
+            "reading": "ㄉㄧˋ"
+          },
+          {
+            "char": "五",
+            "reading": "ㄨˇ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "都",
+            "reading": "ㄉㄡ"
+          },
+          {
+            "char": "拿",
+            "reading": "ㄋㄚˊ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "顆",
+            "reading": "ㄎㄜ"
+          },
+          {
+            "char": "球",
+            "reading": "ㄑㄧㄡˊ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "共",
+            "reading": "ㄍㄨㄥˋ"
+          },
+          {
+            "char": "拿",
+            "reading": "ㄋㄚˊ"
+          },
+          {
+            "char": "幾",
+            "reading": "ㄐㄧˇ"
+          },
+          {
+            "char": "顆",
+            "reading": "ㄎㄜ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "5",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "4",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "1",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "第",
+            "reading": "ㄉㄧˋ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "二",
+            "reading": "ㄦˋ"
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "三",
+            "reading": "ㄙㄢ"
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "四",
+            "reading": "ㄙˋ"
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "五",
+            "reading": "ㄨˇ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "各",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "顆",
+            "reading": "ㄎㄜ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "共",
+            "reading": "ㄍㄨㄥˋ"
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "顆",
+            "reading": "ㄎㄜ"
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "幾個與第幾個",
+      "subsection": "排在第幾個"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-025",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "序數位置",
+      "template": "序數位置",
+      "difficulty": "進階",
+      "stem": "排隊時前面有6人，自己排第幾個？",
+      "options": [
+        "7",
+        "6",
+        "5"
+      ],
+      "answer": "7",
+      "explanation": "前面6人數完，下一個自己是第7個。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 7,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "排",
+            "reading": "ㄆㄞˊ"
+          },
+          {
+            "char": "隊",
+            "reading": "ㄉㄨㄟˋ"
+          },
+          {
+            "char": "時",
+            "reading": "ㄕˊ"
+          },
+          {
+            "char": "前",
+            "reading": "ㄑㄧㄢˊ"
+          },
+          {
+            "char": "面",
+            "reading": "ㄇㄧㄢˋ"
+          },
+          {
+            "char": "有",
+            "reading": "ㄧㄡˇ"
+          },
+          {
+            "char": "6",
+            "reading": ""
+          },
+          {
+            "char": "人",
+            "reading": "ㄖㄣˊ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "自",
+            "reading": "ㄗˋ"
+          },
+          {
+            "char": "己",
+            "reading": "ㄐㄧˇ"
+          },
+          {
+            "char": "排",
+            "reading": "ㄆㄞˊ"
+          },
+          {
+            "char": "第",
+            "reading": "ㄉㄧˋ"
+          },
+          {
+            "char": "幾",
+            "reading": "ㄐㄧˇ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "7",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "6",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "5",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "前",
+            "reading": "ㄑㄧㄢˊ"
+          },
+          {
+            "char": "面",
+            "reading": "ㄇㄧㄢˋ"
+          },
+          {
+            "char": "6",
+            "reading": ""
+          },
+          {
+            "char": "人",
+            "reading": "ㄖㄣˊ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˇ"
+          },
+          {
+            "char": "完",
+            "reading": "ㄨㄢˊ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "下",
+            "reading": "ㄒㄧㄚˋ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "自",
+            "reading": "ㄗˋ"
+          },
+          {
+            "char": "己",
+            "reading": "ㄐㄧˇ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "第",
+            "reading": "ㄉㄧˋ"
+          },
+          {
+            "char": "7",
+            "reading": ""
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "序數位置",
+      "subsection": "排在第幾個"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-026",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "數量不變",
+      "template": "數量不變",
+      "difficulty": "標準",
+      "stem": "有32顆球，排成一排，沒有增加也沒有拿走，還有幾顆？",
+      "options": [
+        "32",
+        "31",
+        "33"
+      ],
+      "answer": "32",
+      "explanation": "只改變排列方式，球的數量不變。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 32,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "有",
+            "reading": "ㄧㄡˇ"
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "顆",
+            "reading": "ㄎㄜ"
+          },
+          {
+            "char": "球",
+            "reading": "ㄑㄧㄡˊ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "排",
+            "reading": "ㄆㄞˊ"
+          },
+          {
+            "char": "成",
+            "reading": "ㄔㄥˊ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "排",
+            "reading": "ㄆㄞˊ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "沒",
+            "reading": "ㄇㄟˊ"
+          },
+          {
+            "char": "有",
+            "reading": "ㄧㄡˇ"
+          },
+          {
+            "char": "增",
+            "reading": "ㄗㄥ"
+          },
+          {
+            "char": "加",
+            "reading": "ㄐㄧㄚ"
+          },
+          {
+            "char": "也",
+            "reading": "ㄧㄝˇ"
+          },
+          {
+            "char": "沒",
+            "reading": "ㄇㄟˊ"
+          },
+          {
+            "char": "有",
+            "reading": "ㄧㄡˇ"
+          },
+          {
+            "char": "拿",
+            "reading": "ㄋㄚˊ"
+          },
+          {
+            "char": "走",
+            "reading": "ㄗㄡˇ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "還",
+            "reading": "ㄏㄞˊ"
+          },
+          {
+            "char": "有",
+            "reading": "ㄧㄡˇ"
+          },
+          {
+            "char": "幾",
+            "reading": "ㄐㄧˇ"
+          },
+          {
+            "char": "顆",
+            "reading": "ㄎㄜ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "2",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "1",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "3",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "只",
+            "reading": "ㄓˇ"
+          },
+          {
+            "char": "改",
+            "reading": "ㄍㄞˇ"
+          },
+          {
+            "char": "變",
+            "reading": "ㄅㄧㄢˋ"
+          },
+          {
+            "char": "排",
+            "reading": "ㄆㄞˊ"
+          },
+          {
+            "char": "列",
+            "reading": "ㄌㄧㄝˋ"
+          },
+          {
+            "char": "方",
+            "reading": "ㄈㄤ"
+          },
+          {
+            "char": "式",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "球",
+            "reading": "ㄑㄧㄡˊ"
+          },
+          {
+            "char": "的",
+            "reading": "˙ㄉㄜ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˋ"
+          },
+          {
+            "char": "量",
+            "reading": "ㄌㄧㄤˋ"
+          },
+          {
+            "char": "不",
+            "reading": "ㄅㄨˋ"
+          },
+          {
+            "char": "變",
+            "reading": "ㄅㄧㄢˋ"
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "數量不變",
+      "subsection": "表示數量"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-027",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "完整十",
+      "template": "完整十",
+      "difficulty": "基礎",
+      "stem": "5個十是多少？",
+      "options": [
+        "50",
+        "15",
+        "5"
+      ],
+      "answer": "50",
+      "explanation": "10、20、30、40、50，共5個十。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 50,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "十",
+            "reading": "ㄕˊ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "多",
+            "reading": "ㄉㄨㄛ"
+          },
+          {
+            "char": "少",
+            "reading": "ㄕㄠˇ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "5",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "1",
+              "reading": ""
+            },
+            {
+              "char": "5",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "5",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "共",
+            "reading": "ㄍㄨㄥˋ"
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "十",
+            "reading": "ㄕˊ"
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "pending_formal_tens_ones_terminology",
+        "semantic": "within_unit_manual_review_variants_tagged",
+        "note": "正式幾個十／幾個一用語是否屬第1單元待核；不計驗收可用。"
+      },
+      "practiceFamily": "完整十",
+      "subsection": "表示數量"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-028",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "數字讀寫",
+      "template": "數字讀寫",
+      "difficulty": "基礎",
+      "stem": "四十六是哪個數？",
+      "options": [
+        "46",
+        "64",
+        "40"
+      ],
+      "answer": "46",
+      "explanation": "四十和六合起來是46。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 46,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "四",
+            "reading": "ㄙˋ"
+          },
+          {
+            "char": "十",
+            "reading": "ㄕˊ"
+          },
+          {
+            "char": "六",
+            "reading": "ㄌㄧㄡˋ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "哪",
+            "reading": "ㄋㄚˇ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˋ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "4",
+              "reading": ""
+            },
+            {
+              "char": "6",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "6",
+              "reading": ""
+            },
+            {
+              "char": "4",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "4",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "四",
+            "reading": "ㄙˋ"
+          },
+          {
+            "char": "十",
+            "reading": "ㄕˊ"
+          },
+          {
+            "char": "和",
+            "reading": "ㄏㄢˋ"
+          },
+          {
+            "char": "六",
+            "reading": "ㄌㄧㄡˋ"
+          },
+          {
+            "char": "合",
+            "reading": "ㄏㄜˊ"
+          },
+          {
+            "char": "起",
+            "reading": "ㄑㄧˇ"
+          },
+          {
+            "char": "來",
+            "reading": "ㄌㄞˊ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "6",
+            "reading": ""
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "數字讀寫",
+      "subsection": "數到50"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-029",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "錯誤辨識",
+      "template": "錯誤辨識",
+      "difficulty": "進階",
+      "stem": "每次多5，哪一排正確？",
+      "options": [
+        "15、20、25",
+        "15、16、17",
+        "15、25、35"
+      ],
+      "answer": "15、20、25",
+      "explanation": "15到20、20到25，都多5。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": null,
+      "art": null,
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "每",
+            "reading": "ㄇㄟˇ"
+          },
+          {
+            "char": "次",
+            "reading": "ㄘˋ"
+          },
+          {
+            "char": "多",
+            "reading": "ㄉㄨㄛ"
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "哪",
+            "reading": "ㄋㄚˇ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "排",
+            "reading": "ㄆㄞˊ"
+          },
+          {
+            "char": "正",
+            "reading": "ㄓㄥˋ"
+          },
+          {
+            "char": "確",
+            "reading": "ㄑㄩㄝˋ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "1",
+              "reading": ""
+            },
+            {
+              "char": "5",
+              "reading": ""
+            },
+            {
+              "char": "、",
+              "reading": ""
+            },
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            },
+            {
+              "char": "、",
+              "reading": ""
+            },
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "5",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "1",
+              "reading": ""
+            },
+            {
+              "char": "5",
+              "reading": ""
+            },
+            {
+              "char": "、",
+              "reading": ""
+            },
+            {
+              "char": "1",
+              "reading": ""
+            },
+            {
+              "char": "6",
+              "reading": ""
+            },
+            {
+              "char": "、",
+              "reading": ""
+            },
+            {
+              "char": "1",
+              "reading": ""
+            },
+            {
+              "char": "7",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "1",
+              "reading": ""
+            },
+            {
+              "char": "5",
+              "reading": ""
+            },
+            {
+              "char": "、",
+              "reading": ""
+            },
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "5",
+              "reading": ""
+            },
+            {
+              "char": "、",
+              "reading": ""
+            },
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "5",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "到",
+            "reading": "ㄉㄠˋ"
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "到",
+            "reading": "ㄉㄠˋ"
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "都",
+            "reading": "ㄉㄡ"
+          },
+          {
+            "char": "多",
+            "reading": "ㄉㄨㄛ"
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "錯誤辨識",
+      "subsection": "2個、5個、10個一數"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-030",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "數線",
+      "template": "數線",
+      "difficulty": "標準",
+      "stem": "數線每格差1，□是多少？",
+      "options": [
+        "33",
+        "34",
+        "31"
+      ],
+      "answer": "33",
+      "explanation": "32右邊一格是33。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-10",
+      "status": "draft",
+      "expectedNumeric": 33,
+      "art": {
+        "type": "numberLine",
+        "labels": [
+          "30",
+          "31",
+          "32",
+          "□",
+          "34"
+        ],
+        "step": 1,
+        "missingIndex": 3,
+        "start": 30
+      },
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "數",
+            "reading": "ㄕㄨˋ"
+          },
+          {
+            "char": "線",
+            "reading": "ㄒㄧㄢˋ"
+          },
+          {
+            "char": "每",
+            "reading": "ㄇㄟˇ"
+          },
+          {
+            "char": "格",
+            "reading": "ㄍㄜˊ"
+          },
+          {
+            "char": "差",
+            "reading": "ㄔㄚ"
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "□",
+            "reading": ""
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "多",
+            "reading": "ㄉㄨㄛ"
+          },
+          {
+            "char": "少",
+            "reading": "ㄕㄠˇ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "3",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "4",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "1",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "右",
+            "reading": "ㄧㄡˋ"
+          },
+          {
+            "char": "邊",
+            "reading": "ㄅㄧㄢ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "格",
+            "reading": "ㄍㄜˊ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "數線",
+      "subsection": "數到50"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-031",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "十格圖數量",
+      "template": "十格數量",
+      "difficulty": "標準",
+      "stem": "圖中塗色的格子共有幾格？",
+      "options": [
+        "27",
+        "23",
+        "30"
+      ],
+      "answer": "27",
+      "explanation": "每排10格，兩排是20格，再數7格，共27格。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-11",
+      "status": "draft",
+      "expectedNumeric": 27,
+      "art": {
+        "type": "frames",
+        "filled": [
+          10,
+          10,
+          7
+        ],
+        "perFrame": 10
+      },
+      "subsection": "表示數量",
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "圖",
+            "reading": "ㄊㄨˊ"
+          },
+          {
+            "char": "中",
+            "reading": "ㄓㄨㄥ"
+          },
+          {
+            "char": "塗",
+            "reading": "ㄊㄨˊ"
+          },
+          {
+            "char": "色",
+            "reading": "ㄙㄜˋ"
+          },
+          {
+            "char": "的",
+            "reading": "˙ㄉㄜ"
+          },
+          {
+            "char": "格",
+            "reading": "ㄍㄜˊ"
+          },
+          {
+            "char": "子",
+            "reading": "ㄗˇ"
+          },
+          {
+            "char": "共",
+            "reading": "ㄍㄨㄥˋ"
+          },
+          {
+            "char": "有",
+            "reading": "ㄧㄡˇ"
+          },
+          {
+            "char": "幾",
+            "reading": "ㄐㄧˇ"
+          },
+          {
+            "char": "格",
+            "reading": "ㄍㄜˊ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "7",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "3",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "每",
+            "reading": "ㄇㄟˇ"
+          },
+          {
+            "char": "排",
+            "reading": "ㄆㄞˊ"
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "格",
+            "reading": "ㄍㄜˊ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "兩",
+            "reading": "ㄌㄧㄤˇ"
+          },
+          {
+            "char": "排",
+            "reading": "ㄆㄞˊ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "格",
+            "reading": "ㄍㄜˊ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "再",
+            "reading": "ㄗㄞˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˇ"
+          },
+          {
+            "char": "7",
+            "reading": ""
+          },
+          {
+            "char": "格",
+            "reading": "ㄍㄜˊ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "共",
+            "reading": "ㄍㄨㄥˋ"
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "7",
+            "reading": ""
+          },
+          {
+            "char": "格",
+            "reading": "ㄍㄜˊ"
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "十格數量"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-032",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "成雙數數",
+      "template": "2個一數",
+      "difficulty": "標準",
+      "stem": "圖中的圓點共有幾個？",
+      "options": [
+        "11",
+        "6",
+        "10"
+      ],
+      "answer": "11",
+      "explanation": "每組2個：2、4、6、8、10，再數1個是11個。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-11",
+      "status": "draft",
+      "expectedNumeric": 11,
+      "art": {
+        "type": "groups",
+        "groups": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      "subsection": "2個、5個、10個一數",
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "圖",
+            "reading": "ㄊㄨˊ"
+          },
+          {
+            "char": "中",
+            "reading": "ㄓㄨㄥ"
+          },
+          {
+            "char": "的",
+            "reading": "˙ㄉㄜ"
+          },
+          {
+            "char": "圓",
+            "reading": "ㄩㄢˊ"
+          },
+          {
+            "char": "點",
+            "reading": "ㄉㄧㄢˇ"
+          },
+          {
+            "char": "共",
+            "reading": "ㄍㄨㄥˋ"
+          },
+          {
+            "char": "有",
+            "reading": "ㄧㄡˇ"
+          },
+          {
+            "char": "幾",
+            "reading": "ㄐㄧˇ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "1",
+              "reading": ""
+            },
+            {
+              "char": "1",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "6",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "1",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "每",
+            "reading": "ㄇㄟˇ"
+          },
+          {
+            "char": "組",
+            "reading": "ㄗㄨˇ"
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "：",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "6",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "8",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "再",
+            "reading": "ㄗㄞˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˇ"
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "2個一數"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-033",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "五個分組圖",
+      "template": "5個一數",
+      "difficulty": "標準",
+      "stem": "圖中的圓點共有幾個？",
+      "options": [
+        "35",
+        "7",
+        "30"
+      ],
+      "answer": "35",
+      "explanation": "每組5個，數5、10、15、20、25、30、35。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-11",
+      "status": "draft",
+      "expectedNumeric": 35,
+      "art": {
+        "type": "groups",
+        "groups": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "subsection": "2個、5個、10個一數",
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "圖",
+            "reading": "ㄊㄨˊ"
+          },
+          {
+            "char": "中",
+            "reading": "ㄓㄨㄥ"
+          },
+          {
+            "char": "的",
+            "reading": "˙ㄉㄜ"
+          },
+          {
+            "char": "圓",
+            "reading": "ㄩㄢˊ"
+          },
+          {
+            "char": "點",
+            "reading": "ㄉㄧㄢˇ"
+          },
+          {
+            "char": "共",
+            "reading": "ㄍㄨㄥˋ"
+          },
+          {
+            "char": "有",
+            "reading": "ㄧㄡˇ"
+          },
+          {
+            "char": "幾",
+            "reading": "ㄐㄧˇ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "5",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "7",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "3",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "每",
+            "reading": "ㄇㄟˇ"
+          },
+          {
+            "char": "組",
+            "reading": "ㄗㄨˇ"
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˇ"
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "0",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "5",
+            "reading": ""
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "5個一數"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-034",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "序數圖方向",
+      "template": "序數方向",
+      "difficulty": "標準",
+      "stem": "從右邊數，星星排在第幾個？",
+      "options": [
+        "4",
+        "6",
+        "5"
+      ],
+      "answer": "4",
+      "explanation": "從右邊數三個圓點，下一個星星是第4個。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-11",
+      "status": "draft",
+      "expectedNumeric": 4,
+      "art": {
+        "type": "ordinal",
+        "count": 9,
+        "marked": 5,
+        "mark": "star"
+      },
+      "subsection": "排在第幾個",
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "從",
+            "reading": "ㄘㄨㄥˊ"
+          },
+          {
+            "char": "右",
+            "reading": "ㄧㄡˋ"
+          },
+          {
+            "char": "邊",
+            "reading": "ㄅㄧㄢ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˇ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "星",
+            "reading": "ㄒㄧㄥ"
+          },
+          {
+            "char": "星",
+            "reading": "ㄒㄧㄥ"
+          },
+          {
+            "char": "排",
+            "reading": "ㄆㄞˊ"
+          },
+          {
+            "char": "在",
+            "reading": "ㄗㄞˋ"
+          },
+          {
+            "char": "第",
+            "reading": "ㄉㄧˋ"
+          },
+          {
+            "char": "幾",
+            "reading": "ㄐㄧˇ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "4",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "6",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "5",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "從",
+            "reading": "ㄘㄨㄥˊ"
+          },
+          {
+            "char": "右",
+            "reading": "ㄧㄡˋ"
+          },
+          {
+            "char": "邊",
+            "reading": "ㄅㄧㄢ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˇ"
+          },
+          {
+            "char": "三",
+            "reading": "ㄙㄢ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "圓",
+            "reading": "ㄩㄢˊ"
+          },
+          {
+            "char": "點",
+            "reading": "ㄉㄧㄢˇ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "下",
+            "reading": "ㄒㄧㄚˋ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "星",
+            "reading": "ㄒㄧㄥ"
+          },
+          {
+            "char": "星",
+            "reading": "ㄒㄧㄥ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "第",
+            "reading": "ㄉㄧˋ"
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "序數方向"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-035",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "第幾個和幾個圖",
+      "template": "幾個與第幾個",
+      "difficulty": "基礎",
+      "stem": "從左邊起，塗色的共有幾個？",
+      "options": [
+        "3",
+        "1",
+        "8"
+      ],
+      "answer": "3",
+      "explanation": "塗色的是第1、2、3個，共3個。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-11",
+      "status": "draft",
+      "expectedNumeric": 3,
+      "art": {
+        "type": "ordinal",
+        "count": 8,
+        "colored": [
+          0,
+          1,
+          2
+        ]
+      },
+      "subsection": "排在第幾個",
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "從",
+            "reading": "ㄘㄨㄥˊ"
+          },
+          {
+            "char": "左",
+            "reading": "ㄗㄨㄛˇ"
+          },
+          {
+            "char": "邊",
+            "reading": "ㄅㄧㄢ"
+          },
+          {
+            "char": "起",
+            "reading": "ㄑㄧˇ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "塗",
+            "reading": "ㄊㄨˊ"
+          },
+          {
+            "char": "色",
+            "reading": "ㄙㄜˋ"
+          },
+          {
+            "char": "的",
+            "reading": "˙ㄉㄜ"
+          },
+          {
+            "char": "共",
+            "reading": "ㄍㄨㄥˋ"
+          },
+          {
+            "char": "有",
+            "reading": "ㄧㄡˇ"
+          },
+          {
+            "char": "幾",
+            "reading": "ㄐㄧˇ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "3",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "1",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "8",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "塗",
+            "reading": "ㄊㄨˊ"
+          },
+          {
+            "char": "色",
+            "reading": "ㄙㄜˋ"
+          },
+          {
+            "char": "的",
+            "reading": "˙ㄉㄜ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "第",
+            "reading": "ㄉㄧˋ"
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "共",
+            "reading": "ㄍㄨㄥˋ"
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "幾個與第幾個"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-036",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "間距與數量",
+      "template": "數量不變",
+      "difficulty": "基礎",
+      "stem": "哪一排圓點比較多？",
+      "options": [
+        "一樣多",
+        "上排",
+        "下排"
+      ],
+      "answer": "一樣多",
+      "explanation": "兩排都是6個，距離拉開，數量也不變。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-11",
+      "status": "draft",
+      "expectedNumeric": null,
+      "art": {
+        "type": "spacing",
+        "counts": [
+          6,
+          6
+        ]
+      },
+      "subsection": "比大小",
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "哪",
+            "reading": "ㄋㄚˇ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "排",
+            "reading": "ㄆㄞˊ"
+          },
+          {
+            "char": "圓",
+            "reading": "ㄩㄢˊ"
+          },
+          {
+            "char": "點",
+            "reading": "ㄉㄧㄢˇ"
+          },
+          {
+            "char": "比",
+            "reading": "ㄅㄧˇ"
+          },
+          {
+            "char": "較",
+            "reading": "ㄐㄧㄠˋ"
+          },
+          {
+            "char": "多",
+            "reading": "ㄉㄨㄛ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "一",
+              "reading": "ㄧ"
+            },
+            {
+              "char": "樣",
+              "reading": "ㄧㄤˋ"
+            },
+            {
+              "char": "多",
+              "reading": "ㄉㄨㄛ"
+            }
+          ],
+          [
+            {
+              "char": "上",
+              "reading": "ㄕㄤˋ"
+            },
+            {
+              "char": "排",
+              "reading": "ㄆㄞˊ"
+            }
+          ],
+          [
+            {
+              "char": "下",
+              "reading": "ㄒㄧㄚˋ"
+            },
+            {
+              "char": "排",
+              "reading": "ㄆㄞˊ"
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "兩",
+            "reading": "ㄌㄧㄤˇ"
+          },
+          {
+            "char": "排",
+            "reading": "ㄆㄞˊ"
+          },
+          {
+            "char": "都",
+            "reading": "ㄉㄡ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "6",
+            "reading": ""
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "距",
+            "reading": "ㄐㄩˋ"
+          },
+          {
+            "char": "離",
+            "reading": "ㄌㄧˊ"
+          },
+          {
+            "char": "拉",
+            "reading": "ㄌㄚ"
+          },
+          {
+            "char": "開",
+            "reading": "ㄎㄞ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˋ"
+          },
+          {
+            "char": "量",
+            "reading": "ㄌㄧㄤˋ"
+          },
+          {
+            "char": "也",
+            "reading": "ㄧㄝˇ"
+          },
+          {
+            "char": "不",
+            "reading": "ㄅㄨˋ"
+          },
+          {
+            "char": "變",
+            "reading": "ㄅㄧㄢˋ"
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "數量不變"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-037",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "圖量比較",
+      "template": "比較",
+      "difficulty": "標準",
+      "stem": "哪張卡片的圓點比較少？",
+      "options": [
+        "左邊",
+        "右邊",
+        "一樣多"
+      ],
+      "answer": "左邊",
+      "explanation": "左邊28個，右邊31個，28比31小。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-11",
+      "status": "draft",
+      "expectedNumeric": null,
+      "art": {
+        "type": "compare",
+        "counts": [
+          28,
+          31
+        ]
+      },
+      "subsection": "比大小",
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "哪",
+            "reading": "ㄋㄚˇ"
+          },
+          {
+            "char": "張",
+            "reading": "ㄓㄤ"
+          },
+          {
+            "char": "卡",
+            "reading": "ㄎㄚˇ"
+          },
+          {
+            "char": "片",
+            "reading": "ㄆㄧㄢˋ"
+          },
+          {
+            "char": "的",
+            "reading": "˙ㄉㄜ"
+          },
+          {
+            "char": "圓",
+            "reading": "ㄩㄢˊ"
+          },
+          {
+            "char": "點",
+            "reading": "ㄉㄧㄢˇ"
+          },
+          {
+            "char": "比",
+            "reading": "ㄅㄧˇ"
+          },
+          {
+            "char": "較",
+            "reading": "ㄐㄧㄠˋ"
+          },
+          {
+            "char": "少",
+            "reading": "ㄕㄠˇ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "左",
+              "reading": "ㄗㄨㄛˇ"
+            },
+            {
+              "char": "邊",
+              "reading": "ㄅㄧㄢ"
+            }
+          ],
+          [
+            {
+              "char": "右",
+              "reading": "ㄧㄡˋ"
+            },
+            {
+              "char": "邊",
+              "reading": "ㄅㄧㄢ"
+            }
+          ],
+          [
+            {
+              "char": "一",
+              "reading": "ㄧ"
+            },
+            {
+              "char": "樣",
+              "reading": "ㄧㄤˋ"
+            },
+            {
+              "char": "多",
+              "reading": "ㄉㄨㄛ"
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "左",
+            "reading": "ㄗㄨㄛˇ"
+          },
+          {
+            "char": "邊",
+            "reading": "ㄅㄧㄢ"
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "8",
+            "reading": ""
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "右",
+            "reading": "ㄧㄡˋ"
+          },
+          {
+            "char": "邊",
+            "reading": "ㄅㄧㄢ"
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "8",
+            "reading": ""
+          },
+          {
+            "char": "比",
+            "reading": "ㄅㄧˇ"
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "小",
+            "reading": "ㄒㄧㄠˇ"
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "比較"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-038",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "倒數圖缺項",
+      "template": "倒數",
+      "difficulty": "標準",
+      "stem": "跟著箭頭倒數，□是多少？",
+      "options": [
+        "42",
+        "44",
+        "40"
+      ],
+      "answer": "42",
+      "explanation": "44、43、42、41，每次少1。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-11",
+      "status": "draft",
+      "expectedNumeric": 42,
+      "art": {
+        "type": "path",
+        "labels": [
+          "44",
+          "43",
+          "□",
+          "41"
+        ],
+        "start": 44,
+        "step": -1,
+        "missingIndex": 2
+      },
+      "subsection": "數到50",
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "跟",
+            "reading": "ㄍㄣ"
+          },
+          {
+            "char": "著",
+            "reading": "˙ㄓㄜ"
+          },
+          {
+            "char": "箭",
+            "reading": "ㄐㄧㄢˋ"
+          },
+          {
+            "char": "頭",
+            "reading": "ㄊㄡˊ"
+          },
+          {
+            "char": "倒",
+            "reading": "ㄉㄠˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˇ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "□",
+            "reading": ""
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "多",
+            "reading": "ㄉㄨㄛ"
+          },
+          {
+            "char": "少",
+            "reading": "ㄕㄠˇ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "4",
+              "reading": ""
+            },
+            {
+              "char": "2",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "4",
+              "reading": ""
+            },
+            {
+              "char": "4",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "4",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "、",
+            "reading": ""
+          },
+          {
+            "char": "4",
+            "reading": ""
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "每",
+            "reading": "ㄇㄟˇ"
+          },
+          {
+            "char": "次",
+            "reading": "ㄘˋ"
+          },
+          {
+            "char": "少",
+            "reading": "ㄕㄠˇ"
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "倒數"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-039",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "數列漏項圖",
+      "template": "順數漏項",
+      "difficulty": "進階",
+      "stem": "從左到右一個一數，漏了哪個數？",
+      "options": [
+        "23",
+        "20",
+        "26"
+      ],
+      "answer": "23",
+      "explanation": "22的下一個數是23，圖中漏了23。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-11",
+      "status": "draft",
+      "expectedNumeric": 23,
+      "art": {
+        "type": "cards",
+        "labels": [
+          "21",
+          "22",
+          "24",
+          "25"
+        ]
+      },
+      "subsection": "數到50",
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "從",
+            "reading": "ㄘㄨㄥˊ"
+          },
+          {
+            "char": "左",
+            "reading": "ㄗㄨㄛˇ"
+          },
+          {
+            "char": "到",
+            "reading": "ㄉㄠˋ"
+          },
+          {
+            "char": "右",
+            "reading": "ㄧㄡˋ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˇ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "漏",
+            "reading": "ㄌㄡˋ"
+          },
+          {
+            "char": "了",
+            "reading": "˙ㄌㄜ"
+          },
+          {
+            "char": "哪",
+            "reading": "ㄋㄚˇ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˋ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "3",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "0",
+              "reading": ""
+            }
+          ],
+          [
+            {
+              "char": "2",
+              "reading": ""
+            },
+            {
+              "char": "6",
+              "reading": ""
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "的",
+            "reading": "˙ㄉㄜ"
+          },
+          {
+            "char": "下",
+            "reading": "ㄒㄧㄚˋ"
+          },
+          {
+            "char": "一",
+            "reading": "ㄧ"
+          },
+          {
+            "char": "個",
+            "reading": "ㄍㄜˋ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˋ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "圖",
+            "reading": "ㄊㄨˊ"
+          },
+          {
+            "char": "中",
+            "reading": "ㄓㄨㄥ"
+          },
+          {
+            "char": "漏",
+            "reading": "ㄌㄡˋ"
+          },
+          {
+            "char": "了",
+            "reading": "˙ㄌㄜ"
+          },
+          {
+            "char": "2",
+            "reading": ""
+          },
+          {
+            "char": "3",
+            "reading": ""
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "順數漏項"
+    },
+    {
+      "id": "s115-s2-g1-math-count50-040",
+      "unitId": "s115-s2-g1-k-math-u01",
+      "type": "生活數字用途",
+      "template": "數字用途",
+      "difficulty": "基礎",
+      "stem": "卡片的18表示什麼？",
+      "options": [
+        "第18號",
+        "18個人",
+        "18歲"
+      ],
+      "answer": "第18號",
+      "explanation": "座號18是第18號，不是人數，也不是年齡。",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "checkedAt": "2026-12-11",
+      "status": "draft",
+      "expectedNumeric": null,
+      "art": {
+        "type": "badge",
+        "label": "座號",
+        "number": 18
+      },
+      "subsection": "排在第幾個",
+      "zhuyin": {
+        "stem": [
+          {
+            "char": "卡",
+            "reading": "ㄎㄚˇ"
+          },
+          {
+            "char": "片",
+            "reading": "ㄆㄧㄢˋ"
+          },
+          {
+            "char": "的",
+            "reading": "˙ㄉㄜ"
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "8",
+            "reading": ""
+          },
+          {
+            "char": "表",
+            "reading": "ㄅㄧㄠˇ"
+          },
+          {
+            "char": "示",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "什",
+            "reading": "ㄕㄣˊ"
+          },
+          {
+            "char": "麼",
+            "reading": "˙ㄇㄜ"
+          },
+          {
+            "char": "？",
+            "reading": ""
+          }
+        ],
+        "options": [
+          [
+            {
+              "char": "第",
+              "reading": "ㄉㄧˋ"
+            },
+            {
+              "char": "1",
+              "reading": ""
+            },
+            {
+              "char": "8",
+              "reading": ""
+            },
+            {
+              "char": "號",
+              "reading": "ㄏㄠˋ"
+            }
+          ],
+          [
+            {
+              "char": "1",
+              "reading": ""
+            },
+            {
+              "char": "8",
+              "reading": ""
+            },
+            {
+              "char": "個",
+              "reading": "ㄍㄜˋ"
+            },
+            {
+              "char": "人",
+              "reading": "ㄖㄣˊ"
+            }
+          ],
+          [
+            {
+              "char": "1",
+              "reading": ""
+            },
+            {
+              "char": "8",
+              "reading": ""
+            },
+            {
+              "char": "歲",
+              "reading": "ㄙㄨㄟˋ"
+            }
+          ]
+        ],
+        "explanation": [
+          {
+            "char": "座",
+            "reading": "ㄗㄨㄛˋ"
+          },
+          {
+            "char": "號",
+            "reading": "ㄏㄠˋ"
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "8",
+            "reading": ""
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "第",
+            "reading": "ㄉㄧˋ"
+          },
+          {
+            "char": "1",
+            "reading": ""
+          },
+          {
+            "char": "8",
+            "reading": ""
+          },
+          {
+            "char": "號",
+            "reading": "ㄏㄠˋ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "不",
+            "reading": "ㄅㄨˋ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "人",
+            "reading": "ㄖㄣˊ"
+          },
+          {
+            "char": "數",
+            "reading": "ㄕㄨˋ"
+          },
+          {
+            "char": "，",
+            "reading": ""
+          },
+          {
+            "char": "也",
+            "reading": "ㄧㄝˇ"
+          },
+          {
+            "char": "不",
+            "reading": "ㄅㄨˋ"
+          },
+          {
+            "char": "是",
+            "reading": "ㄕˋ"
+          },
+          {
+            "char": "年",
+            "reading": "ㄋㄧㄢˊ"
+          },
+          {
+            "char": "齡",
+            "reading": "ㄌㄧㄥˊ"
+          },
+          {
+            "char": "。",
+            "reading": ""
+          }
+        ]
+      },
+      "review": {
+        "answer": "checked",
+        "reading": "數／倒數語境人工核對；其餘逐字注音非空檢查通過，完整辭典複審待續",
+        "curriculum": "annual_outline_verified_formal_book_pending",
+        "semantic": "within_unit_manual_review_variants_tagged"
+      },
+      "practiceFamily": "數字用途"
+    }
+  ]
+}

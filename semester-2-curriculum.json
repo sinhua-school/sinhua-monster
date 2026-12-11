@@ -1,0 +1,939 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-11",
+  "sources": [
+    {
+      "id": "knsh-115-math-low",
+      "url": "https://945cloud.knsh.com.tw/show/E/expo/pic/textbook_levels_low/115%281%29%E6%95%B8%E5%AD%B8%E7%89%B9%E5%88%8A.pdf",
+      "checkedAt": "2026-12-11",
+      "title": "康軒115數學特刊",
+      "locator": "印刷頁10（一下）、11（二下）",
+      "status": "出版社年度特刊目錄已核；115下正式課本異動待核"
+    },
+    {
+      "id": "moe-countdown",
+      "title": "教育部簡編本：倒數計時",
+      "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=7704&la=0&powerMode=0",
+      "checkedAt": "2026-12-11",
+      "use": "倒數的數讀ㄕㄨˇ，非倒數數學名詞"
+    }
+  ],
+  "candidates": [
+    {
+      "grade": 4,
+      "publisher": "南一",
+      "subject": "math",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 4,
+      "publisher": "翰林",
+      "subject": "math",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 5,
+      "publisher": "南一",
+      "subject": "math",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 5,
+      "publisher": "翰林",
+      "subject": "math",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 6,
+      "publisher": "南一",
+      "subject": "math",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 6,
+      "publisher": "康軒",
+      "subject": "math",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 1,
+      "publisher": "康軒",
+      "subject": "math",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "outline_verified_release_pending",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 2,
+      "publisher": "康軒",
+      "subject": "math",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "outline_verified_release_pending",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 3,
+      "publisher": "康軒",
+      "subject": "math",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 3,
+      "publisher": "南一",
+      "subject": "math",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 4,
+      "publisher": "康軒",
+      "subject": "science",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 4,
+      "publisher": "翰林",
+      "subject": "science",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 5,
+      "publisher": "康軒",
+      "subject": "science",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 5,
+      "publisher": "翰林",
+      "subject": "science",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 6,
+      "publisher": "康軒",
+      "subject": "science",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 6,
+      "publisher": "翰林",
+      "subject": "science",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 4,
+      "publisher": "康軒",
+      "subject": "social",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 4,
+      "publisher": "翰林",
+      "subject": "social",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 5,
+      "publisher": "康軒",
+      "subject": "social",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 5,
+      "publisher": "翰林",
+      "subject": "social",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 6,
+      "publisher": "康軒",
+      "subject": "social",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 6,
+      "publisher": "南一",
+      "subject": "social",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 6,
+      "publisher": "翰林",
+      "subject": "social",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 3,
+      "publisher": "康軒",
+      "subject": "science",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 3,
+      "publisher": "翰林",
+      "subject": "science",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 3,
+      "publisher": "康軒",
+      "subject": "social",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 3,
+      "publisher": "翰林",
+      "subject": "social",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄及單元重點"
+    },
+    {
+      "grade": 4,
+      "publisher": "南一",
+      "subject": "zh",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+    },
+    {
+      "grade": 4,
+      "publisher": "康軒",
+      "subject": "zh",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+    },
+    {
+      "grade": 4,
+      "publisher": "翰林",
+      "subject": "zh",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+    },
+    {
+      "grade": 5,
+      "publisher": "南一",
+      "subject": "zh",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+    },
+    {
+      "grade": 5,
+      "publisher": "康軒",
+      "subject": "zh",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+    },
+    {
+      "grade": 5,
+      "publisher": "翰林",
+      "subject": "zh",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+    },
+    {
+      "grade": 6,
+      "publisher": "南一",
+      "subject": "zh",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+    },
+    {
+      "grade": 6,
+      "publisher": "康軒",
+      "subject": "zh",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+    },
+    {
+      "grade": 1,
+      "publisher": "南一",
+      "subject": "zh",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+    },
+    {
+      "grade": 2,
+      "publisher": "康軒",
+      "subject": "zh",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+    },
+    {
+      "grade": 2,
+      "publisher": "翰林",
+      "subject": "zh",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+    },
+    {
+      "grade": 3,
+      "publisher": "康軒",
+      "subject": "zh",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+    },
+    {
+      "grade": 3,
+      "publisher": "南一",
+      "subject": "zh",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "latest main existing mapping",
+      "status": "pending_outline",
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+    }
+  ],
+  "units": [
+    {
+      "id": "s115-s2-g1-k-math-u01",
+      "grade": 1,
+      "semester": 2,
+      "schoolYear": 115,
+      "publisher": "康軒",
+      "subject": "math",
+      "order": 1,
+      "title": "50以內的數",
+      "subsections": [
+        "數到50",
+        "2個、5個、10個一數",
+        "表示數量",
+        "排在第幾個",
+        "比大小"
+      ],
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "status": "outline_verified_release_pending",
+      "target": 80,
+      "existing": 0,
+      "addedDraft": 40,
+      "approvedShared": 0,
+      "accepted": 0,
+      "gap": 80,
+      "release": "not_deployed",
+      "draftGap": 40
+    },
+    {
+      "id": "s115-s2-g1-k-math-u02",
+      "grade": 1,
+      "semester": 2,
+      "schoolYear": 115,
+      "publisher": "康軒",
+      "subject": "math",
+      "order": 2,
+      "title": "18以內的加法",
+      "subsections": [
+        "基本加法",
+        "交換加數",
+        "加法算式的規律"
+      ],
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "status": "outline_verified_release_pending",
+      "target": 80,
+      "existing": 0,
+      "addedDraft": 0,
+      "approvedShared": 0,
+      "accepted": 0,
+      "gap": 80,
+      "release": "not_deployed"
+    },
+    {
+      "id": "s115-s2-g1-k-math-u03",
+      "grade": 1,
+      "semester": 2,
+      "schoolYear": 115,
+      "publisher": "康軒",
+      "subject": "math",
+      "order": 3,
+      "title": "圖形與分類",
+      "subsections": [
+        "形狀大小一樣的圖形",
+        "排圖形",
+        "分類活動",
+        "做紀錄和統計表"
+      ],
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "status": "outline_verified_release_pending",
+      "target": 80,
+      "existing": 0,
+      "addedDraft": 0,
+      "approvedShared": 0,
+      "accepted": 0,
+      "gap": 80,
+      "release": "not_deployed"
+    },
+    {
+      "id": "s115-s2-g1-k-math-u04",
+      "grade": 1,
+      "semester": 2,
+      "schoolYear": 115,
+      "publisher": "康軒",
+      "subject": "math",
+      "order": 4,
+      "title": "18以內的減法",
+      "subsections": [
+        "基本減法",
+        "加加減減",
+        "減法算式的規律",
+        "減法心算卡"
+      ],
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "status": "outline_verified_release_pending",
+      "target": 80,
+      "existing": 0,
+      "addedDraft": 0,
+      "approvedShared": 0,
+      "accepted": 0,
+      "gap": 80,
+      "release": "not_deployed"
+    },
+    {
+      "id": "s115-s2-g1-k-math-u05",
+      "grade": 1,
+      "semester": 2,
+      "schoolYear": 115,
+      "publisher": "康軒",
+      "subject": "math",
+      "order": 5,
+      "title": "有多長",
+      "subsections": [
+        "長度的比較一",
+        "長度的比較二",
+        "長度的加減"
+      ],
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "status": "outline_verified_release_pending",
+      "target": 80,
+      "existing": 0,
+      "addedDraft": 0,
+      "approvedShared": 0,
+      "accepted": 0,
+      "gap": 80,
+      "release": "not_deployed"
+    },
+    {
+      "id": "s115-s2-g1-k-math-u06",
+      "grade": 1,
+      "semester": 2,
+      "schoolYear": 115,
+      "publisher": "康軒",
+      "subject": "math",
+      "order": 6,
+      "title": "100以內的數",
+      "subsections": [
+        "往上數到100",
+        "從100往下數",
+        "個位和十位",
+        "比大小",
+        "百數表"
+      ],
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "status": "outline_verified_release_pending",
+      "target": 80,
+      "existing": 0,
+      "addedDraft": 0,
+      "approvedShared": 0,
+      "accepted": 0,
+      "gap": 80,
+      "release": "not_deployed"
+    },
+    {
+      "id": "s115-s2-g1-k-math-u07",
+      "grade": 1,
+      "semester": 2,
+      "schoolYear": 115,
+      "publisher": "康軒",
+      "subject": "math",
+      "order": 7,
+      "title": "認識錢幣",
+      "subsections": [
+        "1元5元10元",
+        "50元100元",
+        "有多少元",
+        "買東西"
+      ],
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "status": "outline_verified_release_pending",
+      "target": 80,
+      "existing": 0,
+      "addedDraft": 0,
+      "approvedShared": 0,
+      "accepted": 0,
+      "gap": 80,
+      "release": "not_deployed"
+    },
+    {
+      "id": "s115-s2-g1-k-math-u08",
+      "grade": 1,
+      "semester": 2,
+      "schoolYear": 115,
+      "publisher": "康軒",
+      "subject": "math",
+      "order": 8,
+      "title": "二位數的加減",
+      "subsections": [
+        "不進位加法",
+        "進位加法",
+        "不退位減法",
+        "退位減法"
+      ],
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "status": "outline_verified_release_pending",
+      "target": 80,
+      "existing": 0,
+      "addedDraft": 0,
+      "approvedShared": 0,
+      "accepted": 0,
+      "gap": 80,
+      "release": "not_deployed"
+    },
+    {
+      "id": "s115-s2-g1-k-math-u09",
+      "grade": 1,
+      "semester": 2,
+      "schoolYear": 115,
+      "publisher": "康軒",
+      "subject": "math",
+      "order": 9,
+      "title": "幾月幾日星期幾",
+      "subsections": [
+        "日曆和月曆",
+        "日期的先後順序"
+      ],
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "status": "outline_verified_release_pending",
+      "target": 80,
+      "existing": 0,
+      "addedDraft": 0,
+      "approvedShared": 0,
+      "accepted": 0,
+      "gap": 80,
+      "release": "not_deployed"
+    },
+    {
+      "id": "s115-s2-g2-k-math-u01",
+      "grade": 2,
+      "semester": 2,
+      "schoolYear": 115,
+      "publisher": "康軒",
+      "subject": "math",
+      "order": 1,
+      "title": "1000以內的數",
+      "subsections": [
+        "數到1000",
+        "幾個百幾個十幾個一",
+        "認識及使用錢幣",
+        "比大小"
+      ],
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "status": "outline_verified_release_pending",
+      "target": 80,
+      "existing": 0,
+      "addedDraft": 0,
+      "approvedShared": 0,
+      "accepted": 0,
+      "gap": 80,
+      "release": "not_deployed"
+    },
+    {
+      "id": "s115-s2-g2-k-math-u02",
+      "grade": 2,
+      "semester": 2,
+      "schoolYear": 115,
+      "publisher": "康軒",
+      "subject": "math",
+      "order": 2,
+      "title": "三位數的加減",
+      "subsections": [
+        "加法",
+        "減法",
+        "應用問題",
+        "估算"
+      ],
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "status": "outline_verified_release_pending",
+      "target": 80,
+      "existing": 0,
+      "addedDraft": 0,
+      "approvedShared": 0,
+      "accepted": 0,
+      "gap": 80,
+      "release": "not_deployed"
+    },
+    {
+      "id": "s115-s2-g2-k-math-u03",
+      "grade": 2,
+      "semester": 2,
+      "schoolYear": 115,
+      "publisher": "康軒",
+      "subject": "math",
+      "order": 3,
+      "title": "平面圖形",
+      "subsections": [
+        "邊角頂點",
+        "正三角形正方形長方形",
+        "周界",
+        "周界實測與計算"
+      ],
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "status": "outline_verified_release_pending",
+      "target": 80,
+      "existing": 0,
+      "addedDraft": 0,
+      "approvedShared": 0,
+      "accepted": 0,
+      "gap": 80,
+      "release": "not_deployed"
+    },
+    {
+      "id": "s115-s2-g2-k-math-u04",
+      "grade": 2,
+      "semester": 2,
+      "schoolYear": 115,
+      "publisher": "康軒",
+      "subject": "math",
+      "order": 4,
+      "title": "年月日",
+      "subsections": [
+        "認識年月日",
+        "年月換算",
+        "共有多少天",
+        "幾月幾日",
+        "1星期"
+      ],
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "status": "outline_verified_release_pending",
+      "target": 80,
+      "existing": 0,
+      "addedDraft": 0,
+      "approvedShared": 0,
+      "accepted": 0,
+      "gap": 80,
+      "release": "not_deployed"
+    },
+    {
+      "id": "s115-s2-g2-k-math-u05",
+      "grade": 2,
+      "semester": 2,
+      "schoolYear": 115,
+      "publisher": "康軒",
+      "subject": "math",
+      "order": 5,
+      "title": "乘法",
+      "subsections": [
+        "10的乘法",
+        "1與0的乘法",
+        "乘法的關係"
+      ],
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "status": "outline_verified_release_pending",
+      "target": 80,
+      "existing": 0,
+      "addedDraft": 0,
+      "approvedShared": 0,
+      "accepted": 0,
+      "gap": 80,
+      "release": "not_deployed"
+    },
+    {
+      "id": "s115-s2-g2-k-math-u06",
+      "grade": 2,
+      "semester": 2,
+      "schoolYear": 115,
+      "publisher": "康軒",
+      "subject": "math",
+      "order": 6,
+      "title": "兩步驟應用問題",
+      "subsections": [
+        "先乘再加",
+        "先乘再減",
+        "先加再乘",
+        "先減再乘"
+      ],
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "status": "outline_verified_release_pending",
+      "target": 80,
+      "existing": 0,
+      "addedDraft": 0,
+      "approvedShared": 0,
+      "accepted": 0,
+      "gap": 80,
+      "release": "not_deployed"
+    },
+    {
+      "id": "s115-s2-g2-k-math-u07",
+      "grade": 2,
+      "semester": 2,
+      "schoolYear": 115,
+      "publisher": "康軒",
+      "subject": "math",
+      "order": 7,
+      "title": "公尺和公分",
+      "subsections": [
+        "公尺",
+        "公尺公分換算",
+        "長度計算"
+      ],
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "status": "outline_verified_release_pending",
+      "target": 80,
+      "existing": 0,
+      "addedDraft": 0,
+      "approvedShared": 0,
+      "accepted": 0,
+      "gap": 80,
+      "release": "not_deployed"
+    },
+    {
+      "id": "s115-s2-g2-k-math-u08",
+      "grade": 2,
+      "semester": 2,
+      "schoolYear": 115,
+      "publisher": "康軒",
+      "subject": "math",
+      "order": 8,
+      "title": "分類與立體形體",
+      "subsections": [
+        "先大分類再小分類",
+        "正方體和長方體"
+      ],
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "status": "outline_verified_release_pending",
+      "target": 80,
+      "existing": 0,
+      "addedDraft": 0,
+      "approvedShared": 0,
+      "accepted": 0,
+      "gap": 80,
+      "release": "not_deployed"
+    },
+    {
+      "id": "s115-s2-g2-k-math-u09",
+      "grade": 2,
+      "semester": 2,
+      "schoolYear": 115,
+      "publisher": "康軒",
+      "subject": "math",
+      "order": 9,
+      "title": "分分看",
+      "subsections": [
+        "分裝",
+        "認識平分",
+        "平分活動"
+      ],
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "status": "outline_verified_release_pending",
+      "target": 80,
+      "existing": 0,
+      "addedDraft": 0,
+      "approvedShared": 0,
+      "accepted": 0,
+      "gap": 80,
+      "release": "not_deployed"
+    },
+    {
+      "id": "s115-s2-g2-k-math-u10",
+      "grade": 2,
+      "semester": 2,
+      "schoolYear": 115,
+      "publisher": "康軒",
+      "subject": "math",
+      "order": 10,
+      "title": "分數",
+      "subsections": [
+        "平分",
+        "幾分之一",
+        "比大小"
+      ],
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "status": "outline_verified_release_pending",
+      "target": 80,
+      "existing": 0,
+      "addedDraft": 0,
+      "approvedShared": 0,
+      "accepted": 0,
+      "gap": 80,
+      "release": "not_deployed"
+    }
+  ],
+  "sharedMappings": [],
+  "releaseVerification": {
+    "checkedAt": "2026-12-11",
+    "mainBase": "86f37ed2a3d838bf4eee04bc0e1daaf8a97c4128",
+    "scope": "115出版社年度架構；未宣稱115下正式課本完整核定",
+    "crossPublisherApproved": false
+  }
+}
