@@ -1,0 +1,9 @@
+const assert=require('node:assert/strict'),{create,KEY}=require('./park-ledger.js');
+const map=new Map([['legacy-rank','unchanged']]);let fail=false;const storage={getItem:k=>map.get(k)??null,setItem:(k,v)=>{if(fail)throw Error('quota');map.set(k,v)}};let p=create(storage);
+assert.equal(p.construction().rounds,0);assert(p.construction().stages.every(s=>!s.unlocked));
+for(let i=0;i<15;i++){assert(p.finish({id:'r'+i,finished:true,completed:5}));assert(!p.finish({id:'r'+i,finished:true,completed:5}));assert(p.correction({roundId:'r'+i,questionId:'q',correct:true,wasWrong:true}));assert.equal(p.construction().rounds,i+1);const s=p.construction().stages;assert.deepEqual(s.map(x=>x.unlocked),[i+1>=3,i+1>=8,i+1>=15]);p=create(storage);assert.equal(p.construction().rounds,i+1)}
+assert.equal(p.snapshot().stamps,30);assert(!p.finish({id:'review',finished:true,review:true,completed:5}));assert(!p.finish({id:'short',finished:true,completed:4}));assert(!p.finish({id:'incomplete',finished:false,completed:5}));assert.equal(p.construction().rounds,15);
+fail=true;assert(!p.finish({id:'retry',finished:true,completed:5}));assert.equal(p.construction().rounds,15);fail=false;assert(p.finish({id:'retry',finished:true,completed:5}));assert.equal(p.construction().rounds,16);assert.equal(map.get('legacy-rank'),'unchanged');
+const before=map.get(KEY);assert(p.equip(0,true));assert.equal(p.construction().rounds,16);assert.equal(create(storage).construction().rounds,16);
+map.set(KEY,'broken');assert(create(storage).construction().blocked);assert.equal(map.get(KEY),'broken');const denied=create({getItem(){throw Error()},setItem(){throw Error()}});assert(denied.construction().blocked);
+console.log('PASS construction thresholds 3/8/15, legacy awards, duplicate/reload, corrections excluded, short/review/unfinished excluded, quota retry, equipment independence, corrupt/denied storage, old ranking preserved');

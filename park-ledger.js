@@ -18,6 +18,7 @@ function create(storage){
   finish:r=>!!r&&r.finished===true&&r.review!==true&&Number.isSafeInteger(r.completed)&&r.completed>=5&&award('round',r.id),
   correction:r=>!!r&&r.correct===true&&r.wasWrong===true&&typeof r.roundId==='string'&&typeof r.questionId==='string'&&award('correction',JSON.stringify([r.roundId,r.questionId])),
   equip:(member,on)=>{if(blocked||!sync())return false;if(!Number.isInteger(member)||member<0||member>=6||typeof on!=='boolean'||(on&&state.stamps<costs[member]))return false;const next=structuredClone(state);next.equipped[member]=on;return write(next);},
+  construction:()=>{if(!sync())return {rounds:0,stages:[],blocked:true};const rounds=Object.keys(state.awards).filter(k=>k.startsWith('round:')).length;return {rounds,blocked:false,scope:'本機共用',stages:[{id:'lamp',name:'路燈',goal:3},{id:'flowers',name:'花圃',goal:8},{id:'house',name:'怪獸休息屋',goal:15}].map(s=>({...s,unlocked:rounds>=s.goal,remaining:Math.max(0,s.goal-rounds)}))};},
   costs:()=>costs.slice()
  };
 }
