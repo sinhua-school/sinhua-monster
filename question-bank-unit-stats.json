@@ -1,12 +1,13 @@
 {
-  "checkedAt": "2026-12-07",
-  "base": "7f44415",
+  "checkedAt": "2026-12-12",
+  "targetPerUnit": 40,
+  "base": "354a2e7",
   "method": "exact text/prompt/answer/proof dedup; not full curriculum or semantic audit",
   "summary": {
     "units": 158,
-    "atLeast80": 47,
-    "below80": 111,
-    "gap": 7303,
+    "atLeast40": 52,
+    "below40": 106,
+    "gap": 2962,
     "exactSharedGroups": 371
   },
   "units": [
@@ -21,7 +22,7 @@
       "existing": 24,
       "added": 0,
       "total": 24,
-      "gap": 56,
+      "gap": 16,
       "questionIds": [
         "g4nfinal6|3/2|化成帶分數",
         "g4nfinal6|2 又 1/2＝□/2|□ 裡填多少？",
@@ -74,7 +75,7 @@
       "existing": 24,
       "added": 0,
       "total": 24,
-      "gap": 56,
+      "gap": 16,
       "questionIds": [
         "g4nfinal7|月曆上，2 日的正下方|下週同一天是幾日？",
         "g4nfinal7|百數表每列 10 個數，22 的正下方|是多少？",
@@ -319,7 +320,7 @@
       "existing": 31,
       "added": 0,
       "total": 31,
-      "gap": 49,
+      "gap": 9,
       "questionIds": [
         "g4nfinal9|2.05＋0.8|答案是多少？",
         "g4nfinal9|2－0.25|答案是多少？",
@@ -379,7 +380,7 @@
       "existing": 24,
       "added": 0,
       "total": 24,
-      "gap": 56,
+      "gap": 16,
       "questionIds": [
         "g4nfinal10|2 公里 80 公尺|一共幾公尺？",
         "g4nfinal10|2 公里 800 公尺＋500 公尺|一共幾公尺？",
@@ -432,7 +433,7 @@
       "existing": 24,
       "added": 0,
       "total": 24,
-      "gap": 56,
+      "gap": 16,
       "questionIds": [
         "g4hfinal6|30÷10|商是多少？",
         "g4hfinal6|已裝滿 2 盒，還剩 1 個|全部裝完，至少需要幾個盒子？",
@@ -485,7 +486,7 @@
       "existing": 19,
       "added": 0,
       "total": 19,
-      "gap": 61,
+      "gap": 21,
       "questionIds": [
         "g4hfinal7|全等三角形中，AB 對應 DE，AB 長 2 公分|DE 長幾公分？",
         "g4hfinal7|全等三角形中，A 角對應 D 角，A 角 20 度|D 角幾度？",
@@ -533,7 +534,7 @@
       "existing": 17,
       "added": 0,
       "total": 17,
-      "gap": 63,
+      "gap": 23,
       "questionIds": [
         "g4hfinal8|12 人分 2 隊，每隊分 3 組|每組幾人？",
         "g4hfinal8|有 200 元，買 3 份 20 元的點心|剩下幾元？",
@@ -579,7 +580,7 @@
       "existing": 31,
       "added": 0,
       "total": 31,
-      "gap": 49,
+      "gap": 9,
       "questionIds": [
         "g4nfinal9|2.05＋0.8|答案是多少？",
         "g4nfinal9|2－0.25|答案是多少？",
@@ -639,7 +640,7 @@
       "existing": 18,
       "added": 0,
       "total": 18,
-      "gap": 62,
+      "gap": 22,
       "questionIds": [
         "g4hfinal10|長條圖由 0 起算，每格 5 人，長條高 2 格|代表幾人？",
         "g4hfinal10|週二借 25 本，週三借 40 本|週二到週三增加幾本？",
@@ -686,7 +687,7 @@
       "existing": 13,
       "added": 0,
       "total": 13,
-      "gap": 67,
+      "gap": 27,
       "questionIds": [
         "g5nfinal6|3/4－1/8|選最簡分數",
         "g5nfinal6|水壺有 1/2 公升，再倒入 1/4 公升|合計幾公升？",
@@ -728,7 +729,7 @@
       "existing": 31,
       "added": 0,
       "total": 31,
-      "gap": 49,
+      "gap": 9,
       "questionIds": [
         "g5nfinal7|（2＋2）×3|答案是多少？",
         "g5nfinal7|99×2|答案是多少？",
@@ -788,7 +789,7 @@
       "existing": 38,
       "added": 0,
       "total": 38,
-      "gap": 42,
+      "gap": 2,
       "questionIds": [
         "g5nfinal8|三角形底 4 公分，高 5 公分|面積幾平方公分？",
         "g5nfinal8|平行四邊形底 2 公分，高 6 公分|面積幾平方公分？",
@@ -855,7 +856,7 @@
       "existing": 24,
       "added": 0,
       "total": 24,
-      "gap": 56,
+      "gap": 16,
       "questionIds": [
         "g5nfinal9|每次 1 分 30 秒，做 2 次|總秒數的算式是哪個？",
         "g5nfinal9|6 分鐘 ÷ 2|等於幾秒？",
@@ -908,7 +909,7 @@
       "existing": 19,
       "added": 0,
       "total": 19,
-      "gap": 61,
+      "gap": 21,
       "questionIds": [
         "g5nfinal10|正方體邊長 2 公分|12 條邊總長幾公分？",
         "g5nfinal10|長方體長 2、寬 3、高 2（公分）|所有邊總長的算式？",
@@ -956,7 +957,7 @@
       "existing": 31,
       "added": 0,
       "total": 31,
-      "gap": 49,
+      "gap": 9,
       "questionIds": [
         "g5nfinal7|（2＋2）×3|答案是多少？",
         "g5nfinal7|99×2|答案是多少？",
@@ -1016,7 +1017,7 @@
       "existing": 17,
       "added": 0,
       "total": 17,
-      "gap": 63,
+      "gap": 23,
       "questionIds": [
         "g5nfinal6|3/4－1/8|選最簡分數",
         "g5nfinal6|水壺有 1/2 公升，再倒入 1/4 公升|合計幾公升？",
@@ -1062,7 +1063,7 @@
       "existing": 38,
       "added": 0,
       "total": 38,
-      "gap": 42,
+      "gap": 2,
       "questionIds": [
         "g5nfinal8|三角形底 4 公分，高 5 公分|面積幾平方公分？",
         "g5nfinal8|平行四邊形底 2 公分，高 6 公分|面積幾平方公分？",
@@ -1129,7 +1130,7 @@
       "existing": 17,
       "added": 0,
       "total": 17,
-      "gap": 63,
+      "gap": 23,
       "questionIds": [
         "g5hfinal9|8×1/4|答案是多少？",
         "g5hfinal9|3 公升牛奶平分成 2 杯|每杯幾公升？",
@@ -1175,7 +1176,7 @@
       "existing": 18,
       "added": 0,
       "total": 18,
-      "gap": 62,
+      "gap": 22,
       "questionIds": [
         "g5hfinal10|圓中另一部分圓心角是 30 度|剩下扇形的圓心角幾度？",
         "g5hfinal10|圓心角 30 度|占全圓幾分之幾？",
@@ -1222,7 +1223,7 @@
       "existing": 18,
       "added": 0,
       "total": 18,
-      "gap": 62,
+      "gap": 22,
       "questionIds": [
         "g6nfinal6|半徑 2 公分（圓周率 3.14）|圓面積的算式？",
         "g6nfinal6|半徑 2 公分（圓周率 3.14）|半圓面積的算式？",
@@ -1269,7 +1270,7 @@
       "existing": 32,
       "added": 0,
       "total": 32,
-      "gap": 48,
+      "gap": 8,
       "questionIds": [
         "g6nfinal7|240 公尺，走了 4 分鐘|分速幾公尺？",
         "g6nfinal7|分速 20 公尺，走 5 分鐘|走了幾公尺？",
@@ -1330,7 +1331,7 @@
       "existing": 24,
       "added": 0,
       "total": 24,
-      "gap": 56,
+      "gap": 16,
       "questionIds": [
         "g6nfinal8|長桌排一列，每多 1 張多坐 4 人|多放 2 張，可多坐幾人？",
         "g6nfinal8|正方形共用邊，每增加 1 個多用 3 根竹籤|增加 2 個，多用幾根？",
@@ -1383,7 +1384,7 @@
       "existing": 13,
       "added": 0,
       "total": 13,
-      "gap": 67,
+      "gap": 27,
       "questionIds": [
         "g6kfinal6|半徑 2 公分（圓周率 3.14）|半圓周長的算式？",
         "g6kfinal6|半徑 2 公分（圓周率 3.14）|四分之一圓扇形周長的算式？",
@@ -1425,7 +1426,7 @@
       "existing": 18,
       "added": 0,
       "total": 18,
-      "gap": 62,
+      "gap": 22,
       "questionIds": [
         "g6nfinal6|半徑 2 公分（圓周率 3.14）|圓面積的算式？",
         "g6nfinal6|半徑 2 公分（圓周率 3.14）|半圓面積的算式？",
@@ -1472,7 +1473,7 @@
       "existing": 32,
       "added": 0,
       "total": 32,
-      "gap": 48,
+      "gap": 8,
       "questionIds": [
         "g6nfinal7|240 公尺，走了 4 分鐘|分速幾公尺？",
         "g6nfinal7|分速 20 公尺，走 5 分鐘|走了幾公尺？",
@@ -1533,7 +1534,7 @@
       "existing": 25,
       "added": 0,
       "total": 25,
-      "gap": 55,
+      "gap": 15,
       "questionIds": [
         "g6kfinal9|原圖邊長 2 公分，放大 3 倍|對應邊長幾公分？",
         "g6kfinal9|邊長放大 2 倍|面積放大幾倍？",
@@ -1711,7 +1712,7 @@
       "existing": 6,
       "added": 0,
       "total": 6,
-      "gap": 74,
+      "gap": 34,
       "questionIds": [
         "lower-v1:g1kmath:u7:q1",
         "lower-v1:g1kmath:u7:q2",
@@ -1748,7 +1749,7 @@
       "existing": 6,
       "added": 0,
       "total": 6,
-      "gap": 74,
+      "gap": 34,
       "questionIds": [
         "lower-v1:g1kmath:u8:q1",
         "lower-v1:g1kmath:u8:q2",
@@ -1785,7 +1786,7 @@
       "existing": 6,
       "added": 0,
       "total": 6,
-      "gap": 74,
+      "gap": 34,
       "questionIds": [
         "lower-v1:g1kmath:u9:q1",
         "lower-v1:g1kmath:u9:q2",
@@ -1822,7 +1823,7 @@
       "existing": 5,
       "added": 59,
       "total": 64,
-      "gap": 16,
+      "gap": 0,
       "questionIds": [
         "lower-v1:g2kmath:u6:q1",
         "lower-v1:g2kmath:u6:q2",
@@ -1934,31 +1935,81 @@
       "subject": "math",
       "term": "上",
       "existing": 5,
-      "added": 0,
-      "total": 5,
-      "gap": 75,
+      "added": 35,
+      "total": 40,
+      "gap": 0,
       "questionIds": [
         "lower-v1:g2kmath:u7:q1",
         "lower-v1:g2kmath:u7:q2",
         "lower-v1:g2kmath:u7:q3",
         "lower-v1:g2kmath:u7:q4",
-        "lower-v1:g2kmath:u7:q5"
+        "lower-v1:g2kmath:u7:q5",
+        "qb40-v1:g2-multiply:1",
+        "qb40-v1:g2-multiply:2",
+        "qb40-v1:g2-multiply:3",
+        "qb40-v1:g2-multiply:4",
+        "qb40-v1:g2-multiply:5",
+        "qb40-v1:g2-multiply:6",
+        "qb40-v1:g2-multiply:7",
+        "qb40-v1:g2-multiply:8",
+        "qb40-v1:g2-multiply:9",
+        "qb40-v1:g2-multiply:10",
+        "qb40-v1:g2-multiply:11",
+        "qb40-v1:g2-multiply:12",
+        "qb40-v1:g2-multiply:13",
+        "qb40-v1:g2-multiply:14",
+        "qb40-v1:g2-multiply:15",
+        "qb40-v1:g2-multiply:16",
+        "qb40-v1:g2-multiply:17",
+        "qb40-v1:g2-multiply:18",
+        "qb40-v1:g2-multiply:19",
+        "qb40-v1:g2-multiply:20",
+        "qb40-v1:g2-multiply:21",
+        "qb40-v1:g2-multiply:22",
+        "qb40-v1:g2-multiply:23",
+        "qb40-v1:g2-multiply:24",
+        "qb40-v1:g2-multiply:25",
+        "qb40-v1:g2-multiply:26",
+        "qb40-v1:g2-multiply:27",
+        "qb40-v1:g2-multiply:28",
+        "qb40-v1:g2-multiply:29",
+        "qb40-v1:g2-multiply:30",
+        "qb40-v1:g2-multiply:31",
+        "qb40-v1:g2-multiply:32",
+        "qb40-v1:g2-multiply:33",
+        "qb40-v1:g2-multiply:34",
+        "qb40-v1:g2-multiply:35"
       ],
       "sources": [
-        "https://www.pubu.com.tw/ebook/686985"
+        "https://www.pubu.com.tw/ebook/686985",
+        "https://www.cp.ptc.edu.tw/storage/134656/134656_114_B-04_2A.pdf?1767726836="
       ],
       "types": {
-        "觀念選擇": 5
+        "觀念選擇": 5,
+        "乘法快答": 16,
+        "等量分組": 4,
+        "倍的意義": 4,
+        "乘法表補數": 4,
+        "辨認每份": 1,
+        "辨認份數": 1,
+        "判斷等量": 1,
+        "加乘辨別": 1,
+        "一倍概念": 1,
+        "多一份": 1,
+        "錯誤辨識": 1
       },
       "difficulty": {
-        "未標記": 5
+        "未標記": 5,
+        "基礎": 19,
+        "標準": 15,
+        "進階": 1
       },
       "checks": {
         "exactDedup": true,
         "semanticDedup": "待人工複核",
-        "curriculum": "沿用既有標記，尚未重新逐單元核實"
+        "curriculum": "沿用已建置單元，出版社頁面核對"
       },
-      "deployment": "既有main",
+      "deployment": "本批待發布",
       "approvedShared": 0
     },
     {
@@ -1972,7 +2023,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "lower-v1:g2kmath:u8:q1",
         "lower-v1:g2kmath:u8:q2",
@@ -2008,7 +2059,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "lower-v1:g2kmath:u9:q1",
         "lower-v1:g2kmath:u9:q2",
@@ -2044,7 +2095,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "lower-v1:g2kmath:u10:q1",
         "lower-v1:g2kmath:u10:q2",
@@ -2080,7 +2131,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "lower-v1:g3kmath:u5:q1",
         "lower-v1:g3kmath:u5:q2",
@@ -2116,7 +2167,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "lower-v1:g3kmath:u6:q1",
         "lower-v1:g3kmath:u6:q2",
@@ -2152,7 +2203,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "lower-v1:g3kmath:u7:q1",
         "lower-v1:g3kmath:u7:q2",
@@ -2188,7 +2239,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "lower-v1:g3kmath:u8:q1",
         "lower-v1:g3kmath:u8:q2",
@@ -2224,7 +2275,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "lower-v1:g3kmath:u9:q1",
         "lower-v1:g3kmath:u9:q2",
@@ -2260,7 +2311,7 @@
       "existing": 6,
       "added": 0,
       "total": 6,
-      "gap": 74,
+      "gap": 34,
       "questionIds": [
         "lower-v1:g3nmath:u6:q1",
         "lower-v1:g3nmath:u6:q2",
@@ -2297,7 +2348,7 @@
       "existing": 6,
       "added": 0,
       "total": 6,
-      "gap": 74,
+      "gap": 34,
       "questionIds": [
         "lower-v1:g3nmath:u7:q1",
         "lower-v1:g3nmath:u7:q2",
@@ -2334,7 +2385,7 @@
       "existing": 6,
       "added": 0,
       "total": 6,
-      "gap": 74,
+      "gap": 34,
       "questionIds": [
         "lower-v1:g3nmath:u8:q1",
         "lower-v1:g3nmath:u8:q2",
@@ -2371,7 +2422,7 @@
       "existing": 6,
       "added": 0,
       "total": 6,
-      "gap": 74,
+      "gap": 34,
       "questionIds": [
         "lower-v1:g3nmath:u9:q1",
         "lower-v1:g3nmath:u9:q2",
@@ -2410,7 +2461,7 @@
       "existing": 15,
       "added": 0,
       "total": 15,
-      "gap": 65,
+      "gap": 25,
       "questionIds": [
         "g4scienceku3q0",
         "g4scienceku3q1",
@@ -2462,7 +2513,7 @@
       "existing": 15,
       "added": 0,
       "total": 15,
-      "gap": 65,
+      "gap": 25,
       "questionIds": [
         "g4scienceku4q0",
         "g4scienceku4q1",
@@ -2514,7 +2565,7 @@
       "existing": 15,
       "added": 0,
       "total": 15,
-      "gap": 65,
+      "gap": 25,
       "questionIds": [
         "g4sciencehu2q0",
         "g4sciencehu2q1",
@@ -2566,7 +2617,7 @@
       "existing": 15,
       "added": 0,
       "total": 15,
-      "gap": 65,
+      "gap": 25,
       "questionIds": [
         "g4scienceku3q0",
         "g4scienceku3q1",
@@ -2618,7 +2669,7 @@
       "existing": 15,
       "added": 0,
       "total": 15,
-      "gap": 65,
+      "gap": 25,
       "questionIds": [
         "g5scienceku3q0",
         "g5scienceku3q1",
@@ -2670,7 +2721,7 @@
       "existing": 15,
       "added": 0,
       "total": 15,
-      "gap": 65,
+      "gap": 25,
       "questionIds": [
         "g5scienceku4q0",
         "g5scienceku4q1",
@@ -2722,7 +2773,7 @@
       "existing": 15,
       "added": 0,
       "total": 15,
-      "gap": 65,
+      "gap": 25,
       "questionIds": [
         "g5sciencehu3q0",
         "g5sciencehu3q1",
@@ -2774,7 +2825,7 @@
       "existing": 15,
       "added": 0,
       "total": 15,
-      "gap": 65,
+      "gap": 25,
       "questionIds": [
         "g5sciencehu4q0",
         "g5sciencehu4q1",
@@ -2826,7 +2877,7 @@
       "existing": 15,
       "added": 0,
       "total": 15,
-      "gap": 65,
+      "gap": 25,
       "questionIds": [
         "g6scienceku3q0",
         "g6scienceku3q1",
@@ -2878,7 +2929,7 @@
       "existing": 15,
       "added": 0,
       "total": 15,
-      "gap": 65,
+      "gap": 25,
       "questionIds": [
         "g6scienceku4q0",
         "g6scienceku4q1",
@@ -2930,7 +2981,7 @@
       "existing": 15,
       "added": 0,
       "total": 15,
-      "gap": 65,
+      "gap": 25,
       "questionIds": [
         "g6sciencehu3q0",
         "g6sciencehu3q1",
@@ -2982,7 +3033,7 @@
       "existing": 15,
       "added": 0,
       "total": 15,
-      "gap": 65,
+      "gap": 25,
       "questionIds": [
         "g6scienceku4q0",
         "g6scienceku4q1",
@@ -3034,7 +3085,7 @@
       "existing": 11,
       "added": 0,
       "total": 11,
-      "gap": 69,
+      "gap": 29,
       "questionIds": [
         "g4socialku3q0",
         "g4socialku3q1",
@@ -3082,7 +3133,7 @@
       "existing": 11,
       "added": 0,
       "total": 11,
-      "gap": 69,
+      "gap": 29,
       "questionIds": [
         "g4socialku4q0",
         "g4socialku4q1",
@@ -3130,7 +3181,7 @@
       "existing": 13,
       "added": 0,
       "total": 13,
-      "gap": 67,
+      "gap": 27,
       "questionIds": [
         "g4socialhu4q0",
         "g4socialhu4q1",
@@ -3180,7 +3231,7 @@
       "existing": 11,
       "added": 0,
       "total": 11,
-      "gap": 69,
+      "gap": 29,
       "questionIds": [
         "g5socialku3q0",
         "g5socialku3q1",
@@ -3228,7 +3279,7 @@
       "existing": 11,
       "added": 0,
       "total": 11,
-      "gap": 69,
+      "gap": 29,
       "questionIds": [
         "g5socialku4q0",
         "g5socialku4q1",
@@ -3276,7 +3327,7 @@
       "existing": 11,
       "added": 0,
       "total": 11,
-      "gap": 69,
+      "gap": 29,
       "questionIds": [
         "g5socialhu3q0",
         "g5socialhu3q1",
@@ -3324,7 +3375,7 @@
       "existing": 11,
       "added": 0,
       "total": 11,
-      "gap": 69,
+      "gap": 29,
       "questionIds": [
         "g5socialhu4q0",
         "g5socialhu4q1",
@@ -3372,7 +3423,7 @@
       "existing": 11,
       "added": 0,
       "total": 11,
-      "gap": 69,
+      "gap": 29,
       "questionIds": [
         "g6socialku3q0",
         "g6socialku3q1",
@@ -3420,7 +3471,7 @@
       "existing": 11,
       "added": 0,
       "total": 11,
-      "gap": 69,
+      "gap": 29,
       "questionIds": [
         "g6socialku4q0",
         "g6socialku4q1",
@@ -3468,7 +3519,7 @@
       "existing": 11,
       "added": 0,
       "total": 11,
-      "gap": 69,
+      "gap": 29,
       "questionIds": [
         "g6socialnu3q0",
         "g6socialnu3q1",
@@ -3516,7 +3567,7 @@
       "existing": 11,
       "added": 0,
       "total": 11,
-      "gap": 69,
+      "gap": 29,
       "questionIds": [
         "g6socialnu4q0",
         "g6socialnu4q1",
@@ -3564,7 +3615,7 @@
       "existing": 11,
       "added": 0,
       "total": 11,
-      "gap": 69,
+      "gap": 29,
       "questionIds": [
         "g6socialhu3q0",
         "g6socialhu3q1",
@@ -3612,7 +3663,7 @@
       "existing": 11,
       "added": 0,
       "total": 11,
-      "gap": 69,
+      "gap": 29,
       "questionIds": [
         "g6socialhu4q0",
         "g6socialhu4q1",
@@ -3658,7 +3709,7 @@
       "existing": 12,
       "added": 0,
       "total": 12,
-      "gap": 68,
+      "gap": 28,
       "questionIds": [
         "lower-v1:g3kscience:u3:q1",
         "lower-v1:g3kscience:u3:q2",
@@ -3702,7 +3753,7 @@
       "existing": 12,
       "added": 0,
       "total": 12,
-      "gap": 68,
+      "gap": 28,
       "questionIds": [
         "lower-v1:g3kscience:u4:q1",
         "lower-v1:g3kscience:u4:q2",
@@ -3746,7 +3797,7 @@
       "existing": 12,
       "added": 0,
       "total": 12,
-      "gap": 68,
+      "gap": 28,
       "questionIds": [
         "lower-v1:g3hscience:u3:q1",
         "lower-v1:g3hscience:u3:q2",
@@ -3790,7 +3841,7 @@
       "existing": 12,
       "added": 0,
       "total": 12,
-      "gap": 68,
+      "gap": 28,
       "questionIds": [
         "lower-v1:g3hscience:u4:q1",
         "lower-v1:g3hscience:u4:q2",
@@ -3834,7 +3885,7 @@
       "existing": 12,
       "added": 0,
       "total": 12,
-      "gap": 68,
+      "gap": 28,
       "questionIds": [
         "lower-v1:g3ksocial:u3:q1",
         "lower-v1:g3ksocial:u3:q2",
@@ -3878,7 +3929,7 @@
       "existing": 12,
       "added": 0,
       "total": 12,
-      "gap": 68,
+      "gap": 28,
       "questionIds": [
         "lower-v1:g3ksocial:u4:q1",
         "lower-v1:g3ksocial:u4:q2",
@@ -3922,7 +3973,7 @@
       "existing": 8,
       "added": 0,
       "total": 8,
-      "gap": 72,
+      "gap": 32,
       "questionIds": [
         "lower-v1:g3hsocial:u3:q1",
         "lower-v1:g3hsocial:u3:q2",
@@ -3962,7 +4013,7 @@
       "existing": 8,
       "added": 0,
       "total": 8,
-      "gap": 72,
+      "gap": 32,
       "questionIds": [
         "lower-v1:g3hsocial:u4:q1",
         "lower-v1:g3hsocial:u4:q2",
@@ -4002,7 +4053,7 @@
       "existing": 8,
       "added": 0,
       "total": 8,
-      "gap": 72,
+      "gap": 32,
       "questionIds": [
         "lower-v1:g3hsocial:u5:q1",
         "lower-v1:g3hsocial:u5:q2",
@@ -4931,7 +4982,7 @@
       "existing": 76,
       "added": 0,
       "total": 76,
-      "gap": 4,
+      "gap": 0,
       "questionIds": [
         "g5zhn8word0",
         "g5zhn8word1",
@@ -7819,7 +7870,7 @@
       "existing": 77,
       "added": 0,
       "total": 77,
-      "gap": 3,
+      "gap": 0,
       "questionIds": [
         "g5zhh11:compose:0",
         "g5zhh11:compose:1",
@@ -8998,7 +9049,7 @@
       "existing": 77,
       "added": 0,
       "total": 77,
-      "gap": 3,
+      "gap": 0,
       "questionIds": [
         "g5zhn9:compose:0",
         "g5zhn9:compose:1",
@@ -10035,7 +10086,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g1zhn1-word-r1-1",
         "g1zhn1-compose-r1-2",
@@ -10071,7 +10122,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g1zhn2-word-r1-1",
         "g1zhn2-compose-r1-2",
@@ -10107,7 +10158,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g1zhn3-word-r1-1",
         "g1zhn3-compose-r1-2",
@@ -10143,7 +10194,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g1zhn4-word-r1-1",
         "g1zhn4-compose-r1-2",
@@ -10179,7 +10230,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g1zhn5-word-r1-1",
         "g1zhn5-compose-r1-2",
@@ -10215,7 +10266,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g1zhn6-word-r1-1",
         "g1zhn6-compose-r1-2",
@@ -10251,7 +10302,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g1zhn7-word-r1-1",
         "g1zhn7-compose-r1-2",
@@ -10287,7 +10338,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g2zhk7-word-r1-1",
         "g2zhk7-compose-r1-2",
@@ -10323,7 +10374,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g2zhk8-word-r1-1",
         "g2zhk8-compose-r1-2",
@@ -10359,7 +10410,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g2zhk9-word-r1-1",
         "g2zhk9-compose-r1-2",
@@ -10395,7 +10446,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g2zhk10-word-r1-1",
         "g2zhk10-compose-r1-2",
@@ -10431,7 +10482,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g2zhk11-word-r1-1",
         "g2zhk11-compose-r1-2",
@@ -10467,7 +10518,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g2zhk12-word-r1-1",
         "g2zhk12-compose-r1-2",
@@ -10503,7 +10554,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g2zhh7-word-r1-1",
         "g2zhh7-compose-r1-2",
@@ -10539,7 +10590,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g2zhh8-word-r1-1",
         "g2zhh8-compose-r1-2",
@@ -10575,7 +10626,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g2zhh9-word-r1-1",
         "g2zhh9-compose-r1-2",
@@ -10611,7 +10662,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g2zhh10-word-r1-1",
         "g2zhh10-compose-r1-2",
@@ -10647,7 +10698,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g2zhh11-word-r1-1",
         "g2zhh11-compose-r1-2",
@@ -10683,7 +10734,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g2zhh12-word-r1-1",
         "g2zhh12-compose-r1-2",
@@ -10719,7 +10770,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g3zhk7-word-r1-1",
         "g3zhk7-compose-r1-2",
@@ -10755,7 +10806,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g3zhk8-word-r1-1",
         "g3zhk8-compose-r1-2",
@@ -10791,7 +10842,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g3zhk9-word-r1-1",
         "g3zhk9-compose-r1-2",
@@ -10827,7 +10878,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g3zhk10-word-r1-1",
         "g3zhk10-compose-r1-2",
@@ -10863,7 +10914,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g3zhk11-word-r1-1",
         "g3zhk11-compose-r1-2",
@@ -10899,7 +10950,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g3zhk12-word-r1-1",
         "g3zhk12-compose-r1-2",
@@ -10935,7 +10986,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g3zhn7-word-r1-1",
         "g2zhh11-compose-r1-4",
@@ -10971,7 +11022,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g3zhn8-word-r1-1",
         "g3zhn8-compose-r1-2",
@@ -11007,7 +11058,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g3zhn9-word-r1-1",
         "g3zhn9-compose-r1-2",
@@ -11043,7 +11094,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g3zhn10-word-r1-1",
         "g3zhn10-compose-r1-2",
@@ -11079,7 +11130,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g3zhn11-word-r1-1",
         "g3zhn11-compose-r1-2",
@@ -11115,7 +11166,7 @@
       "existing": 5,
       "added": 0,
       "total": 5,
-      "gap": 75,
+      "gap": 35,
       "questionIds": [
         "g3zhn12-word-r1-1",
         "g3zhn12-compose-r1-2",
