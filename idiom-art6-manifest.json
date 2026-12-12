@@ -5,10 +5,11 @@
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/86dea3334a872a28c4e76045cc0170d5f3101f31/rebus-extra.js",
     "generator": "image_gen.imagegen",
     "check": "熱氣球向上、梯子向下；角色肢體合理，箭頭精確疊加",
-    "status": "local-validated-awaiting-publication",
-    "publishedCommit": null,
+    "status": "published-verified",
+    "publishedCommit": "8721b74968f4997e7fa29f89799eed92b44c8f06",
     "sha256": "7f2decb4688aa4b1365bab49b4f3184b5f88e25e520236dcac49bd87868c9d60",
-    "validation": "50 flows / 5 simulated viewports; static, settlement, timed pause, persistence pass"
+    "validation": "50 flows / 5 simulated viewports; static, settlement, timed pause, persistence pass",
+    "deployment": "Pages 48972657390 success; 19 production files match; 5-question live round including rebus-v1-56 and 57 passed"
   },
   {
     "id": "rebus-v1-52",
@@ -16,10 +17,11 @@
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/86dea3334a872a28c4e76045cc0170d5f3101f31/rebus-extra.js",
     "generator": "image_gen.imagegen",
     "check": "北土南雲；東西南北與天地字精確疊加，明示字謎",
-    "status": "local-validated-awaiting-publication",
-    "publishedCommit": null,
+    "status": "published-verified",
+    "publishedCommit": "8721b74968f4997e7fa29f89799eed92b44c8f06",
     "sha256": "62b747eac5cc61278185093ee948691957a358feaa011a710e7ea85d394cd797",
-    "validation": "50 flows / 5 simulated viewports; static, settlement, timed pause, persistence pass"
+    "validation": "50 flows / 5 simulated viewports; static, settlement, timed pause, persistence pass",
+    "deployment": "Pages 48972657390 success; 19 production files match; 5-question live round including rebus-v1-56 and 57 passed"
   },
   {
     "id": "rebus-v1-53",
@@ -27,10 +29,11 @@
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/86dea3334a872a28c4e76045cc0170d5f3101f31/rebus-extra.js",
     "generator": "image_gen.imagegen",
     "check": "高天空與深厚土層剖面，完整地平線",
-    "status": "local-validated-awaiting-publication",
-    "publishedCommit": null,
+    "status": "published-verified",
+    "publishedCommit": "8721b74968f4997e7fa29f89799eed92b44c8f06",
     "sha256": "96a23a6c43848cff332269fd99b30178eff2d965190f13893d7812f5480e970e",
-    "validation": "50 flows / 5 simulated viewports; static, settlement, timed pause, persistence pass"
+    "validation": "50 flows / 5 simulated viewports; static, settlement, timed pause, persistence pass",
+    "deployment": "Pages 48972657390 success; 19 production files match; 5-question live round including rebus-v1-56 and 57 passed"
   },
   {
     "id": "rebus-v1-54",
@@ -38,10 +41,11 @@
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/86dea3334a872a28c4e76045cc0170d5f3101f31/rebus-extra.js",
     "generator": "image_gen.imagegen",
     "check": "天地圖卡翻轉，兩字180度排版，非倒置自然知識",
-    "status": "local-validated-awaiting-publication",
-    "publishedCommit": null,
+    "status": "published-verified",
+    "publishedCommit": "8721b74968f4997e7fa29f89799eed92b44c8f06",
     "sha256": "d4ac8da8fe9f0e694f9656ac2d47f8ff0a65221d08362375f1f05d9b46651893",
-    "validation": "50 flows / 5 simulated viewports; static, settlement, timed pause, persistence pass"
+    "validation": "50 flows / 5 simulated viewports; static, settlement, timed pause, persistence pass",
+    "deployment": "Pages 48972657390 success; 19 production files match; 5-question live round including rebus-v1-56 and 57 passed"
   },
   {
     "id": "rebus-v1-55",
@@ -49,10 +53,11 @@
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/86dea3334a872a28c4e76045cc0170d5f3101f31/rebus-extra.js",
     "generator": "image_gen.imagegen",
     "check": "雲上無接縫衣物，放大鏡無縫布面；天字精確疊加",
-    "status": "local-validated-awaiting-publication",
-    "publishedCommit": null,
+    "status": "published-verified",
+    "publishedCommit": "8721b74968f4997e7fa29f89799eed92b44c8f06",
     "sha256": "335406df90dd4959aae11c638ff7b75dc099d52586c3459dcc929b07cf2245f1",
-    "validation": "50 flows / 5 simulated viewports; static, settlement, timed pause, persistence pass"
+    "validation": "50 flows / 5 simulated viewports; static, settlement, timed pause, persistence pass",
+    "deployment": "Pages 48972657390 success; 19 production files match; 5-question live round including rebus-v1-56 and 57 passed"
   },
   {
     "id": "rebus-v1-56",
@@ -60,10 +65,11 @@
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/86dea3334a872a28c4e76045cc0170d5f3101f31/rebus-extra.js",
     "generator": "image_gen.imagegen",
     "check": "大片土地僅兩人，數量與疏遠位置清楚",
-    "status": "local-validated-awaiting-publication",
-    "publishedCommit": null,
+    "status": "published-verified",
+    "publishedCommit": "8721b74968f4997e7fa29f89799eed92b44c8f06",
     "sha256": "41b2fbfdd31ceeaea2f8f379aae2b13070a408fe0156392285c3eb4a1ba15ff4",
-    "validation": "50 flows / 5 simulated viewports; static, settlement, timed pause, persistence pass"
+    "validation": "50 flows / 5 simulated viewports; static, settlement, timed pause, persistence pass",
+    "deployment": "Pages 48972657390 success; 19 production files match; 5-question live round including rebus-v1-56 and 57 passed"
   },
   {
     "id": "rebus-v1-57",
@@ -71,10 +77,11 @@
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/86dea3334a872a28c4e76045cc0170d5f3101f31/rebus-extra.js",
     "generator": "image_gen.imagegen",
     "check": "完整高山與長河，遠近延伸清楚",
-    "status": "local-validated-awaiting-publication",
-    "publishedCommit": null,
+    "status": "published-verified",
+    "publishedCommit": "8721b74968f4997e7fa29f89799eed92b44c8f06",
     "sha256": "89da299667cd08e0e0a26c6a2e44f46317846aa282847a0b6ebf06ba54668966",
-    "validation": "50 flows / 5 simulated viewports; static, settlement, timed pause, persistence pass"
+    "validation": "50 flows / 5 simulated viewports; static, settlement, timed pause, persistence pass",
+    "deployment": "Pages 48972657390 success; 19 production files match; 5-question live round including rebus-v1-56 and 57 passed"
   },
   {
     "id": "rebus-v1-58",
@@ -82,10 +89,11 @@
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/86dea3334a872a28c4e76045cc0170d5f3101f31/rebus-extra.js",
     "generator": "image_gen.imagegen",
     "check": "山嶺重疊及連續曲折水路，重讀ㄔㄨㄥˊ",
-    "status": "local-validated-awaiting-publication",
-    "publishedCommit": null,
+    "status": "published-verified",
+    "publishedCommit": "8721b74968f4997e7fa29f89799eed92b44c8f06",
     "sha256": "b01a65ffd7e29e4709ef602cb9a851fcd19718cbce2fc4409e30892d40e6c939",
-    "validation": "50 flows / 5 simulated viewports; static, settlement, timed pause, persistence pass"
+    "validation": "50 flows / 5 simulated viewports; static, settlement, timed pause, persistence pass",
+    "deployment": "Pages 48972657390 success; 19 production files match; 5-question live round including rebus-v1-56 and 57 passed"
   },
   {
     "id": "rebus-v1-59",
@@ -93,10 +101,11 @@
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/86dea3334a872a28c4e76045cc0170d5f3101f31/rebus-extra.js",
     "generator": "image_gen.imagegen",
     "check": "同一池底石頭前後對照，高水位遮住、低水位露出",
-    "status": "local-validated-awaiting-publication",
-    "publishedCommit": null,
+    "status": "published-verified",
+    "publishedCommit": "8721b74968f4997e7fa29f89799eed92b44c8f06",
     "sha256": "3ed0d43b147638d8aa2a0a48838aaf004692becd6ea87762a36c43bfbcb5ef84",
-    "validation": "50 flows / 5 simulated viewports; static, settlement, timed pause, persistence pass"
+    "validation": "50 flows / 5 simulated viewports; static, settlement, timed pause, persistence pass",
+    "deployment": "Pages 48972657390 success; 19 production files match; 5-question live round including rebus-v1-56 and 57 passed"
   },
   {
     "id": "rebus-v1-60",
@@ -104,9 +113,10 @@
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/86dea3334a872a28c4e76045cc0170d5f3101f31/rebus-extra.js",
     "generator": "image_gen.imagegen",
     "check": "石頭剖面貫通孔及上下水滴，說明長時間累積",
-    "status": "local-validated-awaiting-publication",
-    "publishedCommit": null,
+    "status": "published-verified",
+    "publishedCommit": "8721b74968f4997e7fa29f89799eed92b44c8f06",
     "sha256": "7cf8cee6715e35ccf0ca9e7d348af1165d2de987b40103c67ec01b6366cbd47a",
-    "validation": "50 flows / 5 simulated viewports; static, settlement, timed pause, persistence pass"
+    "validation": "50 flows / 5 simulated viewports; static, settlement, timed pause, persistence pass",
+    "deployment": "Pages 48972657390 success; 19 production files match; 5-question live round including rebus-v1-56 and 57 passed"
   }
 ]
