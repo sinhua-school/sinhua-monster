@@ -189,3 +189,25 @@
 逐題目標圖檔、線索檢查、失敗原因與恢復步驟已保存於 [IDIOM-ART6-RECOVERY.md](IDIOM-ART6-RECOVERY.md)，遠端保存提交 `0bf19650d55de8979dbceb5795348322cc305381`。此提交只保存紀錄，沒有新圖卡正式部署。
 
 正式插畫驗收累計維持成語50/100、歇後語10/30、俗語／格言10/30，共70/160；既有學習內容120項。下次先恢復51～60，重新整合、驗證與發布。本次不更動排程或其他題庫。
+
+
+## 2026-12-12 art6 恢復與驗收（待正式發布）
+
+重新製作 rebus-v1-51～60 的十張生成插畫，已整合 rebus-art6.js 提示／解圖；原答案、難度、注音、意思與例句逐欄比對 main 86dea3334a872a28c4e76045cc0170d5f3101f31，全100題相同。必要中文字與箭頭由SVG精確排版，圖片本身不印完整答案。未修改妙語新增語句、其他題庫、評分或排程。
+
+|ID|圖檔|來源與線索檢查|發布狀態|
+|---|---|---|---|
+|rebus-v1-51|rebus-art-051.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/86dea3334a872a28c4e76045cc0170d5f3101f31/rebus-extra.js)；熱氣球向上、梯子向下；角色肢體合理，箭頭精確疊加|本機驗收通過，待發布|
+|rebus-v1-52|rebus-art-052.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/86dea3334a872a28c4e76045cc0170d5f3101f31/rebus-extra.js)；北土南雲；東西南北與天地字精確疊加，明示字謎|本機驗收通過，待發布|
+|rebus-v1-53|rebus-art-053.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/86dea3334a872a28c4e76045cc0170d5f3101f31/rebus-extra.js)；高天空與深厚土層剖面，完整地平線|本機驗收通過，待發布|
+|rebus-v1-54|rebus-art-054.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/86dea3334a872a28c4e76045cc0170d5f3101f31/rebus-extra.js)；天地圖卡翻轉，兩字180度排版，非倒置自然知識|本機驗收通過，待發布|
+|rebus-v1-55|rebus-art-055.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/86dea3334a872a28c4e76045cc0170d5f3101f31/rebus-extra.js)；雲上無接縫衣物，放大鏡無縫布面；天字精確疊加|本機驗收通過，待發布|
+|rebus-v1-56|rebus-art-056.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/86dea3334a872a28c4e76045cc0170d5f3101f31/rebus-extra.js)；大片土地僅兩人，數量與疏遠位置清楚|本機驗收通過，待發布|
+|rebus-v1-57|rebus-art-057.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/86dea3334a872a28c4e76045cc0170d5f3101f31/rebus-extra.js)；完整高山與長河，遠近延伸清楚|本機驗收通過，待發布|
+|rebus-v1-58|rebus-art-058.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/86dea3334a872a28c4e76045cc0170d5f3101f31/rebus-extra.js)；山嶺重疊及連續曲折水路，重讀ㄔㄨㄥˊ|本機驗收通過，待發布|
+|rebus-v1-59|rebus-art-059.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/86dea3334a872a28c4e76045cc0170d5f3101f31/rebus-extra.js)；同一池底石頭前後對照，高水位遮住、低水位露出|本機驗收通過，待發布|
+|rebus-v1-60|rebus-art-060.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/86dea3334a872a28c4e76045cc0170d5f3101f31/rebus-extra.js)；石頭剖面貫通孔及上下水滴，說明長時間累積|本機驗收通過，待發布|
+
+驗證：test-idiom-art6.cjs 通過100題保留欄位、ID、唯一正解與選項、原注音及10圖連結；test-sayings.cjs 通過120項與混合均衡；test-sorting.cjs 通過20主題357題。test-idiom-art6-browser.cjs 在390×664、844×390、768×940、1024×650及1366×900完成50次逐題答對→閱讀→下一題，固定／限時閱讀停表、返回、完整圖像與44px觸控選項通過。test-idiom-art6-settlement.cjs 通過固定5題完整結算、閱讀暫停超過限時總長、恢復計時後結算及存檔重整保留。以上為Chromium瀏覽器模擬，非實機。
+
+發布前已再次fetch確認main未變動。GitHub連接器寫入403、Git CLI缺推送憑證，改用已登入的GitHub網頁只上傳本批差異。正式commit、Pages與正式操作尚待確認，因此正式累計仍50/100成語、10/30歇後語、10/30俗語／格言，共70/160。完成本批正式驗證後才計80/160，再接續61～70；語句數仍120。

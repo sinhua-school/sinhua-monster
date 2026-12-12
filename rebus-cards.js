@@ -58,6 +58,18 @@ const RebusCards=(()=>{
    }
    return svg;
   }
+  // art6: generated scenes and exact directional/type clues.
+  if(kind>=51&&kind<=60){
+   el('image',{href:'rebus-art-'+String(kind).padStart(3,'0')+'.webp',x:0,y:0,width:320,height:320,preserveAspectRatio:'xMidYMid meet'});
+   const ink={fill:'#173d39','font-weight':700,stroke:'#fffce7','stroke-width':2,'paint-order':'stroke'};
+   if(kind===51){text('↑',135,72,48,ink);text('↓',274,140,48,ink);}
+   if(kind===52){text('北',160,24,26,ink);text('南',160,297,26,ink);text('西',25,160,26,ink);text('東',295,160,26,ink);text('地',160,95,32,ink);text('天',160,225,32,ink);}
+   if(kind===53){text('天',160,65,38,ink);text('地',160,240,38,{...ink,fill:'#fffce7',stroke:'#173d39'});}
+   if(kind===54){text('天',80,160,42,{...ink,transform:'rotate(180 80 160)'});text('地',240,160,42,{...ink,transform:'rotate(180 240 160)'});}
+   if(kind===55)text('天',150,135,34,ink);
+   if(kind===59){text('原來',80,25,24,ink);text('後來',240,25,24,ink);}
+   return svg;
+  }
   // art5: generated subjects with deterministic clue typography.
   if(kind>=41&&kind<=50){
    el('image',{href:'rebus-art-'+String(kind).padStart(3,'0')+'.webp',x:0,y:0,width:320,height:320,preserveAspectRatio:'xMidYMid meet'});
