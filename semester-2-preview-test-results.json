@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-12",
+  "engine": "Chromium browser simulation, not physical devices",
+  "questionChecks": 200,
+  "viewports": [
+    [
+      390,
+      664
+    ],
+    [
+      844,
+      390
+    ],
+    [
+      768,
+      940
+    ],
+    [
+      1024,
+      650
+    ],
+    [
+      1366,
+      900
+    ]
+  ],
+  "status": "partial_previous_pass_current_rerun_blocked",
+  "scope": "2026-12-11 first 40 questions passed five-view Chromium simulation; 2026-12-12 80-question rerun blocked because this execution environment has no working Chromium binary; production games not integrated"
+}
