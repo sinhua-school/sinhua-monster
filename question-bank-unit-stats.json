@@ -1,7 +1,7 @@
 {
   "checkedAt": "2026-12-12",
   "targetPerUnit": 40,
-  "base": "354a2e7",
+  "base": "34ebc363f4bec5789b29472d59e3bed67fcb6c6b",
   "method": "exact text/prompt/answer/proof dedup; not full curriculum or semantic audit",
   "summary": {
     "units": 158,
@@ -1696,7 +1696,7 @@
       "checks": {
         "exactDedup": true,
         "semanticDedup": "待人工複核",
-        "curriculum": "沿用已建置單元，出版社頁面核對"
+        "curriculum": "沿用已建置單元，來源詳進度檔"
       },
       "deployment": "已發布4e7d93b",
       "approvedShared": 0
@@ -1921,7 +1921,7 @@
       "checks": {
         "exactDedup": true,
         "semanticDedup": "待人工複核",
-        "curriculum": "沿用已建置單元，出版社頁面核對"
+        "curriculum": "沿用已建置單元，來源詳進度檔"
       },
       "deployment": "已發布6c2d42b；Pages47738451751成功",
       "approvedShared": 0
@@ -2007,9 +2007,9 @@
       "checks": {
         "exactDedup": true,
         "semanticDedup": "待人工複核",
-        "curriculum": "沿用已建置單元，出版社頁面核對"
+        "curriculum": "同版114學校課程活動一至五已核；115細目待核"
       },
-      "deployment": "本批待發布",
+      "deployment": "已發布34ebc363；Pages48910466229成功",
       "approvedShared": 0
     },
     {

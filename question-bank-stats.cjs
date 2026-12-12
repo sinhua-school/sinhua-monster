@@ -11,7 +11,7 @@ function record(id,meta,questions){
  }
  const qs=[...local.values()],distribution=field=>Object.fromEntries([...new Set(qs.map(q=>q[field]||'未標記'))].map(v=>[v,qs.filter(q=>(q[field]||'未標記')===v).length]));
  const added=qs.filter(q=>(q.id||'').match(/^qb(?:80|40)-v1:/)).length;
- units.push({id,...meta,term:'上',existing:qs.length-added,added,total:qs.length,gap:Math.max(0,40-qs.length),questionIds:[...local.keys()].map(k=>canonical.get(k).canonicalId),sources:[...new Set(qs.map(q=>q.source).filter(Boolean))],types:distribution('questionType'),difficulty:distribution('difficulty'),checks:{exactDedup:true,semanticDedup:'待人工複核',curriculum:added?'沿用已建置單元，出版社頁面核對':'沿用既有標記，尚未重新逐單元核實'},deployment:id==='g2kfinal7'?'本批待發布':id==='g1kfinal6'?'已發布4e7d93b':id==='g2kfinal6'?'已發布6c2d42b；Pages47738451751成功':'既有main',approvedShared:0});
+ units.push({id,...meta,term:'上',existing:qs.length-added,added,total:qs.length,gap:Math.max(0,40-qs.length),questionIds:[...local.keys()].map(k=>canonical.get(k).canonicalId),sources:[...new Set(qs.map(q=>q.source).filter(Boolean))],types:distribution('questionType'),difficulty:distribution('difficulty'),checks:{exactDedup:true,semanticDedup:'待人工複核',curriculum:id==='g2kfinal7'?'同版114學校課程活動一至五已核；115細目待核':added?'沿用已建置單元，來源詳進度檔':'沿用既有標記，尚未重新逐單元核實'},deployment:id==='g2kfinal7'?'已發布34ebc363；Pages48910466229成功':id==='g1kfinal6'?'已發布4e7d93b':id==='g2kfinal6'?'已發布6c2d42b；Pages47738451751成功':'既有main',approvedShared:0});
 }
 for(const name of ['ChapterMath','TermSubjects']){
  for(const [id,u]of run(`Object.entries(${name}.units)`)){
@@ -24,6 +24,6 @@ for(const [id,m]of run('Object.entries(Mandarin.modes)'))if(m.type==='mix'){
 }
 const shared=[...canonical.values()].filter(x=>x.unitIds.length>1);
 const summary={units:units.length,atLeast40:units.filter(u=>u.total>=40).length,below40:units.filter(u=>u.total<40).length,gap:units.reduce((s,u)=>s+u.gap,0),exactSharedGroups:shared.length};
-fs.writeFileSync('question-bank-unit-stats.json',JSON.stringify({checkedAt:'2026-12-12',targetPerUnit:40,base:'354a2e7',method:'exact text/prompt/answer/proof dedup; not full curriculum or semantic audit',summary,units},null,2)+'\n');
+fs.writeFileSync('question-bank-unit-stats.json',JSON.stringify({checkedAt:'2026-12-12',targetPerUnit:40,base:'34ebc363f4bec5789b29472d59e3bed67fcb6c6b',method:'exact text/prompt/answer/proof dedup; not full curriculum or semantic audit',summary,units},null,2)+'\n');
 fs.writeFileSync('question-bank-shared-map.json',JSON.stringify({checkedAt:'2026-12-12',status:'候選對照，未核定者不可跨版本擴大抽題',groups:shared},null,2)+'\n');
 console.log(summary);
