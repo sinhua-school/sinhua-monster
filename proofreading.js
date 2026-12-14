@@ -5,6 +5,7 @@ const Proofreading=(()=>{
  function errorsOf(q){return q.proof.errors||[{index:q.proof.index,correct:q.proof.correct,wrong:q.proof.wrong,choices:q.proof.choices||[q.proof.correct,q.proof.wrong]}];}
  function render(q){
   selected=false;$('equation').classList.toggle('proofPaper',!!q.proof);$('choices').hidden=!!q.proof;if(!q.proof)return;
+  $('equation').classList.remove('proofFinished');
   const p=q.proof,errors=errorsOf(q),done=new Set(),box=$('equation');box.replaceChildren();
   const title=document.createElement('span');title.className='proofLabel';title.textContent=q.professional?'專業校對 · 可能有0～2處錯字':'小老師批改 · 圈錯字';box.append(title);
   const sentence=document.createElement('div');sentence.className='proofSentence';
@@ -33,7 +34,7 @@ const Proofreading=(()=>{
   box.setAttribute('aria-label',p.sentence+(q.professional?'，找出所有錯字；若沒有錯字，選這句沒有錯字。':'，圈出一個錯字，再選正字。'));
   $('choices').replaceChildren();
  }
- function complete(q){$('equation').setAttribute('aria-label',q.proof.fixed+'，批改完成');$('equation').querySelector('.proofLabel').textContent='✓ 批改完成';$('equation').querySelectorAll('button').forEach(b=>b.disabled=true);feedback('訂正：'+q.value+'。批改完成！','good');if(q.professional){const note=document.createElement('div');note.className='proofReview';const heading=document.createElement('strong');heading.textContent='上一題校對解析：'+q.value;const text=document.createElement('p');text.textContent=q.explanation;note.append(heading,text);$('worldScene').append(note);}}
+ function complete(q){$('equation').classList.add('proofFinished');$('equation').setAttribute('aria-label',q.proof.fixed+'，批改完成');$('equation').querySelector('.proofLabel').textContent='✓ 批改完成';$('equation').querySelectorAll('button').forEach(b=>b.disabled=true);feedback('訂正：'+q.value+'。批改完成！','good');if(q.professional){const note=document.createElement('div');note.className='proofReview';const heading=document.createElement('strong');heading.textContent='上一題校對解析：'+q.value;const text=document.createElement('p');text.textContent=q.explanation;note.append(heading,text);$('worldScene').append(note);}}
  function modeFor(m){
   if(world==="proof"&&$("proofLevel").value==="math")return "g6visual-proof";
   if(world!=="proof")return m==="proof-pro"?"g4zhn7-word":m;
@@ -57,11 +58,13 @@ const Proofreading=(()=>{
  }
  function drawDesk(){
   const scene=$('worldScene');scene.className='proofDesk';scene.replaceChildren();
-  const title=document.createElement('strong');title.textContent='我的批改紀錄';scene.append(title);
-  const tally=document.createElement('p');tally.textContent='已批改 '+completed+' 題';scene.append(tally);
+  const art=document.createElement('img');art.className='proofDeskArt';art.src='proof-desk-v1.webp';art.alt='';art.setAttribute('aria-hidden','true');scene.append(art);
+  const ledger=document.createElement('div');ledger.className='proofLedger';scene.append(ledger);
+  const title=document.createElement('strong');title.textContent='我的批改紀錄';ledger.append(title);
+  const tally=document.createElement('p');tally.textContent='已批改 '+completed+' 題';ledger.append(tally);
   const stamps=document.createElement('div');stamps.className='proofStamps';
-  for(let i=0;i<Math.min(completed,12);i++){const stamp=document.createElement('span');stamp.textContent='✓';stamps.append(stamp);}scene.append(stamps);
-  const stars=document.createElement('p');stars.textContent='最高連擊 '+bestCombo+' 題'+(combo>0&&combo%3===0?' · ★ 優秀小老師':'');scene.append(stars);
+  for(let i=0;i<Math.min(completed,12);i++){const stamp=document.createElement('span');stamp.textContent='✓';stamp.setAttribute('aria-hidden','true');stamps.append(stamp);}ledger.append(stamps);
+  const stars=document.createElement('p');stars.textContent='最高連擊 '+bestCombo+' 題'+(combo>0&&combo%3===0?' · ★ 優秀小老師':'');ledger.append(stars);
   $('stage').textContent=mode==='g6visual-proof'?'找錯步驟・選訂正':'圈錯字・選正字';$('beastName').textContent='小老師批改';$('hpLabel').textContent=completed+' 題';$('defeated').textContent=completed;
  }
  function proDeck(last){return Practice.balanced([['single','clean','double'].map(type=>ProfessionalProof.filter(q=>q.proofTask===type))],last).slice(0,15).map(q=>structuredClone(q));}

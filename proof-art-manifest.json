@@ -1,0 +1,26 @@
+{
+  "batch": 8,
+  "date": "2026-12-14",
+  "reference": "Existing home-proof-v1.webp and family-poster.jpeg; no original character assets replaced",
+  "assets": [
+    {
+      "file": "proof-desk-v1.webp",
+      "sha256": "f23564d9e02c61155c63fb80f8cb57a9b575748c6eaccda3b3342546b37a0d71",
+      "bytes": 79866,
+      "generator": "image_gen.imagegen"
+    },
+    {
+      "file": "proof-stamp-v1.webp",
+      "sha256": "37c479698390c4939d8f1c174a438604c86555c7051056589fce9e68f191529e",
+      "bytes": 16508,
+      "generator": "image_gen.imagegen"
+    }
+  ],
+  "checks": [
+    "No generated Chinese: exact labels rendered by DOM",
+    "Full desk, pencil, book and stamp within canvas; no characters or limbs generated",
+    "Transparent stamp interior and complete border checked",
+    "WebP conversion and size reduction only; no raster repaint"
+  ],
+  "deployment": "pending"
+}
