@@ -1,0 +1,50 @@
+/* Batch 8: generated classroom desk and ink stamp. No gameplay changes. */
+body.gameScreen #worldScene.proofDesk{inset:8px;display:grid;grid-template-columns:minmax(0,42%) minmax(0,1fr);align-content:start;align-items:center;gap:12px;padding:12px;background:#f9f3df;border:1px solid #d7c9a9;}
+.proofDeskArt{display:block;width:100%;height:235px;object-fit:contain;pointer-events:none;}
+.proofLedger{min-width:0;}
+.proofLedger>strong{font-size:22px;line-height:1.4;}
+.proofLedger p{font-size:18px;line-height:1.5;margin:10px 0;}
+body.gameScreen .proofDesk .proofStamps{gap:6px;}
+body.gameScreen .proofDesk .proofStamps span{flex:none;background:url('proof-stamp-v1.webp') center/contain no-repeat;border:0;border-radius:0;width:36px;height:36px;font:700 23px/36px system-ui;color:#b83d3d;}
+body.gameScreen .proofDesk .proofReview{grid-column:1/-1;background:#fffef8;border:1px solid #d7c9a9;border-radius:10px;padding:12px;margin:0;}
+body.gameScreen .proofDesk .proofReview strong{font-size:18px;}
+body.gameScreen .proofDesk .proofReview p{font-size:22px;line-height:1.6;}
+body.gameScreen #equation.proofPaper{border:2px solid #d7c9a9;border-left:5px solid #cd5753;background:#fffdf5;box-shadow:0 3px 0 #d7c9a92b;}
+body.gameScreen #equation .proofChar{min-width:44px;min-height:44px;}
+body.gameScreen #equation .proofChar.circled{border:2px solid #c64343;background:#fff0ec;box-shadow:inset 0 0 0 1px #c6434320;}
+body.gameScreen #equation .proofChar.corrected{border-color:#21805c;background:#e8f5ec;color:#176046;text-decoration:underline;text-underline-offset:5px;}
+.proofFinished .proofLabel{color:#ab3636;}
+.proofFinished .proofLabel::after{content:'完成';display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;width:46px;height:46px;margin-left:12px;background:url('proof-stamp-v1.webp') center/contain no-repeat;font:700 14px/1 system-ui;animation:proofStampIn 160ms ease-out;}
+@keyframes proofStampIn{from{opacity:0;transform:scale(1.12) rotate(-5deg)}to{opacity:1;transform:scale(1) rotate(-5deg)}}
+@media(max-width:1366px) and (max-height:1100px), (max-width:760px){
+ body.gameScreen #worldScene.proofDesk{inset:4px;padding:6px;grid-template-columns:52px minmax(0,1fr);gap:6px;}
+ .proofDeskArt{height:110px;}
+ .proofLedger>strong{font-size:16px;}
+ body.gameScreen .proofLedger p{font-size:14px;margin:4px 0;}
+ body.gameScreen .proofDesk .proofStamps{display:none;}
+}
+@media(max-width:760px), (max-height:440px){
+ body.gameScreen #worldScene.proofDesk{display:block;padding:5px;}
+ .proofDeskArt{display:none;}
+ .proofLedger>strong{font-size:16px;}
+ .proofFinished .proofLabel::after{width:32px;height:32px;font-size:11px;margin-left:6px;}
+}
+@media(prefers-reduced-motion:reduce){.proofFinished .proofLabel::after{animation:none;}}
+.reducedEffects .proofFinished .proofLabel::after{animation:none;}
+/* Short landscape: readable paper beside corrections, not a squeezed strip. */
+@media(min-width:560px) and (max-height:520px){
+ body.gameScreen.proofMode:has(#equation.proofPaper) #gameScreen .letter-body{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;gap:6px;padding:8px;}
+ body.gameScreen.proofMode:has(#equation.proofPaper) .letterhead{grid-area:1/1/2/-1;}
+ body.gameScreen.proofMode:has(#equation.proofPaper) #equation.proofPaper{grid-area:2/1/3/2;margin:0;align-content:start;}
+ body.gameScreen.proofMode:has(#equation.proofPaper) .answerzone{grid-area:2/2/3/3;overflow:auto;padding:4px;align-self:stretch;}
+ body.gameScreen.proofMode:has(#equation.proofPaper) #choices{grid-template-columns:repeat(3,minmax(0,1fr));}
+ body.gameScreen.proofMode:has(#equation.proofPaper) #comboBar{grid-area:3/1/4/2;margin:0;}
+ body.gameScreen.proofMode:has(#equation.proofPaper) .letterfoot{grid-area:3/2/4/3;margin:0;justify-self:end;}
+ body.gameScreen.proofMode:has(#equation.proofPaper) #hint{grid-area:2/1/3/2;z-index:4;max-height:100%;}
+ body.gameScreen.proofMode:has(#equation.proofPaper) .proofLabel{font-size:14px;line-height:1.4;margin-bottom:3px;}
+}
+@media(min-width:1367px){
+ body.gameScreen.proofMode:has(#equation.proofPaper) #gameScreen .letter{height:100%;min-height:0;overflow:hidden;}
+ body.gameScreen.proofMode:has(#equation.proofPaper) .letter-body{height:100%;box-sizing:border-box;min-height:0;overflow:hidden;}
+ body.gameScreen.proofMode:has(#equation.proofPaper) #equation.proofPaper{flex:1 1 0;min-height:0;overflow:auto;overscroll-behavior:contain;}
+}
