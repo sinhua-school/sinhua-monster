@@ -22,5 +22,13 @@
     "Transparent stamp interior and complete border checked",
     "WebP conversion and size reduction only; no raster repaint"
   ],
-  "deployment": "pending"
+  "deployment": {
+    "status": "live-verified",
+    "commit": "fdcae32b2d62d5909c80ad779d7481cea8883718",
+    "pagesRun": "49300047007",
+    "verifiedDate": "2026-12-14",
+    "formalFilesSha256Match": true,
+    "liveInteraction": "5-task course session; correction, stamp, combo, next and settlement verified",
+    "viewportTesting": "Chromium simulation; not physical devices"
+  }
 }

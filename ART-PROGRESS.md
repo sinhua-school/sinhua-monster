@@ -229,7 +229,7 @@ Pages run `48789500659` 的 build、report-build-status、deploy 全部 success�
 正式網址：https://sinhua-school.github.io/sinhua-monster/ 。本批完成，累計7／10批；下一批第八批「小老師批改：批改桌面、紅筆圈選、正字與蓋章視覺」。
 
 
-## 2026-12-14 第八批：小老師批改（本機驗收，等待發布確認）
+## 2026-12-14 第八批：小老師批改（已發布並驗收）
 
 - 開工與提交前同步 `main 3ac445da0e81d5e119774ea33acb12632c5359fb`，獨立目錄 `/workspace/sites/sinhua-art`。不讀寫其他任務的可變目錄。
 - 製作生成插畫 `proof-desk-v1.webp`（木桌、紅鉛筆、書本、印章）及透明 `proof-stamp-v1.webp`。實際整合於批改紀錄及答對完成標記；來源、SHA256 與視覺檢查見 `proof-art-manifest.json`。
@@ -242,8 +242,15 @@ Pages run `48789500659` 的 build、report-build-status、deploy 全部 success�
 - `test-answer-ui.cjs`（僅調整測試執行器套件路徑）：六模式×五尺寸30組啟動／答題／返回、44px答案與字體檢查通過。
 - `test-sayings.cjs`：120項資料與原答案保存通過；`test-sorting.cjs`：20主題357題通過。數學72圖形及7數學分貨主題120題獨立核算通過；舊 `test-math-visual.cjs` 的歷史 `1dcb865` 全檔快照已過時，改以本次開工main做不變性比較後通過（未修改原測試檔）。
 - `test-proof-art-extra.cjs`：五尺寸的數學批改選步驟／選正解／閱讀下一題，以及專業模式限時結算、正常蓋章與減少特效通過。
-- 以上皆為 Chromium 瀏覽器模擬，非iPad／手機／白板實機。正式站尚待驗證，不計已上線。
+- 以上皆為 Chromium 瀏覽器模擬，非iPad／手機／白板實機。正式互動驗證另見下方發布紀錄。
 
 ### 續作與發布
 - 預備分支 `codex/art8-proof-20261214`。GitHub連接工具建立分支回403，瀏覽器既有登入可用，改以網頁只上傳本批差異。
-- 待正式部署成功與實際操作核驗後才將第八批標記完成；下一批第九批共用回饋與結算，不重做妙語圖卡。
+- 第八批已完成；下一批第九批共用回饋與結算，不重做妙語圖卡。
+
+### 正式發布確認（2026-12-14）
+- 本批遠端提交 `d35501a94b2074670219626fe78727b6d38e6a15`，PR #9：https://github.com/sinhua-school/sinhua-monster/pull/9 。main合併提交 `fdcae32b2d62d5909c80ad779d7481cea8883718`。發布前後fetch核對，遠端完整樹與本機驗收樹差異為零，未覆寫其他任務。
+- Pages run `49300047007` completed／success；正式 index.html、proofreading.js、proof-art.css、proof-desk-v1.webp、proof-stamp-v1.webp 五檔SHA256均與驗收版本一致。
+- 正式站重整後確認新CSS與720px桌面插畫載入，object-fit:contain。雲端瀏覽器完成課程模式固定5題：圈錯字、選正字、proofFinished蓋章、連擊1至5、自動下一題，結算答對5／最高連擊5／稱號「抓錯字之王」。測試暱稱沿用測試環境，僅該瀏覽器本機紀錄。
+- 本次正式單課題池抽到同一句重複題；這是既有小題池行為，本批不更改題目或抽題規則，題庫任務可另行檢查該課覆蓋。
+- 正式網址：https://sinhua-school.github.io/sinhua-monster/ 。累計完成8／10批；下一批為第九批「共用回饋與結算、妙語外框」。未宣稱正式站五尺寸或實機驗收。
