@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-12",
+  "checkedAt": "2026-12-15",
   "targetPerUnit": 40,
-  "base": "34ebc363f4bec5789b29472d59e3bed67fcb6c6b",
+  "base": "9e24b4d6853172a67d7a5bf55e82a219ec491f7a",
   "method": "exact text/prompt/answer/proof dedup; not full curriculum or semantic audit",
   "summary": {
     "units": 158,
-    "atLeast40": 52,
-    "below40": 106,
-    "gap": 2962,
+    "atLeast40": 53,
+    "below40": 105,
+    "gap": 2927,
     "exactSharedGroups": 371
   },
   "units": [
@@ -2021,31 +2021,82 @@
       "subject": "math",
       "term": "上",
       "existing": 5,
-      "added": 0,
-      "total": 5,
-      "gap": 35,
+      "added": 35,
+      "total": 40,
+      "gap": 0,
       "questionIds": [
         "lower-v1:g2kmath:u8:q1",
         "lower-v1:g2kmath:u8:q2",
         "lower-v1:g2kmath:u8:q3",
         "lower-v1:g2kmath:u8:q4",
-        "lower-v1:g2kmath:u8:q5"
+        "lower-v1:g2kmath:u8:q5",
+        "qb40-v1:g2-time:1",
+        "qb40-v1:g2-time:2",
+        "qb40-v1:g2-time:3",
+        "qb40-v1:g2-time:4",
+        "qb40-v1:g2-time:5",
+        "qb40-v1:g2-time:6",
+        "qb40-v1:g2-time:7",
+        "qb40-v1:g2-time:8",
+        "qb40-v1:g2-time:9",
+        "qb40-v1:g2-time:10",
+        "qb40-v1:g2-time:11",
+        "qb40-v1:g2-time:12",
+        "qb40-v1:g2-time:13",
+        "qb40-v1:g2-time:14",
+        "qb40-v1:g2-time:15",
+        "qb40-v1:g2-time:16",
+        "qb40-v1:g2-time:17",
+        "qb40-v1:g2-time:18",
+        "qb40-v1:g2-time:19",
+        "qb40-v1:g2-time:20",
+        "qb40-v1:g2-time:21",
+        "qb40-v1:g2-time:22",
+        "qb40-v1:g2-time:23",
+        "qb40-v1:g2-time:24",
+        "qb40-v1:g2-time:25",
+        "qb40-v1:g2-time:26",
+        "qb40-v1:g2-time:27",
+        "qb40-v1:g2-time:28",
+        "qb40-v1:g2-time:29",
+        "qb40-v1:g2-time:30",
+        "qb40-v1:g2-time:31",
+        "qb40-v1:g2-time:32",
+        "qb40-v1:g2-time:33",
+        "qb40-v1:g2-time:34",
+        "qb40-v1:g2-time:35"
       ],
       "sources": [
-        "https://www.pubu.com.tw/ebook/686985"
+        "https://www.pubu.com.tw/ebook/686985",
+        "https://www.cp.ptc.edu.tw/storage/134656/134656_114_B-04_2A.pdf?1767726836="
       ],
       "types": {
-        "觀念選擇": 5
+        "觀念選擇": 5,
+        "數字鐘認讀": 8,
+        "往後整小時": 6,
+        "往前整小時": 4,
+        "整時經過時間": 6,
+        "分針大格": 4,
+        "針的分工": 1,
+        "分鐘小格": 1,
+        "時針位置": 1,
+        "半點認讀": 1,
+        "整點辨認": 1,
+        "時刻順序": 1,
+        "錯誤辨識": 1
       },
       "difficulty": {
-        "未標記": 5
+        "未標記": 5,
+        "基礎": 12,
+        "標準": 22,
+        "進階": 1
       },
       "checks": {
         "exactDedup": true,
         "semanticDedup": "待人工複核",
-        "curriculum": "沿用既有標記，尚未重新逐單元核實"
+        "curriculum": "沿用已建置單元，來源詳進度檔"
       },
-      "deployment": "既有main",
+      "deployment": "本批待發布",
       "approvedShared": 0
     },
     {
