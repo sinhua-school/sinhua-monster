@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-15",
+  "dataSha256": "4fe76cde6cbd1dd6970869c4b5fe1ae83ee5c4424260da874103e8ac87f33d78",
+  "figuresSha256": "16d7a262e91b1382e44240e5b6684312526196bb1d68c87739c07d2534315351",
+  "engine": "Chromium browser simulation, not physical devices",
+  "questionChecks": 400,
+  "viewports": [
+    [
+      390,
+      664
+    ],
+    [
+      844,
+      390
+    ],
+    [
+      768,
+      940
+    ],
+    [
+      1024,
+      650
+    ],
+    [
+      1366,
+      900
+    ]
+  ],
+  "status": "pass",
+  "scope": "standalone preview only; production games not integrated"
+}
