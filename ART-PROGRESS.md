@@ -255,13 +255,13 @@ Pages run `48789500659` 的 build、report-build-status、deploy 全部 success�
 - 本次正式單課題池抽到同一句重複題；這是既有小題池行為，本批不更改題目或抽題規則，題庫任務可另行檢查該課覆蓋。
 - 正式網址：https://sinhua-school.github.io/sinhua-monster/ 。累計完成8／10批；下一批為第九批「共用回饋與結算、妙語外框」。未宣稱正式站五尺寸或實機驗收。
 
-## 2026-12-15 介面檢核：第9、10批的子批 A（本機通過，待正式發布）
+## 2026-12-15 介面檢核：第9、10批的子批 A（已驗收發布）
 
 本節接續原十批，原第1～8批完成狀態不變；第9、10批尚未全部完成。最新基底 `0240b8da0ec98c5e81635de186b74bdf1d58b5ee`，獨立目錄 `/workspace/sites/sinhua-art-ui`、分支 `codex/art-ui-a-20261215`。保留當日晚間已發布的61～70妙語插畫及最新題庫；沒有重製任何既有素材。
 
 ### 子批核取清單
 - [x] A：完成程式修復及本機六尺寸驗證；正式部署另見後續補記。
-- [ ] A：GitHub Pages部署提交、正式檔案與正式互動確認。
+- [x] A：GitHub Pages部署提交、正式檔案與正式互動確認（下方2026-12-15發布補記）。
 - [ ] B：課程優先流程、精簡首頁與設定整併，尚未開始，不能視為本批完成。
 - [ ] C：場景／收藏布局、照片12/24題、分貨10/20件與整體驗收，尚未開始。
 
@@ -284,3 +284,10 @@ Pages run `48789500659` 的 build、report-build-status、deploy 全部 success�
 - 已以正式站瀏覽器及截圖確認原結算直列缺陷；正式修正版的驗證仍待發布後另記。程式通過不能等同已上線。
 
 GitHub連接器建立分支回403（Resource not accessible by integration）；改以已登入的GitHub網頁保存本批差異。發布前再次同步main、比對完整差異並重新確認測試。下一步先完成A正式發布核驗，再做B；不跳到C，不將第9／10批整批預先勾選完成。
+
+### A 正式發布補記（2026-12-15）
+- PR #10：https://github.com/sinhua-school/sinhua-monster/pull/10 ，本批遠端提交 `725f5d6035cdc77e9c505a7571fd99a50cb951a8`，正式 main 合併提交 `9981bb05da886ebf11b30c3e1025e9bb111e2ae5`。發布前後同步 main，遠端完整樹與本機驗收版本差異為零。
+- GitHub Pages run `49548466037` 已 completed／success，build、deploy、report-build-status 皆成功：https://github.com/sinhua-school/sinhua-monster/actions/runs/49548466037 。
+- 正式站 `index.html`、`adventure.css`、`adventure.js`、`global-zhuyin.js`、`ui-readability.css`、`ui-readability.js` 六檔 SHA256 全數與本機驗收檔一致。
+- 正式站雲端瀏覽器實際操作：進入妙語固定5題，第一題答對後放大解說，切換注音關／開，回到原題再按下一題，進入第2題後返回首頁。解說期間計時維持4.7秒，下一題後恢復；暱稱欄桌面實測約740px，標題列只有一組注音／關閉。此正式操作未完成結算，不寫入測試排行或收藏；完整局、救援及六尺寸驗收使用上列隔離本機瀏覽器。
+- 正式網址：https://sinhua-school.github.io/sinhua-monster/ 。A 已完成；原第9、10批仍未全部完成，下一個子批為 B（課程優先流程及設定整併），C 收藏／場景／總驗收尚待處理。未修改其他排程、題庫或既有生成素材。
