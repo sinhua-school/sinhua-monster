@@ -6,7 +6,7 @@
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/8414616febcbec9ec048f9878315256194011e21/rebus-extra.js",
     "generator": "built-in image_gen",
     "visualCheck": "湖水與天空都呈現相同的淺藍色，遠處水天相接，提示水天一色。",
-    "status": "local_verified_pending_deployment",
+    "status": "published_verified",
     "checks": [
       "visual_clue_review",
       "original_fields_unchanged",
@@ -15,7 +15,9 @@
       "reading_pause",
       "asset_link"
     ],
-    "deploymentCommit": null
+    "deploymentCommit": "163693b56ce4abad3a33d129839124b0f155506d",
+    "pagesRun": 49536616854,
+    "productionFileMatch": true
   },
   {
     "id": "rebus-v1-62",
@@ -24,7 +26,7 @@
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/8414616febcbec9ec048f9878315256194011e21/rebus-extra.js",
     "generator": "built-in image_gen",
     "visualCheck": "寬闊海面配上天空中的空心「天」字，以海闊、天空的字謎提示答案；成語也形容開闊或談話不受拘束。",
-    "status": "local_verified_pending_deployment",
+    "status": "published_verified",
     "checks": [
       "visual_clue_review",
       "original_fields_unchanged",
@@ -33,7 +35,9 @@
       "reading_pause",
       "asset_link"
     ],
-    "deploymentCommit": null
+    "deploymentCommit": "163693b56ce4abad3a33d129839124b0f155506d",
+    "pagesRun": 49536616854,
+    "productionFileMatch": true
   },
   {
     "id": "rebus-v1-63",
@@ -42,7 +46,7 @@
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/8414616febcbec9ec048f9878315256194011e21/rebus-extra.js",
     "generator": "built-in image_gen",
     "visualCheck": "明亮太陽照著草地，柔和風線吹過花朵，表現風和日麗的好天氣。",
-    "status": "local_verified_pending_deployment",
+    "status": "published_verified",
     "checks": [
       "visual_clue_review",
       "original_fields_unchanged",
@@ -51,7 +55,9 @@
       "reading_pause",
       "asset_link"
     ],
-    "deploymentCommit": null
+    "deploymentCommit": "163693b56ce4abad3a33d129839124b0f155506d",
+    "pagesRun": 49536616854,
+    "productionFileMatch": true
   },
   {
     "id": "rebus-v1-64",
@@ -60,7 +66,7 @@
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/8414616febcbec9ec048f9878315256194011e21/rebus-extra.js",
     "generator": "built-in image_gen",
     "visualCheck": "風從左邊吹向右邊，草葉向右彎動，用風吹、草動提示答案；成語也比喻細微的動靜。",
-    "status": "local_verified_pending_deployment",
+    "status": "published_verified",
     "checks": [
       "visual_clue_review",
       "original_fields_unchanged",
@@ -69,7 +75,9 @@
       "reading_pause",
       "asset_link"
     ],
-    "deploymentCommit": null
+    "deploymentCommit": "163693b56ce4abad3a33d129839124b0f155506d",
+    "pagesRun": 49536616854,
+    "productionFileMatch": true
   },
   {
     "id": "rebus-v1-65",
@@ -78,7 +86,7 @@
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/8414616febcbec9ec048f9878315256194011e21/rebus-extra.js",
     "generator": "built-in image_gen",
     "visualCheck": "兩人穿救生衣，同坐一艘船，在風雨中合力划槳，提示風雨同舟，比喻共同度過困難。",
-    "status": "local_verified_pending_deployment",
+    "status": "published_verified",
     "checks": [
       "visual_clue_review",
       "original_fields_unchanged",
@@ -87,7 +95,9 @@
       "reading_pause",
       "asset_link"
     ],
-    "deploymentCommit": null
+    "deploymentCommit": "163693b56ce4abad3a33d129839124b0f155506d",
+    "pagesRun": 49536616854,
+    "productionFileMatch": true
   },
   {
     "id": "rebus-v1-66",
@@ -96,7 +106,7 @@
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/8414616febcbec9ec048f9878315256194011e21/rebus-extra.js",
     "generator": "built-in image_gen",
     "visualCheck": "上方霜晶框寫「霜」，下方雪堆框寫「雪」，箭頭表示再加上；這是字謎，成語比喻壞情況又變得更糟，不是霜形成的科學圖。",
-    "status": "local_verified_pending_deployment",
+    "status": "published_verified",
     "checks": [
       "visual_clue_review",
       "original_fields_unchanged",
@@ -105,7 +115,9 @@
       "reading_pause",
       "asset_link"
     ],
-    "deploymentCommit": null
+    "deploymentCommit": "163693b56ce4abad3a33d129839124b0f155506d",
+    "pagesRun": 49536616854,
+    "productionFileMatch": true
   },
   {
     "id": "rebus-v1-67",
@@ -114,7 +126,7 @@
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/8414616febcbec9ec048f9878315256194011e21/rebus-extra.js",
     "generator": "built-in image_gen",
     "visualCheck": "油滴往下落到火焰上，用火上再加油提示答案，比喻使事情更激烈或更糟；圖是象徵線索，不可模仿。",
-    "status": "local_verified_pending_deployment",
+    "status": "published_verified",
     "checks": [
       "visual_clue_review",
       "original_fields_unchanged",
@@ -123,7 +135,9 @@
       "reading_pause",
       "asset_link"
     ],
-    "deploymentCommit": null
+    "deploymentCommit": "163693b56ce4abad3a33d129839124b0f155506d",
+    "pagesRun": 49536616854,
+    "productionFileMatch": true
   },
   {
     "id": "rebus-v1-68",
@@ -132,7 +146,7 @@
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/8414616febcbec9ec048f9878315256194011e21/rebus-extra.js",
     "generator": "built-in image_gen",
     "visualCheck": "火焰上方有三個「丈」字，向上箭頭表示冒起；用誇張字謎提示非常生氣，不是真實高度測量。",
-    "status": "local_verified_pending_deployment",
+    "status": "published_verified",
     "checks": [
       "visual_clue_review",
       "original_fields_unchanged",
@@ -141,7 +155,9 @@
       "reading_pause",
       "asset_link"
     ],
-    "deploymentCommit": null
+    "deploymentCommit": "163693b56ce4abad3a33d129839124b0f155506d",
+    "pagesRun": 49536616854,
+    "productionFileMatch": true
   },
   {
     "id": "rebus-v1-69",
@@ -150,7 +166,7 @@
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/8414616febcbec9ec048f9878315256194011e21/rebus-extra.js",
     "generator": "built-in image_gen",
     "visualCheck": "愛心代表心裡想的，嘴巴代表說出口的話，中間不等號表示兩者不一致，提示心口不一。",
-    "status": "local_verified_pending_deployment",
+    "status": "published_verified",
     "checks": [
       "visual_clue_review",
       "original_fields_unchanged",
@@ -159,7 +175,9 @@
       "reading_pause",
       "asset_link"
     ],
-    "deploymentCommit": null
+    "deploymentCommit": "163693b56ce4abad3a33d129839124b0f155506d",
+    "pagesRun": 49536616854,
+    "productionFileMatch": true
   },
   {
     "id": "rebus-v1-70",
@@ -168,7 +186,7 @@
     "source": "https://github.com/sinhua-school/sinhua-monster/blob/8414616febcbec9ec048f9878315256194011e21/rebus-extra.js",
     "generator": "built-in image_gen",
     "visualCheck": "花瓣大大張開，花心是一顆愛心，用心與花盛開的組合提示非常高興；「怒放」是盛開，不是生氣。",
-    "status": "local_verified_pending_deployment",
+    "status": "published_verified",
     "checks": [
       "visual_clue_review",
       "original_fields_unchanged",
@@ -177,6 +195,8 @@
       "reading_pause",
       "asset_link"
     ],
-    "deploymentCommit": null
+    "deploymentCommit": "163693b56ce4abad3a33d129839124b0f155506d",
+    "pagesRun": 49536616854,
+    "productionFileMatch": true
   }
 ]
