@@ -1,7 +1,7 @@
 {
   "checkedAt": "2026-12-15",
   "targetPerUnit": 40,
-  "base": "9e24b4d6853172a67d7a5bf55e82a219ec491f7a",
+  "base": "f8cf49ea1f5ed77c4bd04c6bb0f34504fd56d9ec",
   "method": "exact text/prompt/answer/proof dedup; not full curriculum or semantic audit",
   "summary": {
     "units": 158,
@@ -2094,9 +2094,9 @@
       "checks": {
         "exactDedup": true,
         "semanticDedup": "待人工複核",
-        "curriculum": "沿用已建置單元，來源詳進度檔"
+        "curriculum": "同版114學校課程活動一至四已核；115細目及指針圖像覆蓋待核"
       },
-      "deployment": "本批待發布",
+      "deployment": "已發布f8cf49ea；Pages49434845518成功",
       "approvedShared": 0
     },
     {
