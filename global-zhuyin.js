@@ -18,7 +18,7 @@ window.GlobalZhuyin=(()=>{
   document.documentElement.classList.toggle('globalRubyOff',!enabled);
   const legacy=document.getElementById('idiomRuby');if(legacy){legacy.checked=enabled;legacy.closest('label').hidden=true;}
   // Modals make the page header inert, so expose the same switch inside them.
-  for(const d of document.querySelectorAll('dialog[open]'))if(d.id!=='relayDialog'&&!d.querySelector('.globalRubyToggle'))d.prepend(control());
+  for(const d of document.querySelectorAll('dialog[open]'))if(d.id!=='relayDialog'&&!d.querySelector('.globalRubyToggle'))(d.querySelector('.dialogtop')||d).insertBefore(control(),d.querySelector('.dialogtop .close')||null);
   for(const b of document.querySelectorAll('.globalRubyToggle')){const text='注音：'+(enabled?'開':'關');if(b.textContent!==text)b.textContent=text;b.setAttribute('aria-pressed',String(enabled));b.title='全遊戲共用；讀音作答選項仍保留';}
   if(enabled){document.querySelectorAll(roots).forEach(annotate);}if(typeof fitAnswerChoices==='function')fitAnswerChoices();
   const note=document.getElementById('globalRubyNotice');if(note){note.textContent=warning;note.hidden=!warning;}

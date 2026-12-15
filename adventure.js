@@ -68,12 +68,12 @@ window.Adventure=(()=>{
   const rank=document.createElement('span');rank.className='resultRank';rank.textContent=(stats.reviewMode?'複習稱號':'本局稱號')+' · '+award.rank;
   const message=document.createElement('strong');message.className='resultTitle';message.textContent=award.title;
   const declaration=document.createElement('p');declaration.className='resultDeclaration';declaration.textContent=award.declaration;
-  copy.append(rank,message,declaration);hero.append(copy);
+  copy.append(rank,message);hero.append(copy);details.append(declaration);
   const reason=document.createElement('p');reason.className='awardReason';reason.textContent=award.reason;
   const rule=document.createElement('p');rule.className='awardRule';rule.textContent=award.rule;
   details.insertBefore(rule,summary.nextSibling);details.insertBefore(reason,rule);
   const score=document.createElement('div');score.className='resultScores';
-  for(const [label,value] of [...(stats.world==='sorting'?[['首次答對',stats.independent],['提示／訂正完成',stats.completed-stats.independent]]:[['答對題數',stats.completed]]),['最高連擊',stats.bestCombo],...(stats.elapsed?[['完成時間',stats.elapsed]]:[])]){const box=document.createElement('div'),n=document.createElement('strong'),l=document.createElement('span');n.textContent=value;l.textContent=label;box.append(n,l);score.append(box);}
+  for(const [label,value] of [...(stats.world==='sorting'?[['首次答對',stats.independent],['提示／訂正完成',stats.completed-stats.independent]]:[['答對題數',stats.completed]]),['最高連擊',stats.bestCombo],...(stats.elapsed?[['完成時間',stats.elapsed]]:[])]){const box=document.createElement('div'),n=document.createElement('strong'),l=document.createElement('span');n.className='resultValue';n.dataset.noZhuyin='';n.textContent=value;l.className='resultLabel';l.textContent=label;box.append(n,l);score.append(box);}
   const actions=document.createElement('div');actions.className='resultActions';again.textContent='再玩一次';again.onclick=()=>{el('dialog').close();newRound(mode);start();};actions.append(again);
   const home=document.createElement('button');home.className='tool';home.textContent='回首頁';home.onclick=returnHome;actions.append(home);
   body.replaceChildren(hero,score,actions,details);
