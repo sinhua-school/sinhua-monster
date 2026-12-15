@@ -254,3 +254,25 @@
 |rebus-v1-60|rebus-art-060.webp|8721b749|生成插畫、線索自檢、五尺寸互動、正式檔案一致；Pages成功|
 
 累計已插畫化、驗收並上線：成語60/100、歇後語10/30、俗語／格言10/30，共80/160。既有語句120項，尚待新增40則；本批沒有新增語句。下一批 rebus-v1-61～70。不修改任何其他排程，本任務尚未全數完成。
+
+
+## 2026-12-15 art7：61–70 本機驗收通過，待正式發布
+
+以最新 main `8414616febcbec9ec048f9878315256194011e21` 為基底；本批10張生成水彩卡通插畫，必要中文字由SVG精確疊加，提示與解圖同步更新。第65題初稿船槳不清楚，已重新生成兩人合力持槳版本。原100題答案、難度、注音、意思、例句及其他題庫與評分保持不變。
+
+|ID|圖檔|來源／檢核結果|發布狀態|
+|---|---|---|---|
+|rebus-v1-61|rebus-art-061.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/8414616febcbec9ec048f9878315256194011e21/rebus-extra.js)；湖水與天空都呈現相同的淺藍色，遠處水天相接，提示水天一色。|本機驗收通過；待正式提交與Pages確認|
+|rebus-v1-62|rebus-art-062.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/8414616febcbec9ec048f9878315256194011e21/rebus-extra.js)；寬闊海面配上天空中的空心「天」字，以海闊、天空的字謎提示答案；成語也形容開闊或談話不受拘束。|本機驗收通過；待正式提交與Pages確認|
+|rebus-v1-63|rebus-art-063.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/8414616febcbec9ec048f9878315256194011e21/rebus-extra.js)；明亮太陽照著草地，柔和風線吹過花朵，表現風和日麗的好天氣。|本機驗收通過；待正式提交與Pages確認|
+|rebus-v1-64|rebus-art-064.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/8414616febcbec9ec048f9878315256194011e21/rebus-extra.js)；風從左邊吹向右邊，草葉向右彎動，用風吹、草動提示答案；成語也比喻細微的動靜。|本機驗收通過；待正式提交與Pages確認|
+|rebus-v1-65|rebus-art-065.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/8414616febcbec9ec048f9878315256194011e21/rebus-extra.js)；兩人穿救生衣，同坐一艘船，在風雨中合力划槳，提示風雨同舟，比喻共同度過困難。|本機驗收通過；待正式提交與Pages確認|
+|rebus-v1-66|rebus-art-066.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/8414616febcbec9ec048f9878315256194011e21/rebus-extra.js)；上方霜晶框寫「霜」，下方雪堆框寫「雪」，箭頭表示再加上；這是字謎，成語比喻壞情況又變得更糟，不是霜形成的科學圖。|本機驗收通過；待正式提交與Pages確認|
+|rebus-v1-67|rebus-art-067.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/8414616febcbec9ec048f9878315256194011e21/rebus-extra.js)；油滴往下落到火焰上，用火上再加油提示答案，比喻使事情更激烈或更糟；圖是象徵線索，不可模仿。|本機驗收通過；待正式提交與Pages確認|
+|rebus-v1-68|rebus-art-068.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/8414616febcbec9ec048f9878315256194011e21/rebus-extra.js)；火焰上方有三個「丈」字，向上箭頭表示冒起；用誇張字謎提示非常生氣，不是真實高度測量。|本機驗收通過；待正式提交與Pages確認|
+|rebus-v1-69|rebus-art-069.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/8414616febcbec9ec048f9878315256194011e21/rebus-extra.js)；愛心代表心裡想的，嘴巴代表說出口的話，中間不等號表示兩者不一致，提示心口不一。|本機驗收通過；待正式提交與Pages確認|
+|rebus-v1-70|rebus-art-070.webp|[原題](https://github.com/sinhua-school/sinhua-monster/blob/8414616febcbec9ec048f9878315256194011e21/rebus-extra.js)；花瓣大大張開，花心是一顆愛心，用心與花盛開的組合提示非常高興；「怒放」是盛開，不是生氣。|本機驗收通過；待正式提交與Pages確認|
+
+驗證：test-idiom-art7.cjs、test-sayings.cjs、test-sorting.cjs通過；test-idiom-art7-browser.cjs通過390×664、844×390、768×940、1024×650及1366×900共50次逐題作答→閱讀→下一題，圖片完整、選項可點、閱讀暫停及返回；test-idiom-art7-settlement.cjs通過固定5題整局、限時閱讀超過整局時長仍暫停、恢復計時後結算與重整保留舊存檔。均為Chromium瀏覽器模擬，非實機。
+
+開工及發布前fetch確認main未變動。GitHub連接器寫入403，改用已登入GitHub網頁僅上傳本批差異。此節不代表已上線；正式累計仍為成語60/100、歇後語10/30、俗語／格言10/30，共80/160。待部署及正式互動確認後才計成語70/100、總90/160。現有語句仍120項；不新增重複語句、不改其他排程。下一批需先確認本批發布，再接71–80。

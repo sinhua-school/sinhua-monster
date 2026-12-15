@@ -58,6 +58,17 @@ const RebusCards=(()=>{
    }
    return svg;
   }
+  // art7: generated scenes, exact symbols and text clues.
+  if(kind>=61&&kind<=70){
+   el('image',{href:'rebus-art-'+String(kind).padStart(3,'0')+'.webp',x:0,y:0,width:320,height:320,preserveAspectRatio:'xMidYMid meet'});
+   const ink={fill:'#173d39','font-weight':700};
+   if(kind===62)text('天',160,83,68,{fill:'none',stroke:'#173d39','stroke-width':1.5});
+   if(kind===66){text('霜',160,77,60,ink);text('雪',160,235,60,ink);text('↓',160,155,36,ink);}
+   if(kind===67)text('油',239,91,46,ink);
+   if(kind===68){for(const y of [54,122,190])text('丈',159,y,43,ink);text('↑',239,129,48,ink);}
+   if(kind===69)text('≠',160,160,58,ink);
+   return svg;
+  }
   // art6: generated scenes and exact directional/type clues.
   if(kind>=51&&kind<=60){
    el('image',{href:'rebus-art-'+String(kind).padStart(3,'0')+'.webp',x:0,y:0,width:320,height:320,preserveAspectRatio:'xMidYMid meet'});
