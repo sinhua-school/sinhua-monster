@@ -69,6 +69,19 @@ const RebusCards=(()=>{
    if(kind===69)text('≠',160,160,58,ink);
    return svg;
   }
+  // art8: generated subjects; exact glyphs preserve the inside/outside clues.
+  if(kind>=71&&kind<=80){
+   el('image',{href:'rebus-art-'+String(kind).padStart(3,'0')+'.webp',x:0,y:0,width:320,height:320,preserveAspectRatio:'xMidYMid meet'});
+   const ink={fill:'#173d39','font-weight':700};
+   if(kind===71)text('123',160,158,70,{...ink,'font-family':'sans-serif'});
+   if(kind===74)text('章',208,148,75,ink);
+   if(kind===75)text('刀',160,154,64,ink);
+   if(kind===76){text('話',142,77,55,ink);text('話',162,174,61,ink);}
+   if(kind===77){text('弦',91,237,22,ink);text('音',248,160,78,ink);}
+   if(kind===78){text('言',88,154,70,ink);text('意',248,154,70,ink);}
+   if(kind===80)text('字',151,157,94,{...ink,fill:'#111111'});
+   return svg;
+  }
   // art6: generated scenes and exact directional/type clues.
   if(kind>=51&&kind<=60){
    el('image',{href:'rebus-art-'+String(kind).padStart(3,'0')+'.webp',x:0,y:0,width:320,height:320,preserveAspectRatio:'xMidYMid meet'});
