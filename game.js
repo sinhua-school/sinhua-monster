@@ -439,6 +439,7 @@ function showQuestion(continuing=false) {
   Idioms.render(q);
   Sorting.render(q);
   MathVisual.render(q);
+  QuestionBankTime.render(q);
   fitAnswerChoices();
 }
 function setHint(open,automatic=false) {

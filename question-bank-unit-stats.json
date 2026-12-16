@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-15",
+  "checkedAt": "2026-12-16",
   "targetPerUnit": 40,
-  "base": "f8cf49ea1f5ed77c4bd04c6bb0f34504fd56d9ec",
-  "method": "exact text/prompt/answer/proof dedup; not full curriculum or semantic audit",
+  "base": "571d2b4ede5c552df3ac5c85519cf13088620620",
+  "method": "exact text/prompt/answer/proof/clock dedup; not full curriculum or semantic audit",
   "summary": {
     "units": 158,
     "atLeast40": 53,
@@ -2076,7 +2076,7 @@
         "往後整小時": 6,
         "往前整小時": 4,
         "整時經過時間": 6,
-        "分針大格": 4,
+        "鐘面分針判讀": 4,
         "針的分工": 1,
         "分鐘小格": 1,
         "時針位置": 1,
@@ -2094,9 +2094,9 @@
       "checks": {
         "exactDedup": true,
         "semanticDedup": "待人工複核",
-        "curriculum": "同版114學校課程活動一至四已核；115細目及指針圖像覆蓋待核"
+        "curriculum": "同版114活動一至四已核；4題分針鐘面已驗；完整鐘面時刻對應、操作題及115細目待核"
       },
-      "deployment": "已發布f8cf49ea；Pages49434845518成功",
+      "deployment": "原40題已發布f8cf49ea；本批4題鐘面品質修訂待發布",
       "approvedShared": 0
     },
     {

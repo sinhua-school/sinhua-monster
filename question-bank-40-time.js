@@ -22,7 +22,26 @@ const QuestionBankTime=(()=>{
  ['錯誤辨識','小安把4:09讀成4點90分，哪裡讀錯？','09是9分',['4是40點','冒號表示加法'],'分鐘前面的0不表示十位有數量。','09表示9，不是90，正確讀法是4點9分。']
  ];
  for(const [t,text,v,w,h,e]of concepts)add(t,text,v,w,h,e,{kind:'concept'},t==='錯誤辨識'?'進階':'標準');
+ // Existing IDs retain answers/difficulty; diagrams improve representation, not counts.
+ for(const q of rows)if(q.facts.kind==='minute'){
+   q.clock={h:3,m:q.facts.n*5};q.text='看鐘面，長的分針表示幾分？';
+   q.questionType='鐘面分針判讀';q.checkedAt='2026-12-16';
+ }
+ function clockSVG(h,m){
+   const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');
+   svg.setAttribute('viewBox','0 0 220 220');svg.setAttribute('role','img');svg.setAttribute('aria-label',`鐘面：短時針在${h}與${h+1}之間，長分針指向${m/5}`);svg.classList.add('qbClock');
+   const el=(tag,attrs,text)=>{const e=document.createElementNS(ns,tag);for(const[k,v]of Object.entries(attrs))e.setAttribute(k,v);if(text)e.textContent=text;svg.append(e);return e;};
+   el('circle',{cx:110,cy:110,r:104,fill:'#fff',stroke:'#174e50','stroke-width':3});
+   for(let i=0;i<60;i++){const a=i*Math.PI/30,r=i%5?97:92;el('line',{x1:110+r*Math.sin(a),y1:110-r*Math.cos(a),x2:110+101*Math.sin(a),y2:110-101*Math.cos(a),stroke:'#174e50','stroke-width':i%5?1:3});}
+   for(let i=1;i<=12;i++){const a=i*Math.PI/6;el('text',{x:110+79*Math.sin(a),y:110-79*Math.cos(a)+7,'text-anchor':'middle','font-size':20,fill:'#173d40','font-family':'sans-serif'},String(i));}
+   for(const [kind,angle,r,width]of [['hour',(h%12)*30+m/2,49,7],['minute',m*6,69,4]]){const a=angle*Math.PI/180;el('line',{'data-hand':kind,'data-angle':angle,x1:110,y1:110,x2:110+r*Math.sin(a),y2:110-r*Math.cos(a),stroke:'#173d40','stroke-width':width,'stroke-linecap':'round'});}
+   el('circle',{cx:110,cy:110,r:5,fill:'#173d40'});return svg;
+ }
+ function render(q){
+   document.body.classList.toggle('qbClockMode',!!q.clock);const box=document.getElementById('equation');box.classList.toggle('qbClockQuestion',!!q.clock);if(!q.clock)return;
+   const label=document.createElement('div');label.className='qbClockLabel';while(box.firstChild)label.append(box.firstChild);box.append(label,clockSVG(q.clock.h,q.clock.m));
+ }
  const pool=ChapterMath.pools[unitId],ids=new Set(pool.map(q=>q.id));pool.push(...rows.filter(q=>!ids.has(q.id)));
  ChapterMath.pools.g2kfinal=Object.entries(ChapterMath.units).filter(([,u])=>u.edition==='g2k'&&!u.mix).flatMap(([id])=>ChapterMath.pools[id]);
- return {rows,unitId,source};
+ return {rows,unitId,source,clockSVG,render};
 })();

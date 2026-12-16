@@ -1,0 +1,13 @@
+#equation.qbClockQuestion{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:8px;overflow:auto}
+#equation.qbClockQuestion .qbClockLabel{font-size:clamp(24px,3vw,36px);line-height:1.6;flex:none}
+#equation .qbClock{width:190px;height:190px;min-height:190px;flex:none;max-width:100%;object-fit:contain}
+@media(max-height:500px){#equation.qbClockQuestion{flex-direction:row;gap:12px}#equation .qbClock{width:150px;height:150px;min-height:150px}#equation.qbClockQuestion .qbClockLabel{max-width:55%;font-size:24px}}
+#equation.qbClockQuestion .qbClockLabel{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+@media(max-height:500px){#equation.qbClockQuestion .qbClockLabel{max-width:55%}}
+#equation.qbClockQuestion{flex-wrap:nowrap;min-height:300px;height:auto;max-height:none}
+@media(max-height:500px){#equation.qbClockQuestion{min-height:170px}}
+body #equation.qbClockQuestion{height:auto!important;min-height:300px!important;max-height:none!important;overflow:visible!important;align-self:stretch}
+@media(max-height:500px){body #equation.qbClockQuestion{min-height:170px!important}}
+body.gameScreen.qbClockMode #gameScreen .letter-body{display:flex!important;flex-direction:column!important;overflow-y:auto!important;justify-content:flex-start!important}
+body.gameScreen.qbClockMode #gameScreen .letter-body>*{flex-shrink:0}
+body.gameScreen.qbClockMode #gameScreen .answerzone{position:static!important;width:100%;margin-top:8px}
