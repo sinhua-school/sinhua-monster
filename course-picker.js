@@ -10,7 +10,7 @@ window.CoursePicker=(()=>{
   if(!Mandarin.availableTypes(l).some(([t])=>t===item.type))continue;
   rows.push({key,grade:l.grade,subject:'zh',edition:l.publisher,editionName:Mandarin.publishers[l.publisher],scope:l.key,scopeName:'第 '+l.num+' 課 '+l.title,type:item.type,typeName:Mandarin.types[item.type]});
  }
- for(const [key,u] of Object.entries(ChapterMath.units))rows.push({key,grade:key.slice(0,2),subject:'math',edition:u.edition,editionName:ChapterMath.editions[u.edition].replace(/^[一二三四五六1-6]上/,'').replace(/數學$/,''),scope:key,scopeName:u.title});
+ for(const [key,u] of Object.entries(ChapterMath.units))rows.push({key,grade:key.slice(0,2),subject:'math',edition:u.edition,editionName:ChapterMath.editions[u.edition].replace(/^[一二三四五六1-6][上下]/,'').replace(/數學$/,''),scope:key,scopeName:u.title});
  for(const [key,name] of Object.entries(ChapterMath.labels))if(!ChapterMath.units[key])rows.push({key,grade:key.slice(0,2),subject:'math',edition:'quick',editionName:'共用快練',scope:key,scopeName:name.replace(/^[一二三四五六]年級・/,'')});
  for(const key of Object.keys(signs))rows.push({key,grade:'g1',subject:'math',edition:'quick',editionName:'共用快練',scope:key,scopeName:'10 以內・'+labels[key]});
  for(const [key,u] of Object.entries(TermSubjects.units))rows.push({key,grade:key.slice(0,2),subject:u.subject,edition:u.edition,editionName:TermSubjects.editions[u.edition].name.replace(/^[一二三四五六1-6]上/,'').replace(/自然|社會/g,''),scope:key,scopeName:u.title});
@@ -20,6 +20,8 @@ window.CoursePicker=(()=>{
   rows.push({key,grade:'g1',subject:'zh',edition:'k',editionName:'康軒',scope:suffix||'all',scopeName:name.split('・').slice(1).join('・'),type,typeName:subjects[type]});
  }
  for(const row of rows)if(row.subject==='math')row.mathPractice=MentalMath.pools[row.key]?'mental':MathVisual.modes[row.key]?'visual':'course';
+ for(const row of rows)row.semester=ChapterMath.units[row.key]?.semester||1;
+ if(window.Semester2Bank){const f=document.createElement('div');f.className='courseField';f.innerHTML='<label for=courseSemester>學期</label><select id=courseSemester><option value=1>上學期</option><option value=2>115下學期・整合驗收</option></select>';el('coursePicker').prepend(f);}
  const practiceField=document.createElement('div');practiceField.className='courseField';practiceField.id='courseMathField';practiceField.innerHTML='<label for=courseMathPractice>練習內容</label><select id=courseMathPractice></select>';el('courseEdition').parentElement.before(practiceField);
  const practiceNames={mental:'心算快答',visual:'數學看圖',course:'課程複習'};
  const unique=(list,field,label)=>[...new Map(list.map(r=>[r[field],r[label]])).entries()];
@@ -28,6 +30,7 @@ window.CoursePicker=(()=>{
  function options(id,entries,value){el(id).replaceChildren(...entries.map(([v,t])=>new Option(t,v)));el(id).value=entries.some(([v])=>v===value)?value:entries[0]?.[0]||'';}
  function choose(changed){
   let available=pool();
+  if(window.Semester2Bank)available=available.filter(r=>r.semester===Number(el('courseSemester').value));
   for(const [field,id] of [['grade','courseGrade'],['subject','courseSubject'],['mathPractice','courseMathPractice'],['edition','courseEdition']]){
    if(field==='mathPractice'&&available[0]?.subject!=='math')continue;
    const wanted=el(id).value;
@@ -53,9 +56,11 @@ window.CoursePicker=(()=>{
   el('teacherSettings').querySelector('summary').textContent=world==='sorting'?'分貨設定':world==='idiom'?'妙語設定':mode==='proof-pro'?'挑戰設定':'課程與範圍';
   // These remain connected for the original game handlers, but are no longer shown.
   el('gradeSelect').parentElement.classList.add('courseLegacy');
+  if(window.Semester2Bank)el('courseSemester').querySelector('option[value="2"]').disabled=world==='proof';
   const row=current();
   if(!shared&&row){
-   const all=pool();
+   if(window.Semester2Bank)el('courseSemester').value=String(row.semester);
+   const all=pool().filter(r=>r.semester===row.semester);
    options('courseGrade',unique(all,'grade','grade').sort().map(([g])=>[g,gradeNames[Number(g[1])-1]]),row.grade);
    const gradeRows=all.filter(r=>r.grade===row.grade);
    options('courseSubject',Object.entries(subjectNames).filter(([s])=>gradeRows.some(r=>r.subject===s)),row.subject);
@@ -74,12 +79,14 @@ window.CoursePicker=(()=>{
    el('rangeButton').textContent=custom?'編輯範圍':'自訂多課／題型';
    el('courseEdition').parentElement.hidden=row.subject==='math'&&row.mathPractice!=='course';
    el('courseNotice').textContent=MathVisual.modes[mode]?'共用扇形概念練習，不指定版本課次。看解說時暫停計時。':MentalMath.pools[mode]?'各年級短題快答；怪獸、堆積木、神祕照片都能練。':'';
-   el('courseSummary').textContent=[gradeNames[Number(row.grade[1])-1],subjectNames[row.subject],row.editionName,custom?rangeLabel(mode,activeRange(mode)):row.scopeName,...(row.type?[row.typeName]:[])].join(' · ');
+   if(row.semester===2)el('courseNotice').textContent='獨立整合驗收：僅一下康軒數學第1單元80題；其他範圍準備中。未正式上線。';
+   el('courseSummary').textContent=[row.semester===2?'115下學期':'上學期',gradeNames[Number(row.grade[1])-1],subjectNames[row.subject],row.editionName,custom?rangeLabel(mode,activeRange(mode)):row.scopeName,...(row.type?[row.typeName]:[])].join(' · ');
   }
   el('modeName').textContent=groupName()+'・調整';
   el('modeButton').setAttribute('aria-label','調整題數或秒數，目前'+groupName());
  }
  for(const [field,id] of [['grade','courseGrade'],['subject','courseSubject'],['mathPractice','courseMathPractice'],['edition','courseEdition'],['scope','courseScope'],['type','courseType']])el(id).onchange=()=>choose(field);
+ if(window.Semester2Bank)el('courseSemester').onchange=()=>choose('semester');
  el('clearCourseRange').onclick=()=>{delete savedRanges[rangeContext(mode).key];saveRanges();newRound(mode);};
  el('courseRangeTools').prepend(el('rangeButton'));
  // Keep supplementary controls accessible without interrupting course selection.

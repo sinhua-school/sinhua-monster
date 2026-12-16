@@ -440,6 +440,7 @@ function showQuestion(continuing=false) {
   Sorting.render(q);
   MathVisual.render(q);
   QuestionBankTime.render(q);
+  window.Semester2Bank?.render(q);
   fitAnswerChoices();
 }
 function setHint(open,automatic=false) {
@@ -538,10 +539,10 @@ function choose(value,button) {
     feedback(lastCorrection,"good");
   }
   if(q.sorting){Sorting.complete(q,button);return;}
-  if(q.idiom||q.mathVisual){
+  if(q.idiom||q.mathVisual||q.semester2){
     idiomReading=true;idiomPauseWall=Date.now();readingPauseStart=performance.now();
     if(target)elapsedTenths=Math.floor((readingPauseStart-startedAt)/100);else remaining=Math.max(0,deadline-idiomPauseWall);
-    updateClock();advanceAt=Infinity;if(q.mathVisual)MathVisual.review(q);else Idioms.review(q);$('buddyHint').disabled=true;$('hintButton').hidden=true;
+    updateClock();advanceAt=Infinity;if(q.semester2)Semester2Bank.review(q);else if(q.mathVisual)MathVisual.review(q);else Idioms.review(q);$('buddyHint').disabled=true;$('hintButton').hidden=true;
     $('next').hidden=false;$('next').textContent=target&&completed===target?'查看成績':'下一題';
     return;
   }

@@ -1,0 +1,40 @@
+{
+  "status": "pass",
+  "checkedAt": "2026-12-16",
+  "environment": "Chromium simulated; not physical device",
+  "sizes": [
+    [
+      390,
+      664
+    ],
+    [
+      844,
+      390
+    ],
+    [
+      768,
+      940
+    ],
+    [
+      1024,
+      650
+    ],
+    [
+      1366,
+      900
+    ]
+  ],
+  "questionChecks": 400,
+  "completeFixedRounds": 15,
+  "hashes": {
+    "game.js": "a3e10d51b3bf225eaa53d8a28d7ca8ce18478aa64beb1420107ececc31de038e",
+    "course-picker.js": "e38fc5762bb0079b891d9e74cda57d90ce0cb9238638af2415700ff5a69e5038",
+    "ranges.js": "511c024819ace9432b7b8cc0bc307818a126cfad071244a77cae2f53149c4e5f",
+    "park-relay.js": "a55bc61350af4e10c1775729edc1ddf605eeed87748c543c2112e218061b5dfa",
+    "semester-2-runtime.js": "6c443543aaea08c0eb0ad9f650bd2a2c3b42de91e64e6e4b83af887d6099d426",
+    "semester-2-runtime.css": "18d9a0903b487fa0233e57fd0c311d3e3c110f772d071213f5307c5caa271737",
+    "semester-2-g1-k-math-u01.json": "4fe76cde6cbd1dd6970869c4b5fe1ae83ee5c4424260da874103e8ac87f33d78",
+    "semester-2-figures.js": "16d7a262e91b1382e44240e5b6684312526196bb1d68c87739c07d2534315351"
+  },
+  "productionDeployed": false
+}

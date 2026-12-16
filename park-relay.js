@@ -5,7 +5,7 @@ window.ParkRelay=(()=>{
  const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
  const dialog=el('dialog',undefined,'relayDialog');dialog.id='relayDialog';dialog.setAttribute('aria-label','怪獸接力賽');
  const key=q=>q.id||JSON.stringify([q.text,q.prompt,q.a,q.op,q.b,q.value]);
- function supported(){return ['monster','tower','photo'].includes(world)&&!!(ChapterMath.labels[mode]||['mixed','add','sub'].includes(mode))&&!mode.startsWith('g6visual');}
+ function supported(){return ['monster','tower','photo'].includes(world)&&!!(ChapterMath.labels[mode]||['mixed','add','sub'].includes(mode))&&!mode.startsWith('g6visual')&&!window.Semester2Bank?.isMode(mode);}
  function usable(q){return Array.isArray(q.options)&&q.options.length>=2&&q.options.includes(q.value)&&new Set(q.options.map(String)).size===q.options.length&&!q.nextPart&&!q.character&&!q.mathVisual&&!q.mathProof&&!q.proof&&!q.sorting&&!q.idiom&&!q.wordPractice&&!q.geometry&&(q.text||q.a!==undefined);}
  function button(text,fn,primary=false){const b=el('button',text,primary?'primary':'tool');b.type='button';b.onclick=fn;return b;}
  function open(){if(phase==='playing')return;session=null;view='setup';scope=($('scope').textContent||labels[mode])+' · '+($('rangeSummary').textContent||'預設範圍');deck=[];if(supported()){try{const all=makeDeck(mode);if(all.length&&all.every(usable))deck=[...new Map(all.map(q=>[key(q),structuredClone(q)])).values()];}catch{deck=[];}}render();dialog.showModal();}

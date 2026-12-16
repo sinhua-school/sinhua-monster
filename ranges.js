@@ -31,7 +31,7 @@ function rangeContext(selectedMode) {
   if(ChapterMath.labels[selectedMode]) {
     const grade=selectedMode.slice(0,2);
     const unit=ChapterMath.units[selectedMode];
-    if(unit){const entries=Object.entries(ChapterMath.units).filter(([,u])=>u.edition===unit.edition&&!u.mix).map(([key,u])=>[key,'第 '+u.num+' 單元 '+u.title]);return {key:unit.edition+'final',groups:[['期末單元',entries]],defaults:[unit.mix?entries.map(([k])=>k):[selectedMode]]};}
+    if(unit){const entries=Object.entries(ChapterMath.units).filter(([,u])=>u.edition===unit.edition&&!u.mix).map(([key,u])=>[key,'第 '+u.num+' 單元 '+u.title]);return {key:unit.edition+'final',groups:[[unit.semester===2?'下學期單元':'期末單元',entries]],defaults:[unit.mix?entries.map(([k])=>k):[selectedMode]]};}
     const entries=Object.entries(ChapterMath.labels).filter(([key])=>key.startsWith(grade)&&key!==grade&&!ChapterMath.units[key]&&!MathVisual.modes[key]&&!MentalMath.pools[key]);
     return {key:grade,groups:[["數學單項",entries]],defaults:[selectedMode===grade?entries.map(([key])=>key):[selectedMode]]};
   }
