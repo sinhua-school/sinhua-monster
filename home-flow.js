@@ -1,0 +1,72 @@
+/* Course-first navigation. Existing controls, decks and storage keys stay connected. */
+window.HomeFlow=(()=>{
+ const el=id=>document.getElementById(id), cards=[...document.querySelectorAll('[data-adventure]')];
+ let settingsReturn='home';
+ let view='home', route='course', courseMode=CoursePicker.current()?.key||'mixed', busy=false;
+ let prefs={};try{prefs=JSON.parse(localStorage.getItem('sinhua-home-preferences-v1'))||{};}catch{}
+ const node=(tag,id,html)=>{const n=document.createElement(tag);if(id)n.id=id;if(html)n.innerHTML=html;return n;};
+ const button=(id,text,fn)=>{const b=node('button',id);b.type='button';b.className='tool';b.textContent=text;b.onclick=fn;return b;};
+ const home=node('section','homeMenu','<h1>今天想練習什麼？</h1><p>先選課程，再選喜歡的遊戲。</p><div class="homeMenuGrid"></div><p class="homeLocalNote">排行、收藏與設定儲存在這台裝置。</p>');
+ el('homeScreen').prepend(home);
+ const menu=home.querySelector('.homeMenuGrid');
+ menu.append(button('enterCourse','課程練習',openCourse),button('enterShared','共用遊戲',()=>{route='shared';show('games');}),button('enterPark','學習樂園與收藏',()=>ParkCollection.render()),button('enterRank','排行榜',showLeaderboard),button('enterSettings','設定',()=>{settingsReturn='home';show('settings');}));
+ const semester=node('div','semesterField','<label for="courseSemester">學期</label><select id="courseSemester"><option value="1">上學期</option><option value="2">下學期・準備中</option></select><p id="semesterNotice" role="status" hidden>下學期題庫仍在準備及驗收；目前尚未開放。</p>');semester.className='courseField';el('coursePicker').before(semester);
+ const launchScope=node('p','launchScope');el('homeLaunch').before(launchScope);
+ const next=button('chooseCourseGame','選擇相容遊戲',()=>{courseMode=mode;show('games');});el('teacherSettings').after(next);
+ const settings=node('section','homeSettings','<div class="setupHeading"><h1 tabindex="-1">設定</h1></div><p>本機預設；每局開始前仍可調整。</p><div class="preferenceGrid"><label>預設暱稱<input id="defaultPlayerName" maxlength="12" autocomplete="off"></label><label>常用局數<select id="defaultRound"><option value="5">5題</option><option value="10">10題</option><option value="20">20題</option><option value="60s">60秒</option><option value="90s">90秒</option></select></label><label>換題節奏<select id="defaultPace"><option value="normal">原有節奏</option><option value="slow">較慢閱讀</option></select></label></div><p class="smallnote">妙語與看圖解說仍由你按下一題；分貨沿用10件練習或限時設定，可在本局另選節奏。</p><p id="preferenceStatus" role="status"></p>');
+ settings.querySelector('.setupHeading').append(button('settingsBack','返回首頁',()=>show(settingsReturn)));el('homeScreen').append(settings);
+ const effects=document.querySelector('.experienceSettings');effects.open=true;settings.append(effects,el('familyHome'));
+ el('homeLaunch').append(button('roundSettings','夥伴與設定',()=>{settingsReturn='launch';show('settings');}));
+ const soundToggle=button('settingsSound','音效開關',()=>{el('sound').click();syncSettings();});effects.querySelector('.soundSettings').prepend(soundToggle);
+ const rubyToggle=button('settingsRuby','注音開關',()=>{GlobalZhuyin.set(!GlobalZhuyin.enabled);syncSettings();});effects.querySelector('.soundSettings').append(rubyToggle);
+ el('defaultPlayerName').value=typeof prefs.name==='string'?prefs.name.slice(0,12):'';
+ el('defaultRound').value=['5','10','20','60s','90s'].includes(prefs.round)?prefs.round:(target?String(target):String(duration)+'s');el('defaultPace').value=prefs.pace==='slow'?'slow':'normal';
+ if(prefs.name)el('playerName').value=el('defaultPlayerName').value;
+ function save(){prefs={name:el('defaultPlayerName').value.trim().slice(0,12),round:el('defaultRound').value,pace:el('defaultPace').value};try{localStorage.setItem('sinhua-home-preferences-v1',JSON.stringify(prefs));el('preferenceStatus').textContent='已儲存在這台裝置。';}catch{el('preferenceStatus').textContent='無法儲存；設定僅在本次開啟期間有效。';}el('playerName').value=prefs.name;}
+ for(const id of ['defaultPlayerName','defaultRound','defaultPace'])el(id).addEventListener('change',save);
+ function syncSettings(){el('settingsSound').textContent=el('sound').textContent;el('settingsRuby').textContent='注音：'+(GlobalZhuyin.enabled?'開':'關');el('familyHome').hidden=false;}
+ function applyDefaults(){if(!prefs.round)return;if(prefs.round.endsWith('s')){target=0;duration=Number(prefs.round.slice(0,-1));}else target=lastTarget=Number(prefs.round);}
+ function openCourse(){route='course';world='monster';el('world').value=world;el('proofLevel').value='lesson';applyDefaults();newRound(courseMode);el('courseSemester').value='1';show('course');}
+ function allowed(w){if(route==='shared')return ['idiom','sorting','proof'].includes(w);if(w==='proof')return Mandarin.modes[mode]?.type==='word'&&!activeRange(mode);return ['monster','tower','photo'].includes(w);}
+ function pick(w){if(!allowed(w))return;
+  if(route==='course')courseMode=mode;else applyDefaults();
+  world=w;el('world').value=w;
+  if(w==='proof')el('proofLevel').value=route==='shared'?'professional':'lesson';
+  if(w==='sorting'){const round=prefs.round||'10';el('sortingPlay').value=round.endsWith('s')?round.slice(0,-1):'practice';el('sortingPace').value=prefs.pace==='slow'?'slow':'normal';}
+  newRound(route==='course'?courseMode:mode);show('launch');
+ }
+ cards.forEach(card=>card.onclick=()=>pick(card.dataset.adventure));
+ function refresh(){if(busy)return;busy=true;
+  const homeVisible=view==='home', setup=['course','launch'].includes(view);
+  home.hidden=!homeVisible;settings.hidden=view!=='settings';el('adventureHub').hidden=view!=='games';el('setupScreen').hidden=!setup;
+  document.querySelector('.setupProgress').hidden=homeVisible||view==='settings';el('gameStep').textContent='1 選課程／範圍';el('setupStep').textContent='2 選相容遊戲';
+  el('gameStep').setAttribute('aria-current',view==='course'?'step':'false');el('setupStep').setAttribute('aria-current',view==='games'?'step':'false');
+  el('setupTitle').textContent=view==='course'?'選擇課程範圍':'準備開始';
+  el('selectedGameLabel').textContent=view==='course'?'上學期已上線課程':worlds[world][0];
+  el('backToGames').textContent=view==='course'?'返回首頁':'更換遊戲';el('backToGames').onclick=()=>show(view==='course'?'home':'games');
+  semester.hidden=route!=='course';el('courseSemester').disabled=view!=='course';
+  const pending=el('courseSemester').value==='2';el('semesterNotice').hidden=!pending;next.hidden=view!=='course';next.disabled=pending;
+  if(view==='course'){el('teacherSettings').hidden=false;el('teacherSettings').open=true;el('coursePicker').hidden=pending;el('courseSummary').hidden=pending;el('courseRangeTools').hidden=pending||!!MentalMath.pools[mode];}
+  el('launchScope').hidden=view!=='launch';el('launchScope').textContent=route==='course'?(el('courseSummary').textContent||labels[mode]):'';
+  el('homeLaunch').hidden=view!=='launch';el('courseChallenge').hidden=view!=='launch';el('proofLevelBox').hidden=world!=='proof'||view!=='launch'||route==='course';
+  if(view==='launch'&&route==='course'){el('teacherSettings').hidden=true;el('lessonSummary').hidden=false;}
+  else el('lessonSummary').hidden=true;
+  for(const card of cards){const ok=allowed(card.dataset.adventure);card.hidden=!ok;card.disabled=!ok;card.querySelector('.gateStatus').textContent='選擇遊戲';}
+  el('adventureHub').querySelector('h1').textContent=route==='course'?'選擇相容遊戲':'共用遊戲';
+  el('adventureHub').querySelector('.hubBadge').textContent=route==='course'?'沿用剛才選好的範圍':'依遊戲選類別與難度';
+  el('gameChoiceScope').textContent=route==='course'?(el('courseSummary').textContent||labels[mode]):'妙語、生活分貨與專業批改，不限出版社。';
+  el('proofCompatibility').hidden=route!=='course'||allowed('proof');
+  if(el('parkRelayButton')){el('parkRelayButton').hidden=view!=='launch'||!ParkRelay.supported();document.querySelector('.relayEntryNote').hidden=view!=='launch'||!ParkRelay.supported();}
+  el('rankButton').hidden=true; // permanent homepage entry remains available even after non-ranked sorting
+  if(view==='settings')syncSettings();busy=false;
+ }
+ function show(v){view=v;document.body.dataset.homeView=v;refresh();window.scrollTo(0,0);const focus=v==='course'?el('setupTitle'):v==='settings'?settings.querySelector('h1'):v==='launch'?el('setupTitle'):v==='games'?el('gameChoiceBack'):el('enterCourse');focus?.focus({preventScroll:true});}
+ el('courseSemester').onchange=refresh;
+ el('proofLevel').addEventListener('change',()=>{if(route==='shared'&&el('proofLevel').value==='lesson'){openCourse();el('courseSubject').value='zh';el('courseSubject').dispatchEvent(new Event('change'));if([...el('courseType').options].some(o=>o.value==='word')){el('courseType').value='word';el('courseType').dispatchEvent(new Event('change'));}}});
+ const heading=el('adventureHub').querySelector('.hubHeading');heading.append(button('gameChoiceBack','返回',()=>{if(route==='course'){world='monster';el('world').value=world;newRound(courseMode);show('course');}else show('home');}));
+ const scope=node('p','gameChoiceScope');heading.after(scope);const compatibility=node('p','proofCompatibility','小老師批改需選「國語・語詞／改錯」單一課程；不會自動更換你的範圍。');el('adventureHub').append(compatibility);
+ const api={show,refresh,delay:n=>prefs.pace==='slow'?Math.max(n,1000):n};
+ document.addEventListener('DOMContentLoaded',()=>{document.querySelector('.mentalGate')?.remove();el('parkCollectionButton')?.remove();refresh();});
+ window.addEventListener('globalzhuyinchange',()=>{if(view==='settings')syncSettings();});
+ show('home');return api;
+})();

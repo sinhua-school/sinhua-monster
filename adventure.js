@@ -36,6 +36,7 @@ window.Adventure=(()=>{
  el('world').addEventListener('change',sync);sync();
  el('world').parentElement.classList.add('legacyWorldSelect');
  function showStep(step,focus=true){
+  if(window.HomeFlow)return HomeFlow.show(step==='setup'?'launch':'home');
   const setup=step==='setup';el('adventureHub').hidden=setup;el('setupScreen').hidden=!setup;
   el('gameStep').toggleAttribute('aria-current',!setup);el('setupStep').toggleAttribute('aria-current',setup);
   (setup?el('setupStep'):el('gameStep')).setAttribute('aria-current','step');

@@ -548,7 +548,7 @@ function choose(value,button) {
   if(q.proof){
     Proofreading.complete(q);
     if(target)readingPauseStart=performance.now();
-    advanceAt=Date.now()+850;
+    advanceAt=Date.now()+(window.HomeFlow?.delay(850)??850);
     tone([523.25,659.25]);
     return;
   }
@@ -557,12 +557,12 @@ function choose(value,button) {
     $("equation").setAttribute("aria-label",q.fullWord);
     feedback("一起讀："+q.fullWord,"good");
     if(target)readingPauseStart=performance.now();
-    advanceAt=Date.now()+(usedHelp ? 1800 : 650);
+    advanceAt=Date.now()+(window.HomeFlow?.delay(usedHelp ? 1800 : 650)??(usedHelp ? 1800 : 650));
     tone([523.25,659.25]);
     return;
   }
   if (target && completed === target) { finish(); return; }
-  advanceAt = Date.now() + (usedHelp && (q.character || q.wordPractice || Mandarin.modes[mode]) ? 2200 : 80);
+  advanceAt = Date.now() + (window.HomeFlow?.delay(usedHelp && (q.character || q.wordPractice || Mandarin.modes[mode]) ? 2200 : 80)??(usedHelp && (q.character || q.wordPractice || Mandarin.modes[mode]) ? 2200 : 80));
   tone(critical ? [587.33,783.99] : [523.25 + Math.min(combo,10)*25]);
 }
 function tone(notes) { /* Sound cues are dispatched once per game event by GameAudio. */ }

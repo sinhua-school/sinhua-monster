@@ -42,5 +42,5 @@ window.ParkRelay=(()=>{
  dialog.addEventListener('cancel',e=>{e.preventDefault();if(session&&view!=='result'){pausedFrom=view==='handoff'?'handoff':'question';view='exit';render();}else close();});
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&session&&view==='question'){pausedFrom=view;view='paused';render();}});
  window.addEventListener('globalzhuyinchange',()=>{if(dialog.open)render();});
- return {open,snapshot:()=>session?structuredClone(session):null};
+ return {open,supported,snapshot:()=>session?structuredClone(session):null};
 })();

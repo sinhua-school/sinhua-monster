@@ -1,0 +1,51 @@
+/* Compact navigation uses existing generated artwork; no scaled-down page. */
+#homeScreen [hidden]{display:none!important}
+#homeMenu{max-width:960px;margin:auto;padding:14px 4px}
+#homeMenu h1{font-size:clamp(24px,3vw,34px);margin:10px 0}
+#homeMenu p{margin:8px 0 18px}
+.homeMenuGrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.homeMenuGrid button{min-height:80px;font-size:24px;text-align:left;padding:16px 22px}
+#enterCourse{background:#e1f4eb;border-color:#4c9b8c}
+#enterShared{background:#fff1cf;border-color:#d3ad62}
+.homeLocalNote{font-size:16px;color:#526969}
+#homeSettings{max-width:960px;margin:auto}
+.preferenceGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.preferenceGrid label{display:grid;gap:8px;font-weight:700}
+.preferenceGrid input,.preferenceGrid select,#courseSemester{width:100%;min-width:0;min-height:48px;font:inherit;padding:8px;border:1px solid #99b5ae;border-radius:10px;background:white}
+#homeSettings .familyHome{margin-top:14px}#homeSettings .familyHeading{display:none}
+#homeSettings .familyChoices{grid-template-columns:repeat(3,minmax(0,1fr))}
+#homeSettings .soundSettings{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+#semesterField{margin:0 0 12px;max-width:440px}#semesterNotice{color:#764b13}
+#chooseCourseGame{display:block;margin:14px 0 0 auto;min-height:52px;background:#19776e;color:white;font-size:22px}
+#gameChoiceScope{font-size:19px;margin:10px 0}#proofCompatibility{font-size:17px}
+#homeScreen .adventureCards{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+#homeScreen .adventureCard .gateArt{height:clamp(100px,18vh,200px);min-height:0}
+#homeScreen .adventureCard .gateArt img{width:100%;height:100%;object-fit:contain}
+#homeScreen .adventureCard{min-height:0}#homeScreen .gateNote{display:none}
+#homeScreen .hubHeading>div>p{display:none}
+#homeScreen .hubHeading h1{font-size:28px}
+body:not(.gameScreen) #help,body:not(.gameScreen) #sound{display:none}
+body[data-home-view=course] #teacherSettings>summary{display:none}
+body[data-home-view=course] #coursePicker{grid-template-columns:repeat(3,minmax(0,1fr))}
+body[data-home-view=launch] #homeLaunch{margin-top:12px}
+#homeSettings .familyChoices button{min-height:44px}
+@media(min-width:1600px){main{max-width:1740px}#homeScreen{max-width:1440px;margin:auto}}
+@media(max-width:600px){
+ #homeMenu{padding:4px}#homeMenu h1{margin-top:4px}.homeMenuGrid{gap:10px}
+ .homeMenuGrid button{font-size:21px;padding:12px;min-height:74px}#enterPark{grid-column:1/-1}
+ .preferenceGrid{grid-template-columns:1fr}#homeSettings .familyChoices{grid-template-columns:repeat(2,minmax(0,1fr))}
+ body[data-home-view=course] #coursePicker{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #homeScreen .adventureCards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ #homeScreen .adventureCard .gateArt{height:115px}#homeScreen .gateName{font-size:21px}
+ #homeScreen .hubHeading{gap:8px}#homeScreen .hubBadge{display:none}
+ #homeScreen .setupHeading h1{font-size:24px}#homeScreen .setupProgress{font-size:15px;gap:8px}
+ #chooseCourseGame{width:100%}#semesterField{max-width:none}
+}
+@media(max-height:480px) and (min-width:601px){
+ .homeMenuGrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.homeMenuGrid button{min-height:64px;font-size:22px;padding:10px}
+ #homeMenu p{margin:4px 0 10px}#homeMenu h1{margin:0;font-size:26px}
+ #homeScreen .adventureCard .gateArt{height:95px}#homeScreen .gateStatus{display:none}
+}
+
+#launchScope{font-size:18px;margin:8px 0;line-height:1.5}
+@media(max-width:600px){body[data-home-view=course] .setupHeading{margin:8px 0}body[data-home-view=course] #teacherSettings{padding:10px}body[data-home-view=course] #coursePicker{gap:10px}#chooseCourseGame{position:sticky;bottom:8px;z-index:2;box-shadow:0 0 0 6px #eef6f6}}
