@@ -21,7 +21,7 @@
       "ㄕㄨˋ"
     ],
     "level": "warmup",
-    "status": "local_verified_pending_publication",
+    "status": "published_verified",
     "checks": [
       "generated_image_visual_review",
       "original_fields_unchanged",
@@ -32,9 +32,11 @@
       "source_and_reading_review",
       "asset_link"
     ],
-    "deploymentCommit": null,
-    "pagesRun": null,
-    "productionFileMatch": false
+    "deploymentCommit": "f19a52f459ca2cdb243637b718b936b75925f894",
+    "pagesRun": 49784581377,
+    "productionFileMatch": true,
+    "deploymentNote": "Pages run 摘要 head_sha 為舊觸發基底68659ca；build job 153376216630 的 git log -1 實際取用 f19a52f，正式13個執行檔／圖片SHA256與該提交一致。",
+    "productionInteraction": "雲端瀏覽器實際切換四類，隨機兩題答對、閱讀停表與下一題、返回通過；未抽中本批71–80。逐題60次與完整局驗證為隔離本機Chromium六尺寸模擬。"
   },
   {
     "id": "rebus-v1-72",
@@ -55,7 +57,7 @@
       "ㄇㄚˊ"
     ],
     "level": "challenge",
-    "status": "local_verified_pending_publication",
+    "status": "published_verified",
     "checks": [
       "generated_image_visual_review",
       "original_fields_unchanged",
@@ -66,9 +68,11 @@
       "source_and_reading_review",
       "asset_link"
     ],
-    "deploymentCommit": null,
-    "pagesRun": null,
-    "productionFileMatch": false
+    "deploymentCommit": "f19a52f459ca2cdb243637b718b936b75925f894",
+    "pagesRun": 49784581377,
+    "productionFileMatch": true,
+    "deploymentNote": "Pages run 摘要 head_sha 為舊觸發基底68659ca；build job 153376216630 的 git log -1 實際取用 f19a52f，正式13個執行檔／圖片SHA256與該提交一致。",
+    "productionInteraction": "雲端瀏覽器實際切換四類，隨機兩題答對、閱讀停表與下一題、返回通過；未抽中本批71–80。逐題60次與完整局驗證為隔離本機Chromium六尺寸模擬。"
   },
   {
     "id": "rebus-v1-73",
@@ -89,7 +93,7 @@
       "ㄧㄣˋ"
     ],
     "level": "challenge",
-    "status": "local_verified_pending_publication",
+    "status": "published_verified",
     "checks": [
       "generated_image_visual_review",
       "original_fields_unchanged",
@@ -100,9 +104,11 @@
       "source_and_reading_review",
       "asset_link"
     ],
-    "deploymentCommit": null,
-    "pagesRun": null,
-    "productionFileMatch": false
+    "deploymentCommit": "f19a52f459ca2cdb243637b718b936b75925f894",
+    "pagesRun": 49784581377,
+    "productionFileMatch": true,
+    "deploymentNote": "Pages run 摘要 head_sha 為舊觸發基底68659ca；build job 153376216630 的 git log -1 實際取用 f19a52f，正式13個執行檔／圖片SHA256與該提交一致。",
+    "productionInteraction": "雲端瀏覽器實際切換四類，隨機兩題答對、閱讀停表與下一題、返回通過；未抽中本批71–80。逐題60次與完整局驗證為隔離本機Chromium六尺寸模擬。"
   },
   {
     "id": "rebus-v1-74",
@@ -123,7 +129,7 @@
       "ㄓㄤ"
     ],
     "level": "challenge",
-    "status": "local_verified_pending_publication",
+    "status": "published_verified",
     "checks": [
       "generated_image_visual_review",
       "original_fields_unchanged",
@@ -134,9 +140,11 @@
       "source_and_reading_review",
       "asset_link"
     ],
-    "deploymentCommit": null,
-    "pagesRun": null,
-    "productionFileMatch": false
+    "deploymentCommit": "f19a52f459ca2cdb243637b718b936b75925f894",
+    "pagesRun": 49784581377,
+    "productionFileMatch": true,
+    "deploymentNote": "Pages run 摘要 head_sha 為舊觸發基底68659ca；build job 153376216630 的 git log -1 實際取用 f19a52f，正式13個執行檔／圖片SHA256與該提交一致。",
+    "productionInteraction": "雲端瀏覽器實際切換四類，隨機兩題答對、閱讀停表與下一題、返回通過；未抽中本批71–80。逐題60次與完整局驗證為隔離本機Chromium六尺寸模擬。"
   },
   {
     "id": "rebus-v1-75",
@@ -157,7 +165,7 @@
       "ㄉㄠ"
     ],
     "level": "challenge",
-    "status": "local_verified_pending_publication",
+    "status": "published_verified",
     "checks": [
       "generated_image_visual_review",
       "original_fields_unchanged",
@@ -168,9 +176,11 @@
       "source_and_reading_review",
       "asset_link"
     ],
-    "deploymentCommit": null,
-    "pagesRun": null,
-    "productionFileMatch": false
+    "deploymentCommit": "f19a52f459ca2cdb243637b718b936b75925f894",
+    "pagesRun": 49784581377,
+    "productionFileMatch": true,
+    "deploymentNote": "Pages run 摘要 head_sha 為舊觸發基底68659ca；build job 153376216630 的 git log -1 實際取用 f19a52f，正式13個執行檔／圖片SHA256與該提交一致。",
+    "productionInteraction": "雲端瀏覽器實際切換四類，隨機兩題答對、閱讀停表與下一題、返回通過；未抽中本批71–80。逐題60次與完整局驗證為隔離本機Chromium六尺寸模擬。"
   },
   {
     "id": "rebus-v1-76",
@@ -191,7 +201,7 @@
       "ㄏㄨㄚˋ"
     ],
     "level": "challenge",
-    "status": "local_verified_pending_publication",
+    "status": "published_verified",
     "checks": [
       "generated_image_visual_review",
       "original_fields_unchanged",
@@ -202,9 +212,11 @@
       "source_and_reading_review",
       "asset_link"
     ],
-    "deploymentCommit": null,
-    "pagesRun": null,
-    "productionFileMatch": false
+    "deploymentCommit": "f19a52f459ca2cdb243637b718b936b75925f894",
+    "pagesRun": 49784581377,
+    "productionFileMatch": true,
+    "deploymentNote": "Pages run 摘要 head_sha 為舊觸發基底68659ca；build job 153376216630 的 git log -1 實際取用 f19a52f，正式13個執行檔／圖片SHA256與該提交一致。",
+    "productionInteraction": "雲端瀏覽器實際切換四類，隨機兩題答對、閱讀停表與下一題、返回通過；未抽中本批71–80。逐題60次與完整局驗證為隔離本機Chromium六尺寸模擬。"
   },
   {
     "id": "rebus-v1-77",
@@ -225,7 +237,7 @@
       "ㄧㄣ"
     ],
     "level": "challenge",
-    "status": "local_verified_pending_publication",
+    "status": "published_verified",
     "checks": [
       "generated_image_visual_review",
       "original_fields_unchanged",
@@ -236,9 +248,11 @@
       "source_and_reading_review",
       "asset_link"
     ],
-    "deploymentCommit": null,
-    "pagesRun": null,
-    "productionFileMatch": false
+    "deploymentCommit": "f19a52f459ca2cdb243637b718b936b75925f894",
+    "pagesRun": 49784581377,
+    "productionFileMatch": true,
+    "deploymentNote": "Pages run 摘要 head_sha 為舊觸發基底68659ca；build job 153376216630 的 git log -1 實際取用 f19a52f，正式13個執行檔／圖片SHA256與該提交一致。",
+    "productionInteraction": "雲端瀏覽器實際切換四類，隨機兩題答對、閱讀停表與下一題、返回通過；未抽中本批71–80。逐題60次與完整局驗證為隔離本機Chromium六尺寸模擬。"
   },
   {
     "id": "rebus-v1-78",
@@ -259,7 +273,7 @@
       "ㄧˋ"
     ],
     "level": "challenge",
-    "status": "local_verified_pending_publication",
+    "status": "published_verified",
     "checks": [
       "generated_image_visual_review",
       "original_fields_unchanged",
@@ -270,9 +284,11 @@
       "source_and_reading_review",
       "asset_link"
     ],
-    "deploymentCommit": null,
-    "pagesRun": null,
-    "productionFileMatch": false
+    "deploymentCommit": "f19a52f459ca2cdb243637b718b936b75925f894",
+    "pagesRun": 49784581377,
+    "productionFileMatch": true,
+    "deploymentNote": "Pages run 摘要 head_sha 為舊觸發基底68659ca；build job 153376216630 的 git log -1 實際取用 f19a52f，正式13個執行檔／圖片SHA256與該提交一致。",
+    "productionInteraction": "雲端瀏覽器實際切換四類，隨機兩題答對、閱讀停表與下一題、返回通過；未抽中本批71–80。逐題60次與完整局驗證為隔離本機Chromium六尺寸模擬。"
   },
   {
     "id": "rebus-v1-79",
@@ -293,7 +309,7 @@
       "ㄇㄧㄥˊ"
     ],
     "level": "warmup",
-    "status": "local_verified_pending_publication",
+    "status": "published_verified",
     "checks": [
       "generated_image_visual_review",
       "original_fields_unchanged",
@@ -304,9 +320,11 @@
       "source_and_reading_review",
       "asset_link"
     ],
-    "deploymentCommit": null,
-    "pagesRun": null,
-    "productionFileMatch": false
+    "deploymentCommit": "f19a52f459ca2cdb243637b718b936b75925f894",
+    "pagesRun": 49784581377,
+    "productionFileMatch": true,
+    "deploymentNote": "Pages run 摘要 head_sha 為舊觸發基底68659ca；build job 153376216630 的 git log -1 實際取用 f19a52f，正式13個執行檔／圖片SHA256與該提交一致。",
+    "productionInteraction": "雲端瀏覽器實際切換四類，隨機兩題答對、閱讀停表與下一題、返回通過；未抽中本批71–80。逐題60次與完整局驗證為隔離本機Chromium六尺寸模擬。"
   },
   {
     "id": "rebus-v1-80",
@@ -327,7 +345,7 @@
       "ㄗˋ"
     ],
     "level": "warmup",
-    "status": "local_verified_pending_publication",
+    "status": "published_verified",
     "checks": [
       "generated_image_visual_review",
       "original_fields_unchanged",
@@ -338,8 +356,10 @@
       "source_and_reading_review",
       "asset_link"
     ],
-    "deploymentCommit": null,
-    "pagesRun": null,
-    "productionFileMatch": false
+    "deploymentCommit": "f19a52f459ca2cdb243637b718b936b75925f894",
+    "pagesRun": 49784581377,
+    "productionFileMatch": true,
+    "deploymentNote": "Pages run 摘要 head_sha 為舊觸發基底68659ca；build job 153376216630 的 git log -1 實際取用 f19a52f，正式13個執行檔／圖片SHA256與該提交一致。",
+    "productionInteraction": "雲端瀏覽器實際切換四類，隨機兩題答對、閱讀停表與下一題、返回通過；未抽中本批71–80。逐題60次與完整局驗證為隔離本機Chromium六尺寸模擬。"
   }
 ]
