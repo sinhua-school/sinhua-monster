@@ -78,6 +78,7 @@ window.CoursePicker=(()=>{
   }
   el('modeName').textContent=groupName()+'・調整';
   el('modeButton').setAttribute('aria-label','調整題數或秒數，目前'+groupName());
+  window.HomeFlow?.refresh();
  }
  for(const [field,id] of [['grade','courseGrade'],['subject','courseSubject'],['mathPractice','courseMathPractice'],['edition','courseEdition'],['scope','courseScope'],['type','courseType']])el(id).onchange=()=>choose(field);
  el('clearCourseRange').onclick=()=>{delete savedRanges[rangeContext(mode).key];saveRanges();newRound(mode);};
@@ -88,5 +89,5 @@ window.CoursePicker=(()=>{
  challenge.append(el('raceType').parentElement,el('modeButton'));
  el('homeLaunch').after(el('familyHome'),document.querySelector('.experienceSettings'));
  sync();
- return {sync};
+ return {sync,current};
 })();
