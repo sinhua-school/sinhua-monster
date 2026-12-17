@@ -1,0 +1,394 @@
+{
+  "checkedAt": "2026-12-17",
+  "schoolYear": 115,
+  "semester": 2,
+  "targetPerUnit": 80,
+  "candidateMappings": 40,
+  "outlineUnits": 19,
+  "draftQuestions": 80,
+  "contentReviewedQuestions": 80,
+  "acceptedQuestions": 80,
+  "deployedQuestions": 0,
+  "draftGap": 0,
+  "acceptanceGap": 0,
+  "templateLabels": 63,
+  "coreDomains": 5,
+  "difficulty": {
+    "基礎": 31,
+    "標準": 40,
+    "進階": 9
+  },
+  "types": {
+    "順數": 3,
+    "倒數": 2,
+    "數列缺項": 3,
+    "跨十順數": 1,
+    "2個一數": 4,
+    "5個一數": 5,
+    "10個一數": 4,
+    "漏數辨識": 1,
+    "分組數量": 2,
+    "分組與零散": 2,
+    "數量表示": 2,
+    "等量分組": 1,
+    "比較": 2,
+    "範圍判斷": 1,
+    "排序": 3,
+    "序數": 1,
+    "序數方向": 1,
+    "幾個與第幾個": 1,
+    "序數位置": 1,
+    "數量不變": 1,
+    "完整十": 1,
+    "數字讀寫": 1,
+    "錯誤辨識": 2,
+    "數線": 1,
+    "十格圖數量": 2,
+    "成雙數數": 1,
+    "五個分組圖": 1,
+    "序數圖方向": 3,
+    "第幾個和幾個圖": 1,
+    "間距與數量": 1,
+    "圖量比較": 2,
+    "倒數圖缺項": 1,
+    "數列漏項圖": 1,
+    "生活數字用途": 1,
+    "範圍計數": 1,
+    "相鄰數": 3,
+    "十與一": 4,
+    "序數前方": 2,
+    "序數後方": 1,
+    "雙向序數": 1,
+    "序數間隔": 1,
+    "兩數比較": 3,
+    "條件選數": 2,
+    "三數比較": 2
+  },
+  "checks": {
+    "uniqueIds": true,
+    "uniqueOptions": true,
+    "answers": true,
+    "zhuyinNonempty": true,
+    "sourceReferences": true,
+    "svgSpec": true,
+    "diagramCount": 16,
+    "pendingTerminologyIds": [],
+    "productionIsolation": "上學期預設與兩學期題庫、排行榜隔離；僅開放已核對的一下康軒第1單元",
+    "semanticReview": "精確題幹／圖形資料去重；12/17逐題複核，替換053與010、068與022重複任務；合理變式按模板另列，跨單元語意去重待續",
+    "ui": "正式候選index整合報告與SHA256核對；直向及橫向手機下一題實際點擊；正式站部署仍未完成",
+    "edition": "康軒115年度特刊與官方一下影音目錄核對；正式課本細節若異動仍需續核"
+  },
+  "previewValidatedQuestions": 80,
+  "integrationValidatedQuestions": 80,
+  "productionIntegration": "release_candidate_index_validated_not_deployed",
+  "deploymentStatus": "not_deployed",
+  "units": [
+    {
+      "id": "s115-s2-g1-k-math-u01",
+      "grade": 1,
+      "semester": 2,
+      "publisher": "康軒",
+      "subject": "math",
+      "title": "50以內的數",
+      "sourceIds": [
+        "knsh-115-math-low",
+        "knsh-1down-math-video",
+        "school-114-k-math-1down"
+      ],
+      "target": 80,
+      "available": 80,
+      "deployed": 0,
+      "gap": 0,
+      "status": "release_candidate_index_validated_not_deployed"
+    },
+    {
+      "id": "s115-s2-g1-k-math-u02",
+      "grade": 1,
+      "semester": 2,
+      "publisher": "康軒",
+      "subject": "math",
+      "title": "18以內的加法",
+      "sourceIds": [
+        "knsh-115-math-low",
+        "school-114-k-math-1down"
+      ],
+      "target": 80,
+      "available": 0,
+      "deployed": 0,
+      "gap": 80,
+      "status": "outline_and_same_edition_activity_verified_pending_questions"
+    },
+    {
+      "id": "s115-s2-g1-k-math-u03",
+      "grade": 1,
+      "semester": 2,
+      "publisher": "康軒",
+      "subject": "math",
+      "title": "圖形與分類",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "target": 80,
+      "available": 0,
+      "deployed": 0,
+      "gap": 80,
+      "status": "outline_verified_release_pending"
+    },
+    {
+      "id": "s115-s2-g1-k-math-u04",
+      "grade": 1,
+      "semester": 2,
+      "publisher": "康軒",
+      "subject": "math",
+      "title": "18以內的減法",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "target": 80,
+      "available": 0,
+      "deployed": 0,
+      "gap": 80,
+      "status": "outline_verified_release_pending"
+    },
+    {
+      "id": "s115-s2-g1-k-math-u05",
+      "grade": 1,
+      "semester": 2,
+      "publisher": "康軒",
+      "subject": "math",
+      "title": "有多長",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "target": 80,
+      "available": 0,
+      "deployed": 0,
+      "gap": 80,
+      "status": "outline_verified_release_pending"
+    },
+    {
+      "id": "s115-s2-g1-k-math-u06",
+      "grade": 1,
+      "semester": 2,
+      "publisher": "康軒",
+      "subject": "math",
+      "title": "100以內的數",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "target": 80,
+      "available": 0,
+      "deployed": 0,
+      "gap": 80,
+      "status": "outline_verified_release_pending"
+    },
+    {
+      "id": "s115-s2-g1-k-math-u07",
+      "grade": 1,
+      "semester": 2,
+      "publisher": "康軒",
+      "subject": "math",
+      "title": "認識錢幣",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "target": 80,
+      "available": 0,
+      "deployed": 0,
+      "gap": 80,
+      "status": "outline_verified_release_pending"
+    },
+    {
+      "id": "s115-s2-g1-k-math-u08",
+      "grade": 1,
+      "semester": 2,
+      "publisher": "康軒",
+      "subject": "math",
+      "title": "二位數的加減",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "target": 80,
+      "available": 0,
+      "deployed": 0,
+      "gap": 80,
+      "status": "outline_verified_release_pending"
+    },
+    {
+      "id": "s115-s2-g1-k-math-u09",
+      "grade": 1,
+      "semester": 2,
+      "publisher": "康軒",
+      "subject": "math",
+      "title": "幾月幾日星期幾",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "target": 80,
+      "available": 0,
+      "deployed": 0,
+      "gap": 80,
+      "status": "outline_verified_release_pending"
+    },
+    {
+      "id": "s115-s2-g2-k-math-u01",
+      "grade": 2,
+      "semester": 2,
+      "publisher": "康軒",
+      "subject": "math",
+      "title": "1000以內的數",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "target": 80,
+      "available": 0,
+      "deployed": 0,
+      "gap": 80,
+      "status": "outline_verified_release_pending"
+    },
+    {
+      "id": "s115-s2-g2-k-math-u02",
+      "grade": 2,
+      "semester": 2,
+      "publisher": "康軒",
+      "subject": "math",
+      "title": "三位數的加減",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "target": 80,
+      "available": 0,
+      "deployed": 0,
+      "gap": 80,
+      "status": "outline_verified_release_pending"
+    },
+    {
+      "id": "s115-s2-g2-k-math-u03",
+      "grade": 2,
+      "semester": 2,
+      "publisher": "康軒",
+      "subject": "math",
+      "title": "平面圖形",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "target": 80,
+      "available": 0,
+      "deployed": 0,
+      "gap": 80,
+      "status": "outline_verified_release_pending"
+    },
+    {
+      "id": "s115-s2-g2-k-math-u04",
+      "grade": 2,
+      "semester": 2,
+      "publisher": "康軒",
+      "subject": "math",
+      "title": "年月日",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "target": 80,
+      "available": 0,
+      "deployed": 0,
+      "gap": 80,
+      "status": "outline_verified_release_pending"
+    },
+    {
+      "id": "s115-s2-g2-k-math-u05",
+      "grade": 2,
+      "semester": 2,
+      "publisher": "康軒",
+      "subject": "math",
+      "title": "乘法",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "target": 80,
+      "available": 0,
+      "deployed": 0,
+      "gap": 80,
+      "status": "outline_verified_release_pending"
+    },
+    {
+      "id": "s115-s2-g2-k-math-u06",
+      "grade": 2,
+      "semester": 2,
+      "publisher": "康軒",
+      "subject": "math",
+      "title": "兩步驟應用問題",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "target": 80,
+      "available": 0,
+      "deployed": 0,
+      "gap": 80,
+      "status": "outline_verified_release_pending"
+    },
+    {
+      "id": "s115-s2-g2-k-math-u07",
+      "grade": 2,
+      "semester": 2,
+      "publisher": "康軒",
+      "subject": "math",
+      "title": "公尺和公分",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "target": 80,
+      "available": 0,
+      "deployed": 0,
+      "gap": 80,
+      "status": "outline_verified_release_pending"
+    },
+    {
+      "id": "s115-s2-g2-k-math-u08",
+      "grade": 2,
+      "semester": 2,
+      "publisher": "康軒",
+      "subject": "math",
+      "title": "分類與立體形體",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "target": 80,
+      "available": 0,
+      "deployed": 0,
+      "gap": 80,
+      "status": "outline_verified_release_pending"
+    },
+    {
+      "id": "s115-s2-g2-k-math-u09",
+      "grade": 2,
+      "semester": 2,
+      "publisher": "康軒",
+      "subject": "math",
+      "title": "分分看",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "target": 80,
+      "available": 0,
+      "deployed": 0,
+      "gap": 80,
+      "status": "outline_verified_release_pending"
+    },
+    {
+      "id": "s115-s2-g2-k-math-u10",
+      "grade": 2,
+      "semester": 2,
+      "publisher": "康軒",
+      "subject": "math",
+      "title": "分數",
+      "sourceIds": [
+        "knsh-115-math-low"
+      ],
+      "target": 80,
+      "available": 0,
+      "deployed": 0,
+      "gap": 80,
+      "status": "outline_verified_release_pending"
+    }
+  ]
+}

@@ -10,7 +10,11 @@ window.HomeFlow=(()=>{
  el('homeScreen').prepend(home);
  const menu=home.querySelector('.homeMenuGrid');
  menu.append(button('enterCourse','課程練習',openCourse),button('enterShared','共用遊戲',()=>{route='shared';show('games');}),button('enterPark','學習樂園與收藏',()=>ParkCollection.render()),button('enterRank','排行榜',showLeaderboard),button('enterSettings','設定',()=>{settingsReturn='home';show('settings');}));
- const semester=node('div','semesterField','<label for="courseSemester">學期</label><select id="courseSemester"><option value="1">上學期</option><option value="2">下學期・準備中</option></select><p id="semesterNotice" role="status" hidden>下學期題庫仍在準備及驗收；目前尚未開放。</p>');semester.className='courseField';el('coursePicker').before(semester);
+ // Reuse the optional semester module's selector; keep one ID and its change handler.
+ const semester=el('courseSemester')?.parentElement||node('div','semesterField','<label for="courseSemester">學期</label><select id="courseSemester"><option value="1">上學期</option><option value="2">下學期・準備中</option></select>');
+ semester.id='semesterField';semester.className='courseField';
+ semester.append(node('p','semesterNotice','下學期題庫仍在準備及驗收；目前尚未開放。'));
+ el('coursePicker').before(semester);el('semesterNotice').setAttribute('role','status');
  const launchScope=node('p','launchScope');el('homeLaunch').before(launchScope);
  const next=button('chooseCourseGame','選擇相容遊戲',()=>{courseMode=mode;show('games');});el('teacherSettings').after(next);
  const settings=node('section','homeSettings','<div class="setupHeading"><h1 tabindex="-1">設定</h1></div><p>本機預設；每局開始前仍可調整。</p><div class="preferenceGrid"><label>預設暱稱<input id="defaultPlayerName" maxlength="12" autocomplete="off"></label><label>常用局數<select id="defaultRound"><option value="5">5題</option><option value="10">10題</option><option value="20">20題</option><option value="60s">60秒</option><option value="90s">90秒</option></select></label><label>換題節奏<select id="defaultPace"><option value="normal">原有節奏</option><option value="slow">較慢閱讀</option></select></label></div><p class="smallnote">妙語與看圖解說仍由你按下一題；分貨沿用10件練習或限時設定，可在本局另選節奏。</p><p id="preferenceStatus" role="status"></p>');
@@ -26,7 +30,7 @@ window.HomeFlow=(()=>{
  for(const id of ['defaultPlayerName','defaultRound','defaultPace'])el(id).addEventListener('change',save);
  function syncSettings(){el('settingsSound').textContent=el('sound').textContent;el('settingsRuby').textContent='注音：'+(GlobalZhuyin.enabled?'開':'關');el('familyHome').hidden=false;}
  function applyDefaults(){if(!prefs.round)return;if(prefs.round.endsWith('s')){target=0;duration=Number(prefs.round.slice(0,-1));}else target=lastTarget=Number(prefs.round);}
- function openCourse(){route='course';world='monster';el('world').value=world;el('proofLevel').value='lesson';applyDefaults();newRound(courseMode);el('courseSemester').value='1';show('course');}
+ function openCourse(){route='course';world='monster';el('world').value=world;el('proofLevel').value='lesson';applyDefaults();newRound(courseMode);if(!window.Semester2Bank)el('courseSemester').value='1';show('course');}
  function allowed(w){if(route==='shared')return ['idiom','sorting','proof'].includes(w);if(w==='proof')return Mandarin.modes[mode]?.type==='word'&&!activeRange(mode);return ['monster','tower','photo'].includes(w);}
  function pick(w){if(!allowed(w))return;
   if(route==='course')courseMode=mode;else applyDefaults();
@@ -42,10 +46,10 @@ window.HomeFlow=(()=>{
   document.querySelector('.setupProgress').hidden=homeVisible||view==='settings';el('gameStep').textContent='1 選課程／範圍';el('setupStep').textContent='2 選相容遊戲';
   el('gameStep').setAttribute('aria-current',view==='course'?'step':'false');el('setupStep').setAttribute('aria-current',view==='games'?'step':'false');
   el('setupTitle').textContent=view==='course'?'選擇課程範圍':'準備開始';
-  el('selectedGameLabel').textContent=view==='course'?'上學期已上線課程':worlds[world][0];
+  el('selectedGameLabel').textContent=view==='course'?(el('courseSemester').value==='2'?(window.Semester2Bank?'115下學期・首版':'115下學期・準備中'):'上學期已上線課程'):worlds[world][0];
   el('backToGames').textContent=view==='course'?'返回首頁':'更換遊戲';el('backToGames').onclick=()=>show(view==='course'?'home':'games');
   semester.hidden=route!=='course';el('courseSemester').disabled=view!=='course';
-  const pending=el('courseSemester').value==='2';el('semesterNotice').hidden=!pending;next.hidden=view!=='course';next.disabled=pending;
+  const pending=el('courseSemester').value==='2'&&!window.Semester2Bank;el('semesterNotice').hidden=!pending;next.hidden=view!=='course';next.disabled=pending;
   if(view==='course'){el('teacherSettings').hidden=false;el('teacherSettings').open=true;el('coursePicker').hidden=pending;el('courseSummary').hidden=pending;el('courseRangeTools').hidden=pending||!!MentalMath.pools[mode];}
   el('launchScope').hidden=view!=='launch';el('launchScope').textContent=route==='course'?(el('courseSummary').textContent||labels[mode]):'';
   el('homeLaunch').hidden=view!=='launch';el('courseChallenge').hidden=view!=='launch';el('proofLevelBox').hidden=world!=='proof'||view!=='launch'||route==='course';
@@ -61,7 +65,7 @@ window.HomeFlow=(()=>{
   if(view==='settings')syncSettings();busy=false;
  }
  function show(v){view=v;document.body.dataset.homeView=v;refresh();window.scrollTo(0,0);const focus=v==='course'?el('setupTitle'):v==='settings'?settings.querySelector('h1'):v==='launch'?el('setupTitle'):v==='games'?el('gameChoiceBack'):el('enterCourse');focus?.focus({preventScroll:true});}
- el('courseSemester').onchange=refresh;
+ el('courseSemester').addEventListener('change',refresh);
  el('proofLevel').addEventListener('change',()=>{if(route==='shared'&&el('proofLevel').value==='lesson'){openCourse();el('courseSubject').value='zh';el('courseSubject').dispatchEvent(new Event('change'));if([...el('courseType').options].some(o=>o.value==='word')){el('courseType').value='word';el('courseType').dispatchEvent(new Event('change'));}}});
  const heading=el('adventureHub').querySelector('.hubHeading');heading.append(button('gameChoiceBack','返回',()=>{if(route==='course'){world='monster';el('world').value=world;newRound(courseMode);show('course');}else show('home');}));
  const scope=node('p','gameChoiceScope');heading.after(scope);const compatibility=node('p','proofCompatibility','小老師批改需選「國語・語詞／改錯」單一課程；不會自動更換你的範圍。');el('adventureHub').append(compatibility);
