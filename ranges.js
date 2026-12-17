@@ -6,6 +6,12 @@ try {
   if(value && typeof value==="object" && !Array.isArray(value)) savedRanges=value;
 } catch {}
 function rangeContext(selectedMode) {
+  if(selectedMode.startsWith("zhmix"))return {
+    key:"g1-kangxuan-mixed-v1",
+    groups:[["課次",firstMixedLessons.map(n=>[n,"第 "+n+" 課 "+lessonNames[Number(n)-1]])],
+      ["題型",[...firstMixedTypes,"paired"].map(t=>[t,subjects[t]])]],
+    defaults:[selectedMode==="zhmix"?firstMixedLessons:[selectedMode.slice(5)],firstMixedTypes]
+  };
   if(MathVisual.modes[selectedMode]){const entries=Object.entries(MathVisual.modes).filter(([k,v])=>!v.proof&&v.type!=="all").map(([k])=>[k,ChapterMath.labels[k]]);return {key:"g6visual-v1",groups:[["看圖題型",entries]],defaults:[selectedMode==="g6visual-all"?entries.map(([k])=>k):[selectedMode]]};}
   if(MentalMath.pools[selectedMode])return {key:selectedMode,groups:[["心算",[[selectedMode,ChapterMath.labels[selectedMode]]]]],defaults:[[selectedMode]]};
   if(TermSubjects.units[selectedMode]){const unit=TermSubjects.units[selectedMode];const entries=Object.entries(TermSubjects.units).filter(([,u])=>u.edition===unit.edition&&!u.mix).map(([k,u])=>[k,u.title]);return {key:unit.edition,groups:[["複習主題",entries]],defaults:[unit.mix?entries.map(([k])=>k):[selectedMode]]};}
@@ -48,7 +54,7 @@ function activeRange(selectedMode) {
   const context=rangeContext(selectedMode),range=savedRanges[context.key];
   if(!range || range.base!==selectedMode || !Array.isArray(range.groups) || range.groups.length!==context.groups.length) return null;
   const valid=range.groups.every((group,i)=>Array.isArray(group)&&group.length&&new Set(group).size===group.length&&group.every(id=>context.groups[i][1].some(([key])=>key===id)));
-  const hasQuestions=!zhRangeEmpty(selectedMode,range.groups);
+  const hasQuestions=valid&&!zhRangeEmpty(selectedMode,range.groups)&&(!selectedMode.startsWith("zhmix")||firstMixedHasQuestions(...range.groups));
   return valid && hasQuestions && (!selectedMode.startsWith("polyphones") || Polyphones.selectedKeys(range.groups).length) ? range : null;
 }
 function rangeIdentity(range) {
@@ -67,6 +73,7 @@ function rangeLabel(selectedMode,range) {
 function rangeDeck(selectedMode,previous) {
   const range=activeRange(selectedMode);
   if(!range)return null;
+  if(selectedMode.startsWith("zhmix"))return firstMixedDeck(...range.groups,previous);
   if(selectedMode.startsWith("polyphones"))return Polyphones.deckForKeys(Polyphones.selectedKeys(range.groups),previous);
   if(Mandarin.modes[selectedMode])return CurriculumUpgrade.mandarinDeck(range.groups[0].map(k=>Mandarin.lessons[k]),range.groups[1],previous);
   if(TermSubjects.units[selectedMode])return CurriculumUpgrade.subjectDeck(range.groups[0],previous);
@@ -91,7 +98,7 @@ function showRanges() {
   const context=rangeContext(mode),previous=activeRange(mode);
   modal("range","自訂範圍","tune");
   const intro=document.createElement("p");
-  intro.textContent=mode.startsWith("polyphones") ? "同時符合課次與勾選生字才會出題。預設包含常用多音字與輕聲；紅（女紅）為延伸，可自行勾選。第一課目前沒有收錄適合本模式的常用辨音題。" : Mandarin.modes[mode] ? "勾選課次與題型。套用後由這裡控制範圍；按恢復預設範圍可回到單課練習。" : "勾選要混合練習的內容。";
+  intro.textContent=mode.startsWith("zhmix") ? "勾選康軒一上課次及題型；沒有收錄多音字的課次不跨課出題。預設輪流練筆畫、部首、造詞與多音字，也可加入筆畫＋部首。" : mode.startsWith("polyphones") ? "同時符合課次與勾選生字才會出題。預設包含常用多音字與輕聲；紅（女紅）為延伸，可自行勾選。第一課目前沒有收錄適合本模式的常用辨音題。" : Mandarin.modes[mode] ? "勾選課次與題型。套用後由這裡控制範圍；按恢復預設範圍可回到單課練習。" : "勾選要混合練習的內容。";
   $("dialogBody").appendChild(intro);
   const groups=context.groups.map(([title,items],index)=>{
     const field=document.createElement("fieldset");
@@ -111,6 +118,7 @@ function showRanges() {
     const selected=groups.map(checks=>checks.filter(c=>c.checked).map(c=>c.value));
     if(selected.some(group=>!group.length)){error.textContent="每一組至少要勾選一項。";return;}
     if(mode.startsWith("polyphones")&&!Polyphones.selectedKeys(selected).length){error.textContent="所選課次與生字沒有交集，請勾選該課的生字。";return;}
+    if(mode.startsWith("zhmix")&&!firstMixedHasQuestions(...selected)){error.textContent="所選課次沒有所選題型的題目，請調整課次或題型。";return;}
     if(zhRangeEmpty(mode,selected)){error.textContent="這些課次沒有所選題型，請選擇造詞、多音字、部首、筆畫或語詞。";return;}
     savedRanges[context.key]={base:mode,groups:selected};
     $("dialog").close();newRound(mode);saveRanges();

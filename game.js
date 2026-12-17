@@ -3,7 +3,7 @@ const $ = id => document.getElementById(id);
 const labels = {mixed:"加減混合",add:"只練加法",sub:"只練減法",...ChapterMath.labels,...Mandarin.labels,...Polyphones.labels,...TermSubjects.labels,...Idioms.labels,...Sorting.labels,"proof-pro":"小老師專業批改・語境校對"};
 const lastGradeMode = {g1:"mixed",g2:"g2kfinal",g3:"g3kfinal",g4:"g4",g5:"g5",g6:"g6"};
 const lessonNames = ["拍拍手","這是誰的？","秋千","大個子，小個子","比一比","小路"];
-const subjects = {strokes:"筆畫",radicals:"部首",paired:"筆畫＋部首",words:"造詞・看字配詞",polyphones:"多音字"};
+const subjects = {strokes:"筆畫",radicals:"部首",paired:"筆畫＋部首",words:"造詞・看字配詞",polyphones:"多音字",zhmix:"混合題型"};
 function chineseSubject(key) { return Object.keys(subjects).find(prefix => key.startsWith(prefix)); }
 for (const [prefix, name] of Object.entries(subjects)) {
   if(prefix==="polyphones")continue;
@@ -151,11 +151,27 @@ let phase = "ready";
 
 const icon = name => '<svg class="ic" aria-hidden="true"><use href="#i-'+name+'"/></svg>';
 
+// 康軒一上舊題庫的題型分開保存，混合入口只引用原題，不重寫答案。
+const firstMixedTypes=['strokes','radicals','words','polyphones'];
+const firstMixedLessons=lessonNames.map((_,i)=>String(i+1));
+function firstMixedHasQuestions(lessons,types){
+  return lessons.some(n=>types.some(type=>type==='polyphones'?
+    Polyphones.defaultKeys.some(k=>String(Polyphones.metadata[k].lesson)===n):
+    type==='words'?!!FirstWords.pools[Number(n)-1]?.length:!!strokeLessons[Number(n)-1]?.length));
+}
+function firstMixedDeck(lessons,types,previous){
+  // 每種題型輪流取題，並在題型內平衡課次；沒有多音字的課次不跨課補題。
+  const groups=types.map(type=>lessons.map(n=>type==='polyphones'?
+    Polyphones.deckForKeys(Polyphones.defaultKeys.filter(k=>String(Polyphones.metadata[k].lesson)===n),previous):
+    makeDeck(type+n,previous,true)));
+  return Practice.balanced(groups,previous);
+}
 function makeDeck(selectedMode,previousChar,skipRange=false) {
   if(Sorting.topics[selectedMode])return Sorting.deck(selectedMode,previousChar);
   if(Idioms.modes[selectedMode])return Idioms.deck(selectedMode,previousChar);
   if(selectedMode==="proof-pro")return Proofreading.proDeck(previousChar);
   if(!skipRange) { const custom=rangeDeck(selectedMode,previousChar); if(custom)return custom; }
+  if(selectedMode.startsWith("zhmix"))return firstMixedDeck(selectedMode==="zhmix"?firstMixedLessons:[selectedMode.slice(5)],firstMixedTypes,previousChar);
   if(TermSubjects.units[selectedMode])return TermSubjects.deck(selectedMode,previousChar);
   if (Mandarin.modes[selectedMode]) return Mandarin.makeDeck(selectedMode,previousChar);
   if (Object.hasOwn(ChapterMath.labels,selectedMode)) return ChapterMath.makeDeck(selectedMode,previousChar);
@@ -283,8 +299,8 @@ function newRound(selectedMode, keepRescue=false) {
   else if (mandarin === "words") lastWordMode = mode;
   else if (mandarin === "paired") lastPairedMode = mode;
   else if (mandarin === "radicals") lastRadicalMode = mode;
-  else if (mandarin) lastStrokeMode = mode;
-  else if (grade==="g1"&&world!=="sorting") lastMathMode = mode;
+  else if (mandarin && mandarin !== "zhmix") lastStrokeMode = mode;
+  else if (!mandarin && grade==="g1"&&world!=="sorting") lastMathMode = mode;
   $("mathSubject").setAttribute("aria-pressed",String(!mandarin));
   $("strokeSubject").setAttribute("aria-pressed",String(mandarin === "strokes"));
   $("radicalSubject").setAttribute("aria-pressed",String(mandarin === "radicals"));
@@ -292,7 +308,7 @@ function newRound(selectedMode, keepRescue=false) {
   $("wordSubject").setAttribute("aria-pressed",String(mandarin === "words"));
   $("polyphoneSubject").setAttribute("aria-pressed",String(mandarin === "polyphones"));
   if (mandarin) $("scope").textContent = mandarin==="polyphones" ? "康軒一上生字・多音字與輕聲" : "康軒一上・國語生字";
-  $("introNote").textContent = mandarin === "polyphones" ? "看語詞，選出標記字的讀音。" : mandarin === "words" ? "選一個字，組成語詞。每次先練五題！" : mandarin === "paired" ? "先數筆畫，再找部首。兩步都答對，就能攻擊怪獸！" : mandarin === "radicals" ? "找出生字的部首。每 3 連擊發動重擊！" : mandarin ? "數一數這個字有幾畫。每 3 連擊發動重擊！" : "答對讓薪樺夥伴出招，每 3 連擊發動一次重擊！";
+  $("introNote").textContent = mandarin === "zhmix" ? "輪流練習筆畫、部首、造詞及有收錄的多音字。" : mandarin === "polyphones" ? "看語詞，選出標記字的讀音。" : mandarin === "words" ? "選一個字，組成語詞。每次先練五題！" : mandarin === "paired" ? "先數筆畫，再找部首。兩步都答對，就能攻擊怪獸！" : mandarin === "radicals" ? "找出生字的部首。每 3 連擊發動重擊！" : mandarin ? "數一數這個字有幾畫。每 3 連擊發動重擊！" : "答對讓薪樺夥伴出招，每 3 連擊發動一次重擊！";
   if (Mandarin.modes[mode]) {
     const {lesson}=Mandarin.modes[mode];
     $("scope").textContent=labels[mode]+"・"+lesson.title;
