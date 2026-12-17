@@ -69,6 +69,17 @@ const RebusCards=(()=>{
    if(kind===69)text('≠',160,160,58,ink);
    return svg;
   }
+  // art9: complete generated scenes; only essential exact wordplay is overlaid.
+  if(kind>=81&&kind<=90){
+   el('image',{href:'rebus-art-'+String(kind).padStart(3,'0')+'.webp',x:0,y:0,width:320,height:320,preserveAspectRatio:'xMidYMid meet'});
+   if(kind===85){
+    const ink={fill:'#173d39','font-weight':700};
+    text('新',239,146,36,ink);
+    text('→',155,75,40,ink);
+    text('≠',155,239,40,ink);
+   }
+   return svg;
+  }
   // art8: generated subjects; exact glyphs preserve the inside/outside clues.
   if(kind>=71&&kind<=80){
    el('image',{href:'rebus-art-'+String(kind).padStart(3,'0')+'.webp',x:0,y:0,width:320,height:320,preserveAspectRatio:'xMidYMid meet'});

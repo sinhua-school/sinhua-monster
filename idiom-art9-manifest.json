@@ -1,0 +1,160 @@
+{
+  "batch": "art9",
+  "date": "2026-12-17",
+  "baseCommit": "c87c7d4fd6df0cee2eee7dcb0ca595c38efc63a4",
+  "generator": "image_gen.imagegen",
+  "style": "Square watercolor cartoon, cream paper, dark green outlines; no generated text; preserved complete subjects. Each item generated separately. Item82 regenerated to avoid clipped moon. WebP quality87, original1254x1254 preserved.",
+  "newLearningItems": 0,
+  "newIllustrations": 10,
+  "items": [
+    {
+      "id": "rebus-v1-81",
+      "answer": "花好月圓",
+      "image": "rebus-art-081.webp",
+      "sha256": "022fcf262e4af9138aec526c76f76851cc0188f34a4dc4861a39af95cca23fa1",
+      "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=20062",
+      "sourceCheckedAt": "2026-12-17",
+      "visualCheck": "美麗盛開花朵與完整圓月",
+      "status": "local-validated-awaiting-deployment",
+      "deploymentCommit": null
+    },
+    {
+      "id": "rebus-v1-82",
+      "answer": "花前月下",
+      "image": "rebus-art-082.webp",
+      "sha256": "24efeb723c5d6ced423a658667ba1315d23fa6cdc1cb45e82db585380c50f236",
+      "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=20077",
+      "sourceCheckedAt": "2026-12-17",
+      "visualCheck": "兩人位於花叢前、月亮下，四手四腳完整；首稿月亮貼邊已重製",
+      "status": "local-validated-awaiting-deployment",
+      "deploymentCommit": null
+    },
+    {
+      "id": "rebus-v1-83",
+      "answer": "月下老人",
+      "image": "rebus-art-083.webp",
+      "sha256": "11b28eba2d89b559a729da97ea2ea2bdb4fba789d49e84d33af0180d6539c654",
+      "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=44607",
+      "sourceCheckedAt": "2026-12-17",
+      "visualCheck": "完整白髮老人手持紅線，月亮在上方；兩手兩腳正常",
+      "status": "local-validated-awaiting-deployment",
+      "deploymentCommit": null
+    },
+    {
+      "id": "rebus-v1-84",
+      "answer": "日上三竿",
+      "image": "rebus-art-084.webp",
+      "sha256": "72ea9d4998a894b5a857295e24ca8778666207ea33000a49de7e3ac848f45664",
+      "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=35900",
+      "sourceCheckedAt": "2026-12-17",
+      "visualCheck": "三根獨立竹竿可數清，太陽在上方；象徵誇張而非測量",
+      "status": "local-validated-awaiting-deployment",
+      "deploymentCommit": null
+    },
+    {
+      "id": "rebus-v1-85",
+      "answer": "日新月異",
+      "image": "rebus-art-085.webp",
+      "sha256": "e977f9b8980a869f66aa8fb88e83151a1c122c28c070a827af5f2cc79603cce8",
+      "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=35889",
+      "sourceCheckedAt": "2026-12-17",
+      "visualCheck": "新字位於太陽吊牌內，箭頭及不等號以SVG排版，彎月與圓月不同",
+      "status": "local-validated-awaiting-deployment",
+      "deploymentCommit": null
+    },
+    {
+      "id": "rebus-v1-86",
+      "answer": "月明星稀",
+      "image": "rebus-art-086.webp",
+      "sha256": "01f9364f95e17a35f1f5a30e293c8f965ef1ff264e6a4890eafc94d3ed5d5400",
+      "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=44589",
+      "sourceCheckedAt": "2026-12-17",
+      "visualCheck": "明亮圓月與兩顆分散星星，沒有雜點混充星星",
+      "status": "local-validated-awaiting-deployment",
+      "deploymentCommit": null
+    },
+    {
+      "id": "rebus-v1-87",
+      "answer": "畫蛇添足",
+      "image": "rebus-art-087.webp",
+      "sha256": "ef63c365aea7e97cca378a7a1ee00b59656b9c94cda94c7a488dbfc9e93ae029",
+      "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=20229",
+      "sourceCheckedAt": "2026-12-17",
+      "visualCheck": "紙上蛇畫多添兩隻紅色腳，筆尖連接新增線條；刻意的圖謎非生物構造",
+      "status": "local-validated-awaiting-deployment",
+      "deploymentCommit": null
+    },
+    {
+      "id": "rebus-v1-88",
+      "answer": "畫龍點睛",
+      "image": "rebus-art-088.webp",
+      "sha256": "07d37050773dc0e08e29b27c4f281118ff72ca311c7ab35506020a4699c58825",
+      "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=20218",
+      "sourceCheckedAt": "2026-12-17",
+      "visualCheck": "筆尖確實接觸龍眼黑色眼珠，紙張及整枝筆完整",
+      "status": "local-validated-awaiting-deployment",
+      "deploymentCommit": null
+    },
+    {
+      "id": "rebus-v1-89",
+      "answer": "龍飛鳳舞",
+      "image": "rebus-art-089.webp",
+      "sha256": "11a6a4d771259dae8901c0a1056f5d1339402160b277c93eb6dcdcb71f68eeea",
+      "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=15639",
+      "sourceCheckedAt": "2026-12-17",
+      "visualCheck": "龍四足飛起，鳳凰雙翼雙足起舞，主體分離且完整",
+      "status": "local-validated-awaiting-deployment",
+      "deploymentCommit": null
+    },
+    {
+      "id": "rebus-v1-90",
+      "answer": "虎頭蛇尾",
+      "image": "rebus-art-090.webp",
+      "sha256": "05bb419ecd41869edd86f9c74787849e9f40501acaeb41f9aa5c346113166f13",
+      "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=19954",
+      "sourceCheckedAt": "2026-12-17",
+      "visualCheck": "虎頭接細長蛇尾，沒有第二個頭；刻意的想像動物已在解圖說明",
+      "status": "local-validated-awaiting-deployment",
+      "deploymentCommit": null
+    }
+  ],
+  "validation": {
+    "data": "passed",
+    "viewports": [
+      [
+        390,
+        664
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        768,
+        940
+      ],
+      [
+        1024,
+        650
+      ],
+      [
+        1366,
+        900
+      ],
+      [
+        1920,
+        1080
+      ]
+    ],
+    "flows": 60,
+    "fixedSettlement": "passed 5 questions",
+    "timedPauseSettlement": "passed",
+    "testEnvironment": "Chromium browser emulation; not physical devices"
+  },
+  "countsPublishedBefore": {
+    "idioms": 80,
+    "xiehou": 10,
+    "proverb": 10,
+    "totalTarget": 160
+  }
+}
