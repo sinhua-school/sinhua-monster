@@ -15,8 +15,8 @@
       "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=20062",
       "sourceCheckedAt": "2026-12-17",
       "visualCheck": "美麗盛開花朵與完整圓月",
-      "status": "local-validated-awaiting-deployment",
-      "deploymentCommit": null
+      "status": "deployed-verified",
+      "deploymentCommit": "b3cff0d276fbbfad0a731cc1919918a4eae52912"
     },
     {
       "id": "rebus-v1-82",
@@ -26,8 +26,8 @@
       "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=20077",
       "sourceCheckedAt": "2026-12-17",
       "visualCheck": "兩人位於花叢前、月亮下，四手四腳完整；首稿月亮貼邊已重製",
-      "status": "local-validated-awaiting-deployment",
-      "deploymentCommit": null
+      "status": "deployed-verified",
+      "deploymentCommit": "b3cff0d276fbbfad0a731cc1919918a4eae52912"
     },
     {
       "id": "rebus-v1-83",
@@ -37,8 +37,8 @@
       "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=44607",
       "sourceCheckedAt": "2026-12-17",
       "visualCheck": "完整白髮老人手持紅線，月亮在上方；兩手兩腳正常",
-      "status": "local-validated-awaiting-deployment",
-      "deploymentCommit": null
+      "status": "deployed-verified",
+      "deploymentCommit": "b3cff0d276fbbfad0a731cc1919918a4eae52912"
     },
     {
       "id": "rebus-v1-84",
@@ -48,8 +48,8 @@
       "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=35900",
       "sourceCheckedAt": "2026-12-17",
       "visualCheck": "三根獨立竹竿可數清，太陽在上方；象徵誇張而非測量",
-      "status": "local-validated-awaiting-deployment",
-      "deploymentCommit": null
+      "status": "deployed-verified",
+      "deploymentCommit": "b3cff0d276fbbfad0a731cc1919918a4eae52912"
     },
     {
       "id": "rebus-v1-85",
@@ -59,8 +59,8 @@
       "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=35889",
       "sourceCheckedAt": "2026-12-17",
       "visualCheck": "新字位於太陽吊牌內，箭頭及不等號以SVG排版，彎月與圓月不同",
-      "status": "local-validated-awaiting-deployment",
-      "deploymentCommit": null
+      "status": "deployed-verified",
+      "deploymentCommit": "b3cff0d276fbbfad0a731cc1919918a4eae52912"
     },
     {
       "id": "rebus-v1-86",
@@ -70,8 +70,8 @@
       "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=44589",
       "sourceCheckedAt": "2026-12-17",
       "visualCheck": "明亮圓月與兩顆分散星星，沒有雜點混充星星",
-      "status": "local-validated-awaiting-deployment",
-      "deploymentCommit": null
+      "status": "deployed-verified",
+      "deploymentCommit": "b3cff0d276fbbfad0a731cc1919918a4eae52912"
     },
     {
       "id": "rebus-v1-87",
@@ -81,8 +81,8 @@
       "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=20229",
       "sourceCheckedAt": "2026-12-17",
       "visualCheck": "紙上蛇畫多添兩隻紅色腳，筆尖連接新增線條；刻意的圖謎非生物構造",
-      "status": "local-validated-awaiting-deployment",
-      "deploymentCommit": null
+      "status": "deployed-verified",
+      "deploymentCommit": "b3cff0d276fbbfad0a731cc1919918a4eae52912"
     },
     {
       "id": "rebus-v1-88",
@@ -92,8 +92,8 @@
       "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=20218",
       "sourceCheckedAt": "2026-12-17",
       "visualCheck": "筆尖確實接觸龍眼黑色眼珠，紙張及整枝筆完整",
-      "status": "local-validated-awaiting-deployment",
-      "deploymentCommit": null
+      "status": "deployed-verified",
+      "deploymentCommit": "b3cff0d276fbbfad0a731cc1919918a4eae52912"
     },
     {
       "id": "rebus-v1-89",
@@ -103,8 +103,8 @@
       "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=15639",
       "sourceCheckedAt": "2026-12-17",
       "visualCheck": "龍四足飛起，鳳凰雙翼雙足起舞，主體分離且完整",
-      "status": "local-validated-awaiting-deployment",
-      "deploymentCommit": null
+      "status": "deployed-verified",
+      "deploymentCommit": "b3cff0d276fbbfad0a731cc1919918a4eae52912"
     },
     {
       "id": "rebus-v1-90",
@@ -114,8 +114,8 @@
       "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=19954",
       "sourceCheckedAt": "2026-12-17",
       "visualCheck": "虎頭接細長蛇尾，沒有第二個頭；刻意的想像動物已在解圖說明",
-      "status": "local-validated-awaiting-deployment",
-      "deploymentCommit": null
+      "status": "deployed-verified",
+      "deploymentCommit": "b3cff0d276fbbfad0a731cc1919918a4eae52912"
     }
   ],
   "validation": {
@@ -155,6 +155,29 @@
     "idioms": 80,
     "xiehou": 10,
     "proverb": 10,
+    "totalTarget": 160
+  },
+  "deployment": {
+    "commit": "b3cff0d276fbbfad0a731cc1919918a4eae52912",
+    "pagesRun": 50048356693,
+    "conclusion": "success",
+    "productionFilesSha256Match": 19,
+    "productionInteractions": [
+      "four category menus",
+      "new item84 answer and explanation",
+      "reading pause",
+      "next question resumes",
+      "global ruby toggle"
+    ],
+    "checkedDate": "2026-12-17",
+    "physicalDeviceTest": false
+  },
+  "countsPublishedAfter": {
+    "idioms": 90,
+    "xiehou": 10,
+    "proverb": 10,
+    "illustratedTotal": 110,
+    "existingDistinctItems": 120,
     "totalTarget": 160
   }
 }

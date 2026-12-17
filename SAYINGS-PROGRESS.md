@@ -346,23 +346,27 @@
 累計生成插畫驗收並上線：成語80/100、歇後語10/30、俗語／格言10/30，共100/160（62.5%）。原100成語與已加入20則新語句全部保留；現有不同學習項目仍120項。本批新增插畫10張，新增語句0項。剩20題成語待圖像化、40則新語句待擴充；下一批rebus-v1-81～90。兩份進度檔與idiom-art8-manifest.json同步更新，其他任務及排程不變。
 
 
-## 2026-12-17 art9：81～90 本機驗收通過，待正式發布
+## 2026-12-17 art9：81～90 生成插畫完成並正式上線
 
 基底 main `c87c7d4fd6df0cee2eee7dcb0ca595c38efc63a4`，經GitHub連接器核對最新主線；獨立分支 `idiom-art9`，沒有使用其他任務未提交的檔案。本批10張獨立生成水彩卡通插畫；第82題首稿月亮貼邊已重新生成。第85題「新」、箭頭與不等號採SVG精確疊加；未印完整答案。只更新圖卡、提示、解圖及來源，原100題答案、難度、注音、意思、例句逐欄保留。
 
 |ID|語句／圖檔|來源|檢核|發布提交／狀態|
 |---|---|---|---|---|
-|rebus-v1-81|花好月圓／rebus-art-081.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=20062)|美麗盛開花朵與完整圓月；讀音、唯一答案、干擾選項通過|待發布|
-|rebus-v1-82|花前月下／rebus-art-082.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=20077)|兩人位於花叢前、月亮下，四手四腳完整；首稿月亮貼邊已重製；讀音、唯一答案、干擾選項通過|待發布|
-|rebus-v1-83|月下老人／rebus-art-083.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=44607)|完整白髮老人手持紅線，月亮在上方；兩手兩腳正常；讀音、唯一答案、干擾選項通過|待發布|
-|rebus-v1-84|日上三竿／rebus-art-084.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=35900)|三根獨立竹竿可數清，太陽在上方；象徵誇張而非測量；讀音、唯一答案、干擾選項通過|待發布|
-|rebus-v1-85|日新月異／rebus-art-085.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=35889)|新字位於太陽吊牌內，箭頭及不等號以SVG排版，彎月與圓月不同；讀音、唯一答案、干擾選項通過|待發布|
-|rebus-v1-86|月明星稀／rebus-art-086.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=44589)|明亮圓月與兩顆分散星星，沒有雜點混充星星；讀音、唯一答案、干擾選項通過|待發布|
-|rebus-v1-87|畫蛇添足／rebus-art-087.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=20229)|紙上蛇畫多添兩隻紅色腳，筆尖連接新增線條；刻意的圖謎非生物構造；讀音、唯一答案、干擾選項通過|待發布|
-|rebus-v1-88|畫龍點睛／rebus-art-088.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=20218)|筆尖確實接觸龍眼黑色眼珠，紙張及整枝筆完整；讀音、唯一答案、干擾選項通過|待發布|
-|rebus-v1-89|龍飛鳳舞／rebus-art-089.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=15639)|龍四足飛起，鳳凰雙翼雙足起舞，主體分離且完整；讀音、唯一答案、干擾選項通過|待發布|
-|rebus-v1-90|虎頭蛇尾／rebus-art-090.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=19954)|虎頭接細長蛇尾，沒有第二個頭；刻意的想像動物已在解圖說明；讀音、唯一答案、干擾選項通過|待發布|
+|rebus-v1-81|花好月圓／rebus-art-081.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=20062)|美麗盛開花朵與完整圓月；讀音、唯一答案、干擾選項通過|`b3cff0d`／已上線|
+|rebus-v1-82|花前月下／rebus-art-082.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=20077)|兩人位於花叢前、月亮下，四手四腳完整；首稿月亮貼邊已重製；讀音、唯一答案、干擾選項通過|`b3cff0d`／已上線|
+|rebus-v1-83|月下老人／rebus-art-083.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=44607)|完整白髮老人手持紅線，月亮在上方；兩手兩腳正常；讀音、唯一答案、干擾選項通過|`b3cff0d`／已上線|
+|rebus-v1-84|日上三竿／rebus-art-084.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=35900)|三根獨立竹竿可數清，太陽在上方；象徵誇張而非測量；讀音、唯一答案、干擾選項通過|`b3cff0d`／已上線|
+|rebus-v1-85|日新月異／rebus-art-085.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=35889)|新字位於太陽吊牌內，箭頭及不等號以SVG排版，彎月與圓月不同；讀音、唯一答案、干擾選項通過|`b3cff0d`／已上線|
+|rebus-v1-86|月明星稀／rebus-art-086.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=44589)|明亮圓月與兩顆分散星星，沒有雜點混充星星；讀音、唯一答案、干擾選項通過|`b3cff0d`／已上線|
+|rebus-v1-87|畫蛇添足／rebus-art-087.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=20229)|紙上蛇畫多添兩隻紅色腳，筆尖連接新增線條；刻意的圖謎非生物構造；讀音、唯一答案、干擾選項通過|`b3cff0d`／已上線|
+|rebus-v1-88|畫龍點睛／rebus-art-088.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=20218)|筆尖確實接觸龍眼黑色眼珠，紙張及整枝筆完整；讀音、唯一答案、干擾選項通過|`b3cff0d`／已上線|
+|rebus-v1-89|龍飛鳳舞／rebus-art-089.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=15639)|龍四足飛起，鳳凰雙翼雙足起舞，主體分離且完整；讀音、唯一答案、干擾選項通過|`b3cff0d`／已上線|
+|rebus-v1-90|虎頭蛇尾／rebus-art-090.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=19954)|虎頭接細長蛇尾，沒有第二個頭；刻意的想像動物已在解圖說明；讀音、唯一答案、干擾選項通過|`b3cff0d`／已上線|
 
 驗證：`test-idiom-art9.cjs` 檢查100題原資料不變、唯一ID、正解、注音、來源、圖檔與同義異文不作干擾；`test-sayings.cjs` 檢查120個不同學習項目、四分類、混合三類平衡；`test-sorting.cjs` 保留20主題357題。`test-idiom-art9-browser.cjs` 於390×664、844×390、768×940、1024×650、1366×900、1920×1080執行60次逐題作答→閱讀→下一題，檢查完整圖像、選項至少44px、無橫向溢出、閱讀停表與返回。`test-idiom-art9-settlement.cjs` 完成固定5題整局、限時閱讀超過整局時長仍暫停、恢復後結算及重整存檔保留。以上使用隔離Chromium狀態，為瀏覽器模擬，非實機。
 
-Git CLI fetch遇TLS憑證鏈問題；GitHub連接器讀取正常、寫入回傳403 Resource not accessible by integration。改用已登入GitHub網頁僅上傳本批差異，發布前再次核對main。此節不代表已上線；目前正式累計成語80/100、歇後語10/30、俗語／格言10/30，共100/160，現有語句120項。本批新增語句0、新增插畫10；待正式Pages及站點核對後才能列成語90/100、總110/160。下一步先完成本批發布，再接91～100，不更動其他任務或排程。
+發布提交：`b3cff0d276fbbfad0a731cc1919918a4eae52912`。GitHub Pages `pages build and deployment` run [50048356693](https://github.com/sinhua-school/sinhua-monster/actions/runs/50048356693) completed/success。正式站19個本批檔案（含10張WebP）SHA-256逐檔比對相同；正式頁載入 `rebus-art9.js?v=20261217art9`。實際操作四分類選單顯示100／10／10／120題；正式抽到第84題日上三竿，確認新圖、答對解說與SVG完整呈現，閱讀停表、下一題恢復、注音開關正常。正式站僅進行未結算的操作，完整結算及存檔測試於隔離本機環境完成，不寫入正式排行榜。
+
+Git CLI fetch遇TLS憑證鏈問題、連接器寫入403；已使用GitHub網頁只提交本批19檔差異。發布前確認main仍為基底c87c7d4，沒有覆寫其他任務或強制推送。進度文件後續提交只記錄這次驗收結果，不代表另增題目。
+
+累計生成插畫驗收並上線：成語90/100、歇後語10/30、俗語／格言10/30，共110/160（68.75%）。現有不同學習項目仍120項；本批新增語句0、新增插畫10。尚有10題原成語待插畫、40則新語句待擴充。下一批rebus-v1-91～100；不重製完成題，不更動其他任務或排程。
