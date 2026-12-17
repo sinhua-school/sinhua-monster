@@ -6,10 +6,33 @@ window.HomeFlow=(()=>{
  let prefs={};try{prefs=JSON.parse(localStorage.getItem('sinhua-home-preferences-v1'))||{};}catch{}
  const node=(tag,id,html)=>{const n=document.createElement(tag);if(id)n.id=id;if(html)n.innerHTML=html;return n;};
  const button=(id,text,fn)=>{const b=node('button',id);b.type='button';b.className='tool';b.textContent=text;b.onclick=fn;return b;};
- const home=node('section','homeMenu','<h1>今天想練習什麼？</h1><p>先選課程，再選喜歡的遊戲。</p><div class="homeMenuGrid"></div><p class="homeLocalNote">排行、收藏與設定儲存在這台裝置。</p>');
+ const home=node('section','homeMenu','<h1>小怪獸學習樂園</h1><div class="homeMenuGrid"></div><p class="homeLocalNote">排行、收藏與設定儲存在這台裝置。</p>');
  el('homeScreen').prepend(home);
  const menu=home.querySelector('.homeMenuGrid');
  menu.append(button('enterCourse','課程練習',openCourse),button('enterShared','共用遊戲',()=>{route='shared';show('games');}),button('enterPark','學習樂園與收藏',()=>ParkCollection.render()),button('enterRank','排行榜',showLeaderboard),button('enterSettings','設定',()=>{settingsReturn='home';show('settings');}));
+
+ // Reuse the six published illustrations on the first screen, without changing routes.
+ const gates=[['enterCourse','課程練習','選課程，再選遊戲',['monster','tower','photo']],['enterShared','共用遊戲','妙語・分貨・批改',['idiom','sorting','proof']]];
+ for(const [id,title,note,arts] of gates){
+  const gate=el(id);gate.classList.add('homeIllustratedGate');gate.setAttribute('aria-label',title);
+  gate.replaceChildren(node('span',null,'<span class="homeGateTitle">'+title+'</span><span class="homeGateNote">'+note+'</span>'));
+  gate.firstChild.className='homeGateCopy';
+  const strip=node('span');strip.className='homeGateArt';strip.setAttribute('aria-hidden','true');
+  for(const art of arts){const img=document.createElement('img');img.src='home-'+art+'-v1.webp';img.alt='';img.width=640;img.height=640;strip.append(img);}gate.append(strip);
+ }
+ const park=el('enterPark');park.setAttribute('aria-label','學習樂園與收藏');
+ park.innerHTML='<img id="homeCompanion" src="companion-v1-3-idle.webp" alt="" width="192" height="192"><span class="homeParkCopy"><strong>夥伴收藏與建設</strong><span id="homeStampCount"></span><span id="homeBuildCount"></span><span class="homeBuildTrack" aria-hidden="true"><span id="homeBuildFill"></span></span></span><span class="homeParkArrow" aria-hidden="true">›</span>';
+ function refreshHomeProgress(){
+  const ledger=ParkLedger.create({getItem:key=>localStorage.getItem(key)}),build=ledger.construction();
+  el('homeStampCount').textContent=build.blocked?'紀錄暫時無法讀取':'學習印章 '+ledger.snapshot().stamps+' 枚';
+  const next=build.stages.find(s=>!s.unlocked);
+  el('homeBuildCount').textContent=build.blocked?'原資料保留，可進入查看':next?next.name+' '+build.rounds+'／'+next.goal+' 局':'三項建設完成・'+build.rounds+' 局';
+  el('homeBuildFill').style.width=(build.blocked?0:next?Math.min(100,build.rounds/next.goal*100):100)+'%';
+  let member=3;try{const raw=localStorage.getItem('sinhua-companion'),n=Number(raw);if(raw!==null&&Number.isInteger(n)&&n>=0&&n<6)member=n;}catch{}
+  const src='companion-v1-'+member+'-idle.webp';if(el('homeCompanion').getAttribute('src')!==src)el('homeCompanion').src=src;
+ }
+ el('dialog').addEventListener('close',()=>{if(view==='home')refreshHomeProgress();});
+ window.addEventListener('storage',event=>{if(view==='home'&&[null,ParkLedger.KEY,'sinhua-companion'].includes(event.key))refreshHomeProgress();});
  // Reuse the optional semester module's selector; keep one ID and its change handler.
  const semester=el('courseSemester')?.parentElement||node('div','semesterField','<label for="courseSemester">學期</label><select id="courseSemester"><option value="1">上學期</option><option value="2">下學期・準備中</option></select>');
  semester.id='semesterField';semester.className='courseField';
@@ -42,6 +65,7 @@ window.HomeFlow=(()=>{
  cards.forEach(card=>card.onclick=()=>pick(card.dataset.adventure));
  function refresh(){if(busy)return;busy=true;
   const homeVisible=view==='home', setup=['course','launch'].includes(view);
+  if(homeVisible)refreshHomeProgress();
   home.hidden=!homeVisible;settings.hidden=view!=='settings';el('adventureHub').hidden=view!=='games';el('setupScreen').hidden=!setup;
   document.querySelector('.setupProgress').hidden=homeVisible||view==='settings';el('gameStep').textContent='1 選課程／範圍';el('setupStep').textContent='2 選相容遊戲';
   el('gameStep').setAttribute('aria-current',view==='course'?'step':'false');el('setupStep').setAttribute('aria-current',view==='games'?'step':'false');
