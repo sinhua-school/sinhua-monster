@@ -25,6 +25,35 @@ const MathVisual=(()=>{
   add('combine',i+11,{text:'挖掉扇形後，剩下的面積怎麼算？',prompt:'求有色部分；空白處已挖掉。',geometry:{kind:'cutout',rotation},value:'正方形－扇形',wrong:['正方形＋扇形','只有扇形'],explanation:'有色部分原本在正方形裡。把挖掉的四分之一圓面積扣除，才是剩下的面積；不把空白區算進去。'});
   add('combine',i+16,{text:'挖掉扇形後，周長算哪些邊？',prompt:'A 是凹進去的弧；B、C 是保留的直邊。',geometry:{kind:'cutout',rotation,edges:true},value:'A＋B＋C',wrong:['只有 B＋C','正方形四邊'],explanation:'剩餘圖形的邊界包含凹弧 A 和兩條直邊 B、C。原正方形的另外兩邊已被挖掉；凹進去的弧仍是外圍邊界。'});
  }
+ // Twenty distinct composite tasks; every outline is a true circular-arc SVG path in cm.
+ // A dashed construction line is never part of the filled region's perimeter.
+ const circle=(x,y,r)=>`M${x+r} ${y} A${r} ${r} 0 0 1 ${x-r} ${y} A${r} ${r} 0 0 1 ${x+r} ${y} Z`;
+ const rect=(w,h)=>`M0 0 H${w} V${h} H0 Z`;
+ const composite=(n,description,bounds,contours,guides,metric,prompt,answer,wrong,explanation,labels=[])=>{
+  const unit=metric==='area'?'平方公分':'公分';
+  add('combine',n,{text:metric==='area'?'有色部分面積是多少？':'有色圖形的周長是多少？',prompt:prompt+'（π＝3.14）',geometry:{kind:'composite',description,bounds,contours,guides,labels,metric},value:String(answer),wrong:wrong.map(String),unit,explanation,concept:description,difficulty:n<=26?'標準':'進階'});
+ };
+ composite(21,'正方形外接四分之一圓', [0,0,16,8],['M0 0 H8 A8 8 0 0 1 16 8 H0 Z'],['M8 0 V8'], 'area','正方形邊長8，90°扇形半徑8。',114.24,[64,50.24],'正方形8×8＝64；四分之一圓8×8×3.14÷4＝50.24。合起來是114.24平方公分。',[[4,8.65,'8'],[12,8.65,'8']]);
+ composite(22,'長方形外接半圓的外圍', [0,0,13,6],['M0 0 H10 A3 3 0 0 1 10 6 H0 Z'],['M10 0 V6'],'perimeter','長方形長10、寬6，半圓直徑6。',35.42,[41.42,29.42],'外圍有兩條10公分、一條6公分和半圓弧3×3.14；接縫不算。周長＝20＋6＋9.42＝35.42公分。',[[5,6.65,'10'],[-0.75,3,'6']]);
+ composite(23,'兩個半圓與長方形拼成膠囊形',[-2,0,14,4],['M0 0 H10 A2 2 0 0 1 10 4 H0 A2 2 0 0 1 0 0 Z'],['M0 0 V4','M10 0 V4'],'area','長方形長10、寬4，兩端各接半圓。',52.56,[46.28,65.12],'兩端半圓合成一個半徑2的圓，面積12.56；長方形面積40。合計52.56平方公分。',[[5,4.6,'10'],[0.8,2,'4']]);
+ composite(24,'正方形相鄰兩邊各接半圓',[0,-3,9,9],['M0 0 A3 3 0 0 1 6 0 A3 3 0 0 1 6 6 H0 Z'],['M0 0 H6 V6'],'perimeter','正方形邊長6，兩個半圓直徑皆為6。',30.84,[42.84,21.42],'兩個半圓弧合成一圈，長6×3.14＝18.84；另兩條外邊各6。周長＝18.84＋12＝30.84公分。',[[3,6.65,'6']]);
+ composite(25,'正方形挖掉內切圓',[0,0,8,8],[rect(8,8),circle(4,4,4)],['M4 4 H8'],'area','正方形邊長8，中央圓直徑8。',13.76,[50.24,64],'圓半徑4，面積50.24；正方形面積64。陰影＝64－50.24＝13.76平方公分。',[[4,8.65,'8']]);
+ composite(26,'長方形邊上挖半圓的凹弧',[0,0,8,6],['M0 0 A4 4 0 0 0 8 0 V6 H0 Z'],['M0 0 H8'],'perimeter','長方形長8、寬6，挖去直徑8的半圓。',32.56,[28,40.56],'原上邊不再是邊界，改算凹弧4×3.14＝12.56；其餘8＋6＋6＝20。周長32.56公分。',[[4,6.6,'8'],[-0.7,3,'6']]);
+ composite(27,'同心圓環的面積',[0,0,12,12],[circle(6,6,6),circle(6,6,2)],['M6 6 H12','M6 6 V4'],'area','外圓半徑6、內圓半徑2。',100.48,[113.04,50.24],'圓環面積＝（6×6－2×2）×3.14＝32×3.14＝100.48平方公分。');
+ composite(28,'半圓環的內外弧與端點直邊',[0,0,12,6],['M0 6 A6 6 0 0 1 12 6 H9 A3 3 0 0 0 3 6 Z'],['M6 6 V0','M6 6 H9'],'perimeter','外半徑6、內半徑3。',34.26,[28.26,46.26],'兩段半圓弧長（6＋3）×3.14＝28.26；兩端直邊各6－3＝3。合計34.26公分。');
+ composite(29,'四分之一圓環的面積',[0,0,8,8],['M8 0 A8 8 0 0 1 0 8 V4 A4 4 0 0 0 4 0 Z'],['M0 4 V0 H4'],'area','圓心角90°，外半徑8、內半徑4。',37.68,[50.24,12.56],'兩個四分之一圓相減：（8×8－4×4）×3.14÷4＝37.68平方公分。');
+ composite(30,'四分之三圓環的完整邊界',[-4,-4,8,8],['M0 -4 A4 4 0 1 1 -4 0 H-2 A2 2 0 1 0 0 -2 Z'],['M-2 0 H0 V-2'],'perimeter','圓心角270°，外半徑4、內半徑2。',32.26,[28.26,40.26],'內外兩弧合計（4＋2）×2×3.14×3/4＝28.26；兩端各2，周長32.26公分。');
+ composite(31,'對角四分之一圓的重疊葉形',[0,0,8,8],['M8 0 A8 8 0 0 1 0 8 A8 8 0 0 1 8 0 Z'],['M0 8 H0 V0 H8','M8 0 V8 H0'],'area','邊長8的正方形，對角各有半徑8的90°扇形。',36.48,[100.48,50.24],'兩個四分之一圓的面積和是100.48；它們合起來蓋住整個正方形64。重疊處＝100.48－64＝36.48平方公分。',[[4,-0.43,'8'],[-0.65,4,'8']]);
+ const diag8=Math.SQRT1_2*8;
+ composite(32,'同心扇形重疊45度後的聯集', [0,-8,8,8+diag8],[`M0 0 V-8 A8 8 0 0 1 ${diag8} ${diag8} Z`],[`M0 0 L${diag8} ${-diag8}`,'M0 0 H8'],'area','兩個90°扇形半徑8，重疊45°。求合起來的面積。',75.36,[100.48,25.12],'不能把重疊區算兩次。合成圓心角90＋90－45＝135°，面積8×8×3.14×135/360＝75.36平方公分。');
+ composite(33,'大半圓挖去兩個不同直徑的小半圓',[0,0,12,6],['M0 6 A6 6 0 0 1 12 6 A4 4 0 0 0 4 6 A2 2 0 0 0 0 6 Z'],['M0 6 H12'],'area','大半圓直徑12，小半圓直徑4和8。',25.12,[56.52,31.4],'大半圓半徑6，兩小半圓半徑2、4；（36－4－16）×3.14÷2＝25.12平方公分。',[[2,6.65,'4'],[8,6.65,'8']]);
+ composite(34,'大半圓挖去單側小半圓仍保留直徑一段',[0,0,12,6],['M0 6 A6 6 0 0 1 12 6 H4 A2 2 0 0 0 0 6 Z'],['M0 6 H4'],'perimeter','大半圓直徑12，左側挖去直徑4的半圓。',33.12,[25.12,37.12],'外大弧6π、內凹弧2π，以及留下的直邊12－4＝8。周長＝8×3.14＋8＝33.12公分。',[[2,6.65,'4'],[8,6.65,'8']]);
+ composite(35,'四分之一圓的圓心角處挖小正方形',[0,0,10,10],['M4 0 H10 A10 10 0 0 1 0 10 V4 H4 Z'],['M0 4 V0 H4'],'area','90°扇形半徑10，挖去邊長4的正方形。',62.5,[78.5,94.5],'四分之一圓面積10×10×3.14÷4＝78.5，扣掉正方形16，剩62.5平方公分。',[[2,2,'4']]);
+ composite(36,'長方形左右各挖一個半圓',[0,0,12,6],['M0 0 H12 A3 3 0 0 0 12 6 H0 A3 3 0 0 0 0 0 Z'],['M0 0 V6','M12 0 V6'],'perimeter','長方形長12、寬6，兩側各挖直徑6的半圓。',42.84,[36,30.84],'上下直邊長24；兩個凹半圓弧合成半徑3的圓周18.84。合計42.84公分。',[[6,6.65,'12'],[-0.75,3,'6']]);
+ composite(37,'正方形四角各挖四分之一圓',[0,0,6,6],['M3 0 A3 3 0 0 0 6 3 A3 3 0 0 0 3 6 A3 3 0 0 0 0 3 A3 3 0 0 0 3 0 Z'],[rect(6,6)],'area','正方形邊長6，四角各挖半徑3的90°扇形。',7.74,[28.26,27.74],'四個四分之一圓合成一個半徑3的圓，面積28.26。留下36－28.26＝7.74平方公分。',[[3,6.55,'6']]);
+ composite(38,'相鄰四分之一扇形半徑不同的階梯邊界',[0,-6,6,9],['M0 0 V-6 A6 6 0 0 1 6 0 H3 A3 3 0 0 1 0 3 Z'],['M0 0 H3'],'perimeter','兩個90°扇形半徑6和3，共用一段半徑。',26.13,[23.13,32.13],'兩弧合計（6＋3）×3.14÷2＝14.13；三條外直邊6、3、6－3，共12。周長26.13公分。');
+ composite(39,'半圓等積移補',[0,0,6,9],['M0 0 A3 3 0 0 0 6 0 V6 A3 3 0 0 1 0 6 Z'],['M0 0 H6','M0 6 H6'],'area','邊長6的正方形，上方挖去半圓、下方接相同半圓。',36,[21.87,50.13],'挖去的半圓和接上的半圓面積相等，互相抵消；總面積仍是6×6＝36平方公分。',[[3,6.6,'6']]);
+ composite(40,'長方形有兩個不等大的圓孔', [0,0,10,6],[rect(10,6),circle(3,3,2),circle(8,3,1)],['M3 3 H5','M8 3 H9'],'perimeter','長10、寬6，圓孔半徑2和1。外圍與孔邊都要算。',50.84,[32,44.56],'外框周長（10＋6）×2＝32；兩個圓孔周長（2＋1）×2×3.14＝18.84。總邊界50.84公分。',[[5,6.65,'10'],[-0.75,3,'6']]);
  pools['g6visual-all']=Object.entries(pools).filter(([k])=>!['g6visual-all','g6visual-proof'].includes(k)).flatMap(([,v])=>v);
  const proofSources=[...pools['g6visual-length'].slice(0,4),...pools['g6visual-area'].slice(0,4),...pools['g6visual-combine'].slice(0,4)];
  proofSources.forEach((source,i)=>{
@@ -40,13 +69,24 @@ const MathVisual=(()=>{
  const ns='http://www.w3.org/2000/svg';
  function diagram(g,reveal=false){
   const svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 420 280');svg.setAttribute('role','img');svg.classList.add('mathDiagram');svg.setAttribute('preserveAspectRatio','xMidYMid meet');
-  const desc=g.kind==='joined'?'兩個四分之一圓合成半圓，D 是內部接縫':g.kind==='cutout'?'正方形挖掉角落四分之一圓，剩下有色區域':`${g.theta} 度扇形`;
+  const desc=g.kind==='composite'?g.description:g.kind==='joined'?'兩個四分之一圓合成半圓，D 是內部接縫':g.kind==='cutout'?'正方形挖掉角落四分之一圓，剩下有色區域':`${g.theta} 度扇形`;
   svg.setAttribute('aria-label',desc+(g.edges?'；A 為弧，B、C 為兩條外圍直邊':'')+(g.radius?`；半徑${g.radius}公分`:''));
   const el=(tag,attrs,parent=svg)=>{const n=document.createElementNS(ns,tag);for(const[k,v]of Object.entries(attrs))n.setAttribute(k,String(v));parent.append(n);return n;};
   const text=(str,x,y,attrs={})=>{const t=el('text',{x,y,'text-anchor':'middle','dominant-baseline':'middle','font-size':21,fill:'#173f45',...attrs});t.textContent=str;return t;};
   const label=(str,x,y)=>{el('circle',{cx:x,cy:y,r:15,fill:'#fff',stroke:'#295f66','stroke-width':1.5});text(str,x,y,{'font-weight':700});};
   const edge={fill:'none',stroke:reveal?'#ba4c24':'#246673','stroke-width':reveal?5:3,'stroke-linecap':'round'};
-  if(g.kind==='sector'){
+  if(g.kind==='composite'){
+   // Scale all outlines and guides together; label text remains upright and legible.
+   svg.classList.add('compositeDiagram');
+   svg.setAttribute('viewBox','0 0 320 220');
+   const [x,y,w,h]=g.bounds,scale=Math.min(244/w,164/h),tx=160-(x+w/2)*scale,ty=108-(y+h/2)*scale;
+   const grp=el('g',{transform:`translate(${tx} ${ty}) scale(${scale})`});
+   const boundary={...edge,'vector-effect':'non-scaling-stroke','stroke-width':reveal?4:2.4,'stroke-linejoin':'round'};
+   el('path',{d:g.contours.join(' '),...boundary,fill:'#a8ddd1','fill-rule':'evenodd'},grp);
+   // Keep the boundary dark and construction marks lighter/dashed, even during review.
+   for(const d of g.guides)el('path',{d,fill:'none',stroke:'#72828b','stroke-width':1.4,'stroke-dasharray':'5 4','vector-effect':'non-scaling-stroke'},grp);
+   for(const [lx,ly,labelText] of g.labels)text(labelText,tx+lx*scale,ty+ly*scale,{'font-size':19,'font-weight':700,stroke:'#fff','stroke-width':3,'paint-order':'stroke','stroke-linejoin':'round'});
+  }else if(g.kind==='sector'){
    const cx=210,cy=140,r=94,start=g.rotation??-90,end=start+g.theta;
    const pt=a=>[cx+r*Math.cos(a*Math.PI/180),cy+r*Math.sin(a*Math.PI/180)];
    const p=pt(start),q=pt(end),mid=pt(start+g.theta/2),arc=`M${p} A${r} ${r} 0 ${g.theta>180?1:0} 1 ${q}`;
