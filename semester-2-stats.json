@@ -8,7 +8,7 @@
   "draftQuestions": 80,
   "contentReviewedQuestions": 80,
   "acceptedQuestions": 80,
-  "deployedQuestions": 0,
+  "deployedQuestions": 80,
   "draftGap": 0,
   "acceptanceGap": 0,
   "templateLabels": 63,
@@ -75,13 +75,15 @@
     "pendingTerminologyIds": [],
     "productionIsolation": "上學期預設與兩學期題庫、排行榜隔離；僅開放已核對的一下康軒第1單元",
     "semanticReview": "精確題幹／圖形資料去重；12/17逐題複核，替換053與010、068與022重複任務；合理變式按模板另列，跨單元語意去重待續",
-    "ui": "正式候選index整合報告與SHA256核對；直向及橫向手機下一題實際點擊；正式站部署仍未完成",
+    "ui": "五尺寸候選驗收、正式Pages工作流程與11個檔案SHA256相符，正式站實際答對／暫停／下一題／返回通過；非實機",
     "edition": "康軒115年度特刊與官方一下影音目錄核對；正式課本細節若異動仍需續核"
   },
   "previewValidatedQuestions": 80,
   "integrationValidatedQuestions": 80,
-  "productionIntegration": "release_candidate_index_validated_not_deployed",
-  "deploymentStatus": "not_deployed",
+  "productionIntegration": "deployed_verified",
+  "deploymentStatus": "verified_on_github_pages",
+  "deploymentCommit": "7edd9c1bcd1631536b788a7ebbf79c48f50a1d15",
+  "deploymentRunId": 49963005420,
   "units": [
     {
       "id": "s115-s2-g1-k-math-u01",
@@ -97,9 +99,9 @@
       ],
       "target": 80,
       "available": 80,
-      "deployed": 0,
+      "deployed": 80,
       "gap": 0,
-      "status": "release_candidate_index_validated_not_deployed"
+      "status": "deployed_verified"
     },
     {
       "id": "s115-s2-g1-k-math-u02",

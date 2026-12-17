@@ -1,0 +1,70 @@
+{
+  "commit": "7edd9c1bcd1631536b788a7ebbf79c48f50a1d15",
+  "files": [
+    {
+      "file": "index.html",
+      "sha256": "ebb7383596345c7c7cc7fdb38e06da3b8f0d9b0cbffda443f2b2398ec72bff65"
+    },
+    {
+      "file": "semester-2-data.js",
+      "sha256": "241c899ae3fb42072c1883823b0d9f6b744bf0bfff19405d3cfdae6f99a15484"
+    },
+    {
+      "file": "game.js",
+      "sha256": "cae33a2a98721834391fb0a89df6591038019cd223bd64daa0ac0fa5182a16a4"
+    },
+    {
+      "file": "home-flow.js",
+      "sha256": "b9410dce4201d24426afcce422d53e9f755d97d70833e67f14c076f644bd5a71"
+    },
+    {
+      "file": "course-picker.js",
+      "sha256": "27c778489e9a5629da82f7fb44b9eefd1f93e8928562a5b1314d0e4d496e96f4"
+    },
+    {
+      "file": "ranges.js",
+      "sha256": "511c024819ace9432b7b8cc0bc307818a126cfad071244a77cae2f53149c4e5f"
+    },
+    {
+      "file": "park-relay.js",
+      "sha256": "6e0bdb7192e24ed41e6e2a24a7b0e36f51d2a4d61ed6b26ef8c8b95db1a2f27c"
+    },
+    {
+      "file": "semester-2-runtime.js",
+      "sha256": "498520edf64f08639b34b733fe8342162a13748b54aca6ca5ed569e2109cecfa"
+    },
+    {
+      "file": "semester-2-runtime.css",
+      "sha256": "7b4b8a2c0e20ad7906814da233fffd673e061a93e9324271089bdecdebdf3d98"
+    },
+    {
+      "file": "semester-2-g1-k-math-u01.json",
+      "sha256": "b6287813bd86bd41af970c7f3772fc60aa6edc0b73e465470478307eadfb7f8a"
+    },
+    {
+      "file": "semester-2-figures.js",
+      "sha256": "16d7a262e91b1382e44240e5b6684312526196bb1d68c87739c07d2534315351"
+    }
+  ],
+  "checkedAt": "2026-12-17",
+  "status": "verified",
+  "runId": 49963005420,
+  "runConclusion": "success",
+  "url": "https://sinhua-school.github.io/sinhua-monster/",
+  "unitId": "s115-s2-g1-k-math-u01",
+  "deployedQuestions": 80,
+  "officialInteraction": {
+    "defaultUpper": true,
+    "availableSemester2Unit": "一下康軒數學第1單元 50以內的數",
+    "availableModes": [
+      "怪獸挑戰",
+      "堆積木",
+      "神祕照片"
+    ],
+    "firstCorrect": true,
+    "readingPause": "13.3 秒 → 13.3 秒",
+    "nextQuestion": true,
+    "returnHomeWithoutSettlement": true,
+    "environment": "Cloud browser; not physical device"
+  }
+}

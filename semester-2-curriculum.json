@@ -500,20 +500,23 @@
         "knsh-1down-math-video",
         "school-114-k-math-1down"
       ],
-      "status": "release_candidate_validated_not_deployed",
+      "status": "deployed_verified",
       "target": 80,
       "existing": 0,
       "addedDraft": 80,
       "approvedShared": 0,
       "accepted": 80,
       "gap": 0,
-      "release": "not_deployed",
+      "release": "verified_on_github_pages",
       "draftGap": 0,
       "contentReviewed": 80,
       "previewValidated": 80,
       "sourceNote": "115年度特刊已核五個子節；114同版學校計畫核用語與教學重點；僅開放本單元已核定共同考點，115下印刷教材若異動再修正。",
-      "deployed": 0,
-      "integrationValidated": 80
+      "deployed": 80,
+      "integrationValidated": 80,
+      "deploymentCommit": "7edd9c1bcd1631536b788a7ebbf79c48f50a1d15",
+      "deploymentRunId": 49963005420,
+      "deploymentCheckedAt": "2026-12-17"
     },
     {
       "id": "s115-s2-g1-k-math-u02",

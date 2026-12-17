@@ -53,7 +53,12 @@ stats.acceptedQuestions=stats.previewValidatedQuestions===80&&stats.integrationV
 stats.acceptanceGap=Math.max(0,80-stats.acceptedQuestions);
 stats.checks.ui='正式候選index整合報告與SHA256核對；直向及橫向手機下一題實際點擊；正式站部署仍未完成';
 stats.checks.productionIsolation='上學期預設與兩學期題庫、排行榜隔離；僅開放已核對的一下康軒第1單元';
-stats.deploymentStatus='not_deployed';
-stats.units=c.units.map(u=>({id:u.id,grade:u.grade,semester:u.semester,publisher:u.publisher,subject:u.subject,title:u.title,sourceIds:u.sourceIds||[],target:80,available:u.id===b.unit.id?stats.acceptedQuestions:0,deployed:0,gap:u.id===b.unit.id?stats.acceptanceGap:80,status:u.id===b.unit.id?stats.productionIntegration:u.status}));
+const deployFile='semester-2-deployment.json';
+const deploy=fs.existsSync(deployFile)?JSON.parse(fs.readFileSync(deployFile,'utf8')):null;
+const liveMatches=deploy?.status==='verified'&&deploy.unitId===b.unit.id&&deploy.deployedQuestions===80&&deploy.files.length===11&&deploy.files.every(({file,sha256})=>hash(file)===sha256);
+stats.deployedQuestions=liveMatches?80:0;
+stats.deploymentStatus=liveMatches?'verified_on_github_pages':'not_deployed_or_current_files_changed';
+if(liveMatches){stats.deploymentCommit=deploy.commit;stats.deploymentRunId=deploy.runId;stats.productionIntegration='deployed_verified';stats.checks.ui='五尺寸候選驗收、正式Pages工作流程與11個檔案SHA256相符，正式站實際答對／暫停／下一題／返回通過；非實機';}
+stats.units=c.units.map(u=>({id:u.id,grade:u.grade,semester:u.semester,publisher:u.publisher,subject:u.subject,title:u.title,sourceIds:u.sourceIds||[],target:80,available:u.id===b.unit.id?stats.acceptedQuestions:0,deployed:u.id===b.unit.id?stats.deployedQuestions:0,gap:u.id===b.unit.id?stats.acceptanceGap:80,status:u.id===b.unit.id?stats.productionIntegration:u.status}));
 fs.writeFileSync('semester-2-stats.json',JSON.stringify(stats,null,2)+'\n');
-console.log(JSON.stringify({draft:80,preview:stats.previewValidatedQuestions,accepted:stats.acceptedQuestions,production:0}));
+console.log(JSON.stringify({draft:80,preview:stats.previewValidatedQuestions,accepted:stats.acceptedQuestions,production:stats.deployedQuestions}));
