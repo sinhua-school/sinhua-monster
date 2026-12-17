@@ -5,18 +5,18 @@
   "targetPerUnit": 80,
   "candidateMappings": 40,
   "outlineUnits": 19,
-  "draftQuestions": 80,
-  "contentReviewedQuestions": 80,
+  "draftQuestions": 128,
+  "contentReviewedQuestions": 128,
   "acceptedQuestions": 80,
   "deployedQuestions": 80,
-  "draftGap": 0,
-  "acceptanceGap": 0,
-  "templateLabels": 63,
-  "coreDomains": 5,
+  "draftGap": 1392,
+  "acceptanceGap": 1440,
+  "templateLabels": 111,
+  "coreDomains": 8,
   "difficulty": {
-    "基礎": 31,
-    "標準": 40,
-    "進階": 9
+    "基礎": 47,
+    "標準": 65,
+    "進階": 16
   },
   "types": {
     "順數": 3,
@@ -41,7 +41,7 @@
     "數量不變": 1,
     "完整十": 1,
     "數字讀寫": 1,
-    "錯誤辨識": 2,
+    "錯誤辨識": 8,
     "數線": 1,
     "十格圖數量": 2,
     "成雙數數": 1,
@@ -62,7 +62,21 @@
     "序數間隔": 1,
     "兩數比較": 3,
     "條件選數": 2,
-    "三數比較": 2
+    "三數比較": 2,
+    "心算": 5,
+    "情境": 4,
+    "算式選擇": 1,
+    "圖形判讀": 5,
+    "合十策略": 4,
+    "算式判斷": 3,
+    "算式填空": 4,
+    "條件判斷": 1,
+    "概念": 2,
+    "心算策略": 3,
+    "規律": 5,
+    "觀念": 2,
+    "算式比較": 2,
+    "條件選擇": 1
   },
   "checks": {
     "uniqueIds": true,
@@ -71,17 +85,18 @@
     "zhuyinNonempty": true,
     "sourceReferences": true,
     "svgSpec": true,
-    "diagramCount": 16,
+    "diagramCount": 21,
     "pendingTerminologyIds": [],
     "productionIsolation": "上學期預設與兩學期題庫、排行榜隔離；僅開放已核對的一下康軒第1單元",
-    "semanticReview": "精確題幹／圖形資料去重；12/17逐題複核，替換053與010、068與022重複任務；合理變式按模板另列，跨單元語意去重待續",
-    "ui": "五尺寸候選驗收、正式Pages工作流程與11個檔案SHA256相符，正式站實際答對／暫停／下一題／返回通過；非實機",
-    "edition": "康軒115年度特刊與官方一下影音目錄核對；正式課本細節若異動仍需續核"
+    "semanticReview": "U01 prior reviewed exact task dedup; U02 exact question and art signature dedup against U01, independent answer and task review; entire bank semantic review still pending",
+    "ui": "U01 prior formal release verified; U02 240 independent preview interactions in five simulated sizes, not production game integration",
+    "edition": "康軒115年度特刊與官方一下影音目錄核對；正式課本細節若異動仍需續核",
+    "statisticsScope": "19 verified directory units; 38 other candidate mappings pending, unknown lesson counts excluded"
   },
-  "previewValidatedQuestions": 80,
+  "previewValidatedQuestions": 128,
   "integrationValidatedQuestions": 80,
-  "productionIntegration": "deployed_verified",
-  "deploymentStatus": "verified_on_github_pages",
+  "productionIntegration": "u01_deployed_verified_u02_partial_preview_only",
+  "deploymentStatus": "u01_verified_on_github_pages_u02_not_deployed",
   "deploymentCommit": "7edd9c1bcd1631536b788a7ebbf79c48f50a1d15",
   "deploymentRunId": 49963005420,
   "units": [
@@ -101,7 +116,10 @@
       "available": 80,
       "deployed": 80,
       "gap": 0,
-      "status": "deployed_verified"
+      "status": "deployed_verified",
+      "draftGap": 0,
+      "contentReviewed": 80,
+      "previewValidated": 80
     },
     {
       "id": "s115-s2-g1-k-math-u02",
@@ -112,13 +130,57 @@
       "title": "18以內的加法",
       "sourceIds": [
         "knsh-115-math-low",
-        "school-114-k-math-1down"
+        "school-114-k-math-1down",
+        "school-djps-k-math-1down",
+        "junyi-k-m1b-c02"
       ],
       "target": 80,
       "available": 0,
       "deployed": 0,
       "gap": 80,
-      "status": "outline_and_same_edition_activity_verified_pending_questions"
+      "status": "partial_preview_validated_pending_completion_integration",
+      "contentReviewed": 48,
+      "addedDraft": 48,
+      "approvedShared": 0,
+      "previewValidated": 48,
+      "draftGap": 32,
+      "subsectionCounts": {
+        "基本加法": 24,
+        "交換加數": 9,
+        "加法算式的規律": 15
+      },
+      "difficulty": {
+        "基礎": 16,
+        "標準": 25,
+        "進階": 7
+      },
+      "types": {
+        "心算": 5,
+        "情境": 4,
+        "算式選擇": 1,
+        "圖形判讀": 5,
+        "合十策略": 4,
+        "算式判斷": 3,
+        "錯誤辨識": 6,
+        "算式填空": 4,
+        "條件判斷": 1,
+        "概念": 2,
+        "心算策略": 3,
+        "規律": 5,
+        "觀念": 2,
+        "算式比較": 2,
+        "條件選擇": 1
+      },
+      "templateLabels": 48,
+      "coreDomains": 3,
+      "checks": {
+        "idAndUnit": "pass",
+        "independentAnswersAndUniqueOptions": "pass",
+        "zhuyinTokenAlignmentAndNonempty": "pass",
+        "sourceReferences": "pass",
+        "diagramSpecAndNumberRange": "pass",
+        "semanticReview": "manual task review, distinct practice items not 48 separate objectives; cross-bank semantic review incomplete"
+      }
     },
     {
       "id": "s115-s2-g1-k-math-u03",
@@ -134,7 +196,10 @@
       "available": 0,
       "deployed": 0,
       "gap": 80,
-      "status": "outline_verified_release_pending"
+      "status": "outline_verified_release_pending",
+      "draftGap": 80,
+      "contentReviewed": 0,
+      "previewValidated": 0
     },
     {
       "id": "s115-s2-g1-k-math-u04",
@@ -150,7 +215,10 @@
       "available": 0,
       "deployed": 0,
       "gap": 80,
-      "status": "outline_verified_release_pending"
+      "status": "outline_verified_release_pending",
+      "draftGap": 80,
+      "contentReviewed": 0,
+      "previewValidated": 0
     },
     {
       "id": "s115-s2-g1-k-math-u05",
@@ -166,7 +234,10 @@
       "available": 0,
       "deployed": 0,
       "gap": 80,
-      "status": "outline_verified_release_pending"
+      "status": "outline_verified_release_pending",
+      "draftGap": 80,
+      "contentReviewed": 0,
+      "previewValidated": 0
     },
     {
       "id": "s115-s2-g1-k-math-u06",
@@ -182,7 +253,10 @@
       "available": 0,
       "deployed": 0,
       "gap": 80,
-      "status": "outline_verified_release_pending"
+      "status": "outline_verified_release_pending",
+      "draftGap": 80,
+      "contentReviewed": 0,
+      "previewValidated": 0
     },
     {
       "id": "s115-s2-g1-k-math-u07",
@@ -198,7 +272,10 @@
       "available": 0,
       "deployed": 0,
       "gap": 80,
-      "status": "outline_verified_release_pending"
+      "status": "outline_verified_release_pending",
+      "draftGap": 80,
+      "contentReviewed": 0,
+      "previewValidated": 0
     },
     {
       "id": "s115-s2-g1-k-math-u08",
@@ -214,7 +291,10 @@
       "available": 0,
       "deployed": 0,
       "gap": 80,
-      "status": "outline_verified_release_pending"
+      "status": "outline_verified_release_pending",
+      "draftGap": 80,
+      "contentReviewed": 0,
+      "previewValidated": 0
     },
     {
       "id": "s115-s2-g1-k-math-u09",
@@ -230,7 +310,10 @@
       "available": 0,
       "deployed": 0,
       "gap": 80,
-      "status": "outline_verified_release_pending"
+      "status": "outline_verified_release_pending",
+      "draftGap": 80,
+      "contentReviewed": 0,
+      "previewValidated": 0
     },
     {
       "id": "s115-s2-g2-k-math-u01",
@@ -246,7 +329,10 @@
       "available": 0,
       "deployed": 0,
       "gap": 80,
-      "status": "outline_verified_release_pending"
+      "status": "outline_verified_release_pending",
+      "draftGap": 80,
+      "contentReviewed": 0,
+      "previewValidated": 0
     },
     {
       "id": "s115-s2-g2-k-math-u02",
@@ -262,7 +348,10 @@
       "available": 0,
       "deployed": 0,
       "gap": 80,
-      "status": "outline_verified_release_pending"
+      "status": "outline_verified_release_pending",
+      "draftGap": 80,
+      "contentReviewed": 0,
+      "previewValidated": 0
     },
     {
       "id": "s115-s2-g2-k-math-u03",
@@ -278,7 +367,10 @@
       "available": 0,
       "deployed": 0,
       "gap": 80,
-      "status": "outline_verified_release_pending"
+      "status": "outline_verified_release_pending",
+      "draftGap": 80,
+      "contentReviewed": 0,
+      "previewValidated": 0
     },
     {
       "id": "s115-s2-g2-k-math-u04",
@@ -294,7 +386,10 @@
       "available": 0,
       "deployed": 0,
       "gap": 80,
-      "status": "outline_verified_release_pending"
+      "status": "outline_verified_release_pending",
+      "draftGap": 80,
+      "contentReviewed": 0,
+      "previewValidated": 0
     },
     {
       "id": "s115-s2-g2-k-math-u05",
@@ -310,7 +405,10 @@
       "available": 0,
       "deployed": 0,
       "gap": 80,
-      "status": "outline_verified_release_pending"
+      "status": "outline_verified_release_pending",
+      "draftGap": 80,
+      "contentReviewed": 0,
+      "previewValidated": 0
     },
     {
       "id": "s115-s2-g2-k-math-u06",
@@ -326,7 +424,10 @@
       "available": 0,
       "deployed": 0,
       "gap": 80,
-      "status": "outline_verified_release_pending"
+      "status": "outline_verified_release_pending",
+      "draftGap": 80,
+      "contentReviewed": 0,
+      "previewValidated": 0
     },
     {
       "id": "s115-s2-g2-k-math-u07",
@@ -342,7 +443,10 @@
       "available": 0,
       "deployed": 0,
       "gap": 80,
-      "status": "outline_verified_release_pending"
+      "status": "outline_verified_release_pending",
+      "draftGap": 80,
+      "contentReviewed": 0,
+      "previewValidated": 0
     },
     {
       "id": "s115-s2-g2-k-math-u08",
@@ -358,7 +462,10 @@
       "available": 0,
       "deployed": 0,
       "gap": 80,
-      "status": "outline_verified_release_pending"
+      "status": "outline_verified_release_pending",
+      "draftGap": 80,
+      "contentReviewed": 0,
+      "previewValidated": 0
     },
     {
       "id": "s115-s2-g2-k-math-u09",
@@ -374,7 +481,10 @@
       "available": 0,
       "deployed": 0,
       "gap": 80,
-      "status": "outline_verified_release_pending"
+      "status": "outline_verified_release_pending",
+      "draftGap": 80,
+      "contentReviewed": 0,
+      "previewValidated": 0
     },
     {
       "id": "s115-s2-g2-k-math-u10",
@@ -390,7 +500,46 @@
       "available": 0,
       "deployed": 0,
       "gap": 80,
-      "status": "outline_verified_release_pending"
+      "status": "outline_verified_release_pending",
+      "draftGap": 80,
+      "contentReviewed": 0,
+      "previewValidated": 0
     }
-  ]
+  ],
+  "knownOutlineTarget": 1520,
+  "coverageTotals": {
+    "candidateMappings": 40,
+    "outlineVerifiedMappings": 2,
+    "pendingMappings": 38,
+    "knownOutlineUnits": 19,
+    "draftTargetMetUnits": 1,
+    "acceptedTargetMetUnits": 1,
+    "deployedTargetMetUnits": 1,
+    "knownOutlineTarget": 1520,
+    "draftQuestions": 128,
+    "draftGap": 1392,
+    "acceptedQuestions": 80,
+    "acceptedGap": 1440,
+    "deployedQuestions": 80,
+    "deployedGap": 1440,
+    "unknownUnits": "38 mappings pending; not included in denominator"
+  },
+  "latestMainAudit": {
+    "commit": "c87c7d4fd6df0cee2eee7dcb0ca595c38efc63a4",
+    "officialFilesHashMatched": [
+      "index.html",
+      "semester-2-data.js",
+      "semester-2-g1-k-math-u01.json"
+    ],
+    "note": "U01 prior release evidence remains valid for its data; subsequent shared files changed. This batch does not claim full production regression after other tasks."
+  },
+  "focusUnit": {
+    "id": "s115-s2-g1-k-math-u02",
+    "draft": 48,
+    "previewValidated": 48,
+    "accepted": 0,
+    "deployed": 0,
+    "draftGap": 32,
+    "acceptanceGap": 80
+  }
 }

@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-17",
+  "unitId": "s115-s2-g1-k-math-u02",
+  "dataSha256": "8fae4d6dac3ae221ab00fb6869b30a3299fe8274c245ef64b9f9a2f760a57f99",
+  "questionCount": 48,
+  "exactDuplicates": 0,
+  "sharedApproved": 0,
+  "subsections": {
+    "基本加法": 24,
+    "交換加數": 9,
+    "加法算式的規律": 15
+  },
+  "difficulty": {
+    "基礎": 16,
+    "標準": 25,
+    "進階": 7
+  },
+  "types": {
+    "心算": 5,
+    "情境": 4,
+    "算式選擇": 1,
+    "圖形判讀": 5,
+    "合十策略": 4,
+    "算式判斷": 3,
+    "錯誤辨識": 6,
+    "算式填空": 4,
+    "條件判斷": 1,
+    "概念": 2,
+    "心算策略": 3,
+    "規律": 5,
+    "觀念": 2,
+    "算式比較": 2,
+    "條件選擇": 1
+  },
+  "templateLabels": 48,
+  "coreDomains": 3,
+  "diagramCount": 5,
+  "checks": {
+    "idAndUnit": "pass",
+    "independentAnswersAndUniqueOptions": "pass",
+    "zhuyinTokenAlignmentAndNonempty": "pass",
+    "sourceReferences": "pass",
+    "diagramSpecAndNumberRange": "pass",
+    "semanticReview": "manual task review, distinct practice items not 48 separate objectives; cross-bank semantic review incomplete"
+  },
+  "status": "pass",
+  "production": "not_integrated_not_deployed"
+}
