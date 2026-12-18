@@ -1,0 +1,139 @@
+{
+  "batch": "art10",
+  "date": "2026-12-18",
+  "baseCommit": "1a3894ca7020ce12615f956bf506074b281f043f",
+  "newLearningItems": 0,
+  "newIllustrations": 10,
+  "items": [
+    {
+      "id": "rebus-v1-91",
+      "value": "鶴立雞群",
+      "file": "rebus-art-091.webp",
+      "sha256": "00bee2eef87c07f95526518200737ac138edf725e7ee0445bb5e29c76cb993d0",
+      "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=19221",
+      "sourceCheckedAt": "2026-12-18",
+      "visualCheck": "一隻白鶴、五隻雞，完整輪廓與高矮對比",
+      "aliases": [],
+      "status": "local-verified-awaiting-deployment",
+      "releaseCommit": null
+    },
+    {
+      "id": "rebus-v1-92",
+      "value": "魚目混珠",
+      "file": "rebus-art-092.webp",
+      "sha256": "cd5714ec84c1b1c2a50f88a4403c35017365d197e5153558185bbd8738668c49",
+      "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=44251",
+      "sourceCheckedAt": "2026-12-18",
+      "visualCheck": "珍珠中一顆魚眼象徵珠，魚的局部示意有因果連結",
+      "aliases": [],
+      "status": "local-verified-awaiting-deployment",
+      "releaseCommit": null
+    },
+    {
+      "id": "rebus-v1-93",
+      "value": "羊入虎口",
+      "file": "rebus-art-093.webp",
+      "sha256": "ba1d6a41bc7317512a8953c6a4033129c92df382defd1b4bc5ccca72923b72fb",
+      "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=42244",
+      "sourceCheckedAt": "2026-12-18",
+      "visualCheck": "羊朝虎嘴形洞口前進；童話道具，無血腥",
+      "aliases": [],
+      "status": "local-verified-awaiting-deployment",
+      "releaseCommit": null
+    },
+    {
+      "id": "rebus-v1-94",
+      "value": "雞飛狗跳",
+      "file": "rebus-art-094.webp",
+      "sha256": "295fb3ca9d2b76d1c5f0ffbf80a7c5c07d69d802cac5fc01a0752405abc3eb1f",
+      "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=21323",
+      "sourceCheckedAt": "2026-12-18",
+      "visualCheck": "雞飛起、狗跳起，主體分離完整",
+      "aliases": [],
+      "status": "local-verified-awaiting-deployment",
+      "releaseCommit": null
+    },
+    {
+      "id": "rebus-v1-95",
+      "value": "人仰馬翻",
+      "file": "rebus-art-095.webp",
+      "sha256": "85a1d06801100ac45a2f401f26a656c40dc52ff5079e7eb697010870ecc81fbb",
+      "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=36182",
+      "sourceCheckedAt": "2026-12-18",
+      "visualCheck": "人偶仰躺、木馬四腳朝上；首稿已重製",
+      "aliases": [],
+      "status": "local-verified-awaiting-deployment",
+      "releaseCommit": null
+    },
+    {
+      "id": "rebus-v1-96",
+      "value": "大材小用",
+      "file": "rebus-art-096.webp",
+      "sha256": "5421f3af72fcd3e761e1567993930c2898b27eefb974946055fba2eec084e25f",
+      "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=7344",
+      "sourceCheckedAt": "2026-12-18",
+      "visualCheck": "大材、小用以精確SVG文字及大小對比",
+      "aliases": [],
+      "status": "local-verified-awaiting-deployment",
+      "releaseCommit": null
+    },
+    {
+      "id": "rebus-v1-97",
+      "value": "小題大作",
+      "file": "rebus-art-097.webp",
+      "sha256": "e4a062376bcc76df67874527d72aa8201d15097b9efafca8eae79feaca7e61c3",
+      "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=26983",
+      "sourceCheckedAt": "2026-12-18",
+      "visualCheck": "小題、大作以精確SVG文字及大小對比",
+      "aliases": [],
+      "status": "local-verified-awaiting-deployment",
+      "releaseCommit": null
+    },
+    {
+      "id": "rebus-v1-98",
+      "value": "大驚小怪",
+      "file": "rebus-art-098.webp",
+      "sha256": "6aa81c283e57b32c51ad83aa6a1943d5044251d660aee4a99f28d97ae0c18d6f",
+      "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=7191",
+      "sourceCheckedAt": "2026-12-18",
+      "visualCheck": "大驚、小怪以精確SVG文字及大小對比",
+      "aliases": [],
+      "status": "local-verified-awaiting-deployment",
+      "releaseCommit": null
+    },
+    {
+      "id": "rebus-v1-99",
+      "value": "東張西望",
+      "file": "rebus-art-099.webp",
+      "sha256": "e1b145dfbc74f0c7831e02717a87f4bb49f5379361db6c7eda45b00adbe05371",
+      "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=9790",
+      "sourceCheckedAt": "2026-12-18",
+      "visualCheck": "左西右東、張望方向明確；文字移到人物兩側，避免壓頭",
+      "aliases": [],
+      "status": "local-verified-awaiting-deployment",
+      "releaseCommit": null
+    },
+    {
+      "id": "rebus-v1-100",
+      "value": "東倒西歪",
+      "file": "rebus-art-100.webp",
+      "sha256": "5a3ea6bd60020997cbcd12908e7318adb474e384d6d0e3988a5281ee07def40f",
+      "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=9763",
+      "sourceCheckedAt": "2026-12-18",
+      "visualCheck": "東倒轉180度、西傾斜18度，精確SVG文字",
+      "aliases": [],
+      "status": "local-verified-awaiting-deployment",
+      "releaseCommit": null
+    }
+  ],
+  "tests": {
+    "content": "passed",
+    "browser": "60 flows / 6 simulated viewports",
+    "settlement": "fixed 5 and timed full settlement / isolated storage"
+  },
+  "deployment": {
+    "status": "pending",
+    "commit": null,
+    "pagesRun": null
+  }
+}

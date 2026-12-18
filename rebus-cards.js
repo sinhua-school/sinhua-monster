@@ -69,6 +69,17 @@ const RebusCards=(()=>{
    if(kind===69)text('≠',160,160,58,ink);
    return svg;
   }
+  // art10: generated artwork with exact, minimal character clues.
+  if(kind>=91&&kind<=100){
+   el('image',{href:'rebus-art-'+String(kind).padStart(3,'0')+'.webp',x:0,y:0,width:320,height:320,preserveAspectRatio:'xMidYMid meet'});
+   const ink={fill:'#173d39','font-weight':700};
+   if(kind===96){text('材',120,164,100,ink);text('用',254,214,26,ink);}
+   if(kind===97){text('題',62,224,24,ink);text('作',212,136,100,ink);}
+   if(kind===98){text('驚',143,104,94,ink);text('怪',272,177,24,ink);}
+   if(kind===99){text('西',91,40,24,ink);text('東',239,40,24,ink);text('望',28,176,28,ink);text('張',306,176,28,ink);}
+   if(kind===100){text('東',83,190,83,{...ink,transform:'rotate(180 83 190)'});text('西',238,190,83,{...ink,transform:'rotate(18 238 190)'});}
+   return svg;
+  }
   // art9: complete generated scenes; only essential exact wordplay is overlaid.
   if(kind>=81&&kind<=90){
    el('image',{href:'rebus-art-'+String(kind).padStart(3,'0')+'.webp',x:0,y:0,width:320,height:320,preserveAspectRatio:'xMidYMid meet'});
