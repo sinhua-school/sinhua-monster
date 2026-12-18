@@ -1,0 +1,44 @@
+{
+  "status": "pass",
+  "checkedAt": "2026-12-18",
+  "environment": "Chromium simulated; not physical device",
+  "sizes": [
+    [
+      390,
+      664
+    ],
+    [
+      844,
+      390
+    ],
+    [
+      768,
+      940
+    ],
+    [
+      1024,
+      650
+    ],
+    [
+      1366,
+      900
+    ]
+  ],
+  "questionChecks": 400,
+  "completeFixedRounds": 15,
+  "hashes": {
+    "index.html": "ce4540b39258ac5424e7d2665f2230056fb6e6241d9f6a17c76bdb9f5ae7426a",
+    "semester-2-data.js": "0979ab0e0ca8d0c10a2f35ef020d8b1fe1e69d6de4311f80357c1544f19301ae",
+    "game.js": "44a45eb11d7b93019669f6bc1dff6506adff3ada51a6645b243b38b317e83940",
+    "home-flow.js": "cdc575f631f6a0d2c74131fd11d1131a0883ba698f75e5e144cd03155aef2f56",
+    "course-picker.js": "748a2f772362e6be33ef1e48c1142606202873954e1c393147d06396f49df765",
+    "ranges.js": "a104b9c5066a1d5575c6089118888283d6f8cc7c88c83efa6307290a5d7f6e34",
+    "park-relay.js": "6e0bdb7192e24ed41e6e2a24a7b0e36f51d2a4d61ed6b26ef8c8b95db1a2f27c",
+    "semester-2-runtime.js": "7cfa36847c3e8b751f71e1daa191e0951252382f9ecf2889fba8f7f04c8ca406",
+    "semester-2-runtime.css": "2f2dacb9f871b8121592d54834b800d6b2043b9fa16e3666af4c6a31a9a1aaf0",
+    "semester-2-g1-k-math-u01.json": "b6287813bd86bd41af970c7f3772fc60aa6edc0b73e465470478307eadfb7f8a",
+    "semester-2-figures.js": "a480bbeef0dc1371c4fef304a4965a71ccc964b0523803c4fca08fd2b1dd01f6"
+  },
+  "releaseCandidateIndex": true,
+  "productionDeployed": false
+}

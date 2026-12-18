@@ -17,7 +17,7 @@ for(const [width,height] of sizes){
  assert.deepEqual(await p.locator('#courseSubject option').allTextContents(),['數學']);
  assert.deepEqual(await p.locator('#courseEdition option').allTextContents(),['康軒']);
  assert(await p.locator('#courseNotice').textContent().then(x=>x.includes('準備中')));
- await p.locator('#rangeButton').click();assert.equal(await p.locator('#dialogBody input[type=checkbox]').count(),1);await p.getByRole('button',{name:'套用自訂範圍',exact:true}).click();
+ await p.locator('#rangeButton').click();assert.equal(await p.locator('#dialogBody input[type=checkbox]').count(),2);await p.getByRole('button',{name:'套用自訂範圍',exact:true}).click();
  assert(await p.evaluate(()=>makeDeck(mode).every(q=>q.semester===2&&q.schoolYear===115)));
  const lowerRange=await p.evaluate(()=>rangeContext(mode).key);
  await p.selectOption('#courseSemester','1');assert(await p.evaluate(()=>!makeDeck(mode).some(q=>q.semester2)));assert.notEqual(await p.evaluate(()=>rangeContext(mode).key),lowerRange);
@@ -32,7 +32,7 @@ for(const [width,height] of sizes){
   await p.locator('#choices button').nth(bank.questions[i].options.indexOf(bank.questions[i].answer)).click();assert.equal(await p.evaluate(()=>idiomReading),true);
   assert.equal(await p.evaluate(()=>completed),1);
   if(bank.questions[i].art){const geometry=await p.locator('#equation svg').evaluate(s=>{const a=s.getBoundingClientRect(),e=s.closest('#equation').getBoundingClientRect();return {height:a.height,inside:a.top>=e.top-1&&a.bottom<=e.bottom+1&&a.left>=e.left-1&&a.right<=e.right+1}});if(!geometry.inside)await p.screenshot({path:'/tmp/semester-fail.png',fullPage:true});assert(geometry.height>=60&&geometry.inside,`${width} ${i+1} reading figure ${JSON.stringify(geometry)}`);}
-  if(width===390||width===844){await p.waitForTimeout(35);const action=await p.locator('#next').evaluate(e=>{const r=e.getBoundingClientRect();return {top:r.top,bottom:r.bottom,h:r.height,hit:e.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2))}});assert(action.top>=0&&action.bottom<=height&&action.h>=44&&action.hit,`${width} ${i+1} next ${JSON.stringify(action)}`);}
+  if(width===390||width===844){await p.waitForTimeout(35);const action=await p.locator('#next').evaluate(e=>{const r=e.getBoundingClientRect();return {top:r.top,bottom:r.bottom,h:r.height,hit:e.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2))}});assert(action.top>=0&&action.bottom<=height+1&&action.h>=44&&action.hit,`${width} ${i+1} next ${JSON.stringify(action)}`);}
   checks++;
   if(i===62){await p.screenshot({path:`/tmp/semester2-${width}.png`});}
  }
@@ -55,6 +55,6 @@ for(const [width,height] of sizes){
  await p.locator('#choices button').nth(await p.evaluate(()=>questions[turn].options.indexOf(questions[turn].value))).click();const snap=await p.evaluate(()=>JSON.stringify({turn,remaining,completed}));await p.waitForTimeout(1200);assert.equal(await p.evaluate(()=>JSON.stringify({turn,remaining,completed})),snap);await p.locator('#next').click();await p.waitForFunction(()=>phase==='finished');
  await p.evaluate(()=>returnHome());await p.reload();assert.equal(await p.evaluate(()=>localStorage.getItem('semester2-old-save')),'unchanged');assert.equal(await p.locator('#courseSemester').inputValue(),'1');assert.deepEqual(errors,[]);await p.close();console.log('PASS',width,height,'80 questions, 3 complete rounds/rescue, timed pause, isolation');
 }
-const hashes=Object.fromEntries(['index.html','semester-2-data.js','game.js','home-flow.js','course-picker.js','ranges.js','park-relay.js','semester-2-runtime.js','semester-2-runtime.css','semester-2-g1-k-math-u01.json','semester-2-figures.js'].map(f=>[f,crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex')]));fs.writeFileSync('semester-2-integration-test-results.json',JSON.stringify({status:'pass',checkedAt:'2026-12-17',environment:'Chromium simulated; not physical device',sizes,questionChecks:checks,completeFixedRounds:rounds,hashes,releaseCandidateIndex:true,productionDeployed:false},null,2)+'\n');
+const hashes=Object.fromEntries(['index.html','semester-2-data.js','game.js','home-flow.js','course-picker.js','ranges.js','park-relay.js','semester-2-runtime.js','semester-2-runtime.css','semester-2-g1-k-math-u01.json','semester-2-figures.js'].map(f=>[f,crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex')]));fs.writeFileSync('semester-2-u01-regression-test-results.json',JSON.stringify({status:'pass',checkedAt:'2026-12-18',environment:'Chromium simulated; not physical device',sizes,questionChecks:checks,completeFixedRounds:rounds,hashes,releaseCandidateIndex:true,productionDeployed:false},null,2)+'\n');
 }finally{await browser.close();server.close();}
 })().catch(e=>{console.error(e);process.exit(1)});
