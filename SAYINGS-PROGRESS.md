@@ -1,27 +1,31 @@
-## 2026-12-18 art10：91～100 生成插畫已整合；待正式部署查核
+## 2026-12-18 art10：91～100 生成插畫已驗收並正式上線
 
 基底 main `1a3894ca7020ce12615f956bf506074b281f043f`。本批新增插畫10張、新增語句0項；原100題答案、難度、逐字注音、意思與例句逐欄比對保留。10張以圖片生成工具獨立製作，必要中文字用SVG疊加。第95題重製明確仰躺的人偶及翻倒木馬；第99題調整文字避免覆蓋頭部。
 
 |ID|語句／圖檔|來源|逐題檢核|發布提交／狀態|
 |---|---|---|---|---|
-|rebus-v1-91|鶴立雞群／rebus-art-091.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=19221)|一隻白鶴、五隻雞，完整輪廓與高矮對比；唯一答案、選項與逐字注音通過|待查核／本機驗收|
-|rebus-v1-92|魚目混珠／rebus-art-092.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=44251)|珍珠中一顆魚眼象徵珠，魚的局部示意有因果連結；唯一答案、選項與逐字注音通過|待查核／本機驗收|
-|rebus-v1-93|羊入虎口／rebus-art-093.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=42244)|羊朝虎嘴形洞口前進；童話道具，無血腥；唯一答案、選項與逐字注音通過|待查核／本機驗收|
-|rebus-v1-94|雞飛狗跳／rebus-art-094.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=21323)|雞飛起、狗跳起，主體分離完整；唯一答案、選項與逐字注音通過|待查核／本機驗收|
-|rebus-v1-95|人仰馬翻／rebus-art-095.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=36182)|人偶仰躺、木馬四腳朝上；首稿已重製；唯一答案、選項與逐字注音通過|待查核／本機驗收|
-|rebus-v1-96|大材小用／rebus-art-096.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=7344)|大材、小用以精確SVG文字及大小對比；唯一答案、選項與逐字注音通過|待查核／本機驗收|
-|rebus-v1-97|小題大作／rebus-art-097.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=26983)|小題、大作以精確SVG文字及大小對比；唯一答案、選項與逐字注音通過|待查核／本機驗收|
-|rebus-v1-98|大驚小怪／rebus-art-098.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=7191)|大驚、小怪以精確SVG文字及大小對比；唯一答案、選項與逐字注音通過|待查核／本機驗收|
-|rebus-v1-99|東張西望／rebus-art-099.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=9790)|左西右東、張望方向明確；文字移到人物兩側，避免壓頭；唯一答案、選項與逐字注音通過|待查核／本機驗收|
-|rebus-v1-100|東倒西歪／rebus-art-100.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=9763)|東倒轉180度、西傾斜18度，精確SVG文字；唯一答案、選項與逐字注音通過|待查核／本機驗收|
+|rebus-v1-91|鶴立雞群／rebus-art-091.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=19221)|一隻白鶴、五隻雞，完整輪廓與高矮對比；唯一答案、選項與逐字注音通過|`c0c0f92`／已上線|
+|rebus-v1-92|魚目混珠／rebus-art-092.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=44251)|珍珠中一顆魚眼象徵珠，魚的局部示意有因果連結；唯一答案、選項與逐字注音通過|`c0c0f92`／已上線|
+|rebus-v1-93|羊入虎口／rebus-art-093.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=42244)|羊朝虎嘴形洞口前進；童話道具，無血腥；唯一答案、選項與逐字注音通過|`c0c0f92`／已上線|
+|rebus-v1-94|雞飛狗跳／rebus-art-094.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=21323)|雞飛起、狗跳起，主體分離完整；唯一答案、選項與逐字注音通過|`c0c0f92`／已上線|
+|rebus-v1-95|人仰馬翻／rebus-art-095.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=36182)|人偶仰躺、木馬四腳朝上；首稿已重製；唯一答案、選項與逐字注音通過|`c0c0f92`／已上線|
+|rebus-v1-96|大材小用／rebus-art-096.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=7344)|大材、小用以精確SVG文字及大小對比；唯一答案、選項與逐字注音通過|`c0c0f92`／已上線|
+|rebus-v1-97|小題大作／rebus-art-097.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=26983)|小題、大作以精確SVG文字及大小對比；唯一答案、選項與逐字注音通過|`c0c0f92`／已上線|
+|rebus-v1-98|大驚小怪／rebus-art-098.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=7191)|大驚、小怪以精確SVG文字及大小對比；唯一答案、選項與逐字注音通過|`c0c0f92`／已上線|
+|rebus-v1-99|東張西望／rebus-art-099.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=9790)|左西右東、張望方向明確；文字移到人物兩側，避免壓頭；唯一答案、選項與逐字注音通過|`c0c0f92`／已上線|
+|rebus-v1-100|東倒西歪／rebus-art-100.webp|[教育部簡編本](https://dict.concised.moe.edu.tw/dictView.jsp?ID=9763)|東倒轉180度、西傾斜18度，精確SVG文字；唯一答案、選項與逐字注音通過|`c0c0f92`／已上線|
 
 來源核對日期2026-12-18。僅登錄有依據的異文，未把「雞犬不寧」等近義詞當作異文。提示及解圖自行撰寫，區分玩具／象徵字謎與成語意義。
 
 驗證：`test-idiom-art10.cjs` 保留100題原欄位、唯一ID／選項／注音／圖檔與來源；`test-sayings.cjs` 保留120個不同項目、四分類與三類平衡；`test-sorting.cjs` 保留現有分貨題庫。`test-idiom-art10-browser.cjs` 六尺寸390×664、844×390、768×940、1024×650、1366×900、1920×1080共60次指定題作答→解說→下一題、限時閱讀停表、完整方形圖與44px選項及返回；`test-idiom-art10-settlement.cjs` 固定5題完整結算、限時解說超過局時長仍停表、恢復後結算、隔離存儲重整保留。測試指定題由測試程式置入，作答／下一題使用實際點擊；屬Chromium瀏覽器模擬，非iPad/iPhone實機，也不是六模式全站驗收。
 
-目前正式已驗收仍為成語90/100、歇後語10/30、俗語／格言10/30，共110/160；本批10張尚待Pages確認，不提前計入正式完成。下一步先發布並查核91～100；成功後原100題圖卡齊備，再擴充歇後語11～20（既有10+10均有圖），其後與俗語／格言交替。原有語句120項，尚缺40則新語句。
+目前生成插畫正式驗收：成語100/100、歇後語10/30、俗語／格言10/30，共120/160（75%）。原100題圖卡齊備；下一批擴充歇後語11～20（既有10+10均有圖），其後與俗語／格言交替。原有語句120項，尚缺40則新語句。
 
 GitHub連接器寫入回覆403，已確認網頁現有登入可用；僅上傳本批差異，發布前同步主線，不force push，不修改其他任務。
+
+發布提交：`c0c0f929182124e2ffb25223cd527477f9c8539a`。GitHub Pages [run 50284382204](https://github.com/sinhua-school/sinhua-monster/actions/runs/50284382204) completed/success。正式站20個本批檔案逐位元組比對一致（含10張WebP、index與程式）。正式操作四分類切換顯示100／10／10／120項；實際自然抽到第98題〈大驚小怪〉，新圖完整、精確驚／怪大小線索可見，答對後顯示新解圖、原意思與例句及教育部來源；閱讀計時維持11.5秒，點下一題後11.8秒繼續。注音開關、返回首頁通過。正式站未完成結算、不新增排行／印章／建設，首頁仍13印章、13／15局；完整結算用隔離本機測試。
+
+發布前同步確認main仍為基底1a3894c，20檔差異上傳後已fetch並逐檔核對遠端提交；此紀錄更新只補部署結果，不另增題。其他任務、題庫、評分及排程均未修改。尚未完成全160項，繼續原排程，不停用。
 
 ---
 

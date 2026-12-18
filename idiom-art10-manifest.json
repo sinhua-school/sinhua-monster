@@ -14,8 +14,8 @@
       "sourceCheckedAt": "2026-12-18",
       "visualCheck": "一隻白鶴、五隻雞，完整輪廓與高矮對比",
       "aliases": [],
-      "status": "local-verified-awaiting-deployment",
-      "releaseCommit": null
+      "status": "verified-live",
+      "releaseCommit": "c0c0f929182124e2ffb25223cd527477f9c8539a"
     },
     {
       "id": "rebus-v1-92",
@@ -26,8 +26,8 @@
       "sourceCheckedAt": "2026-12-18",
       "visualCheck": "珍珠中一顆魚眼象徵珠，魚的局部示意有因果連結",
       "aliases": [],
-      "status": "local-verified-awaiting-deployment",
-      "releaseCommit": null
+      "status": "verified-live",
+      "releaseCommit": "c0c0f929182124e2ffb25223cd527477f9c8539a"
     },
     {
       "id": "rebus-v1-93",
@@ -38,8 +38,8 @@
       "sourceCheckedAt": "2026-12-18",
       "visualCheck": "羊朝虎嘴形洞口前進；童話道具，無血腥",
       "aliases": [],
-      "status": "local-verified-awaiting-deployment",
-      "releaseCommit": null
+      "status": "verified-live",
+      "releaseCommit": "c0c0f929182124e2ffb25223cd527477f9c8539a"
     },
     {
       "id": "rebus-v1-94",
@@ -50,8 +50,8 @@
       "sourceCheckedAt": "2026-12-18",
       "visualCheck": "雞飛起、狗跳起，主體分離完整",
       "aliases": [],
-      "status": "local-verified-awaiting-deployment",
-      "releaseCommit": null
+      "status": "verified-live",
+      "releaseCommit": "c0c0f929182124e2ffb25223cd527477f9c8539a"
     },
     {
       "id": "rebus-v1-95",
@@ -62,8 +62,8 @@
       "sourceCheckedAt": "2026-12-18",
       "visualCheck": "人偶仰躺、木馬四腳朝上；首稿已重製",
       "aliases": [],
-      "status": "local-verified-awaiting-deployment",
-      "releaseCommit": null
+      "status": "verified-live",
+      "releaseCommit": "c0c0f929182124e2ffb25223cd527477f9c8539a"
     },
     {
       "id": "rebus-v1-96",
@@ -74,8 +74,8 @@
       "sourceCheckedAt": "2026-12-18",
       "visualCheck": "大材、小用以精確SVG文字及大小對比",
       "aliases": [],
-      "status": "local-verified-awaiting-deployment",
-      "releaseCommit": null
+      "status": "verified-live",
+      "releaseCommit": "c0c0f929182124e2ffb25223cd527477f9c8539a"
     },
     {
       "id": "rebus-v1-97",
@@ -86,8 +86,8 @@
       "sourceCheckedAt": "2026-12-18",
       "visualCheck": "小題、大作以精確SVG文字及大小對比",
       "aliases": [],
-      "status": "local-verified-awaiting-deployment",
-      "releaseCommit": null
+      "status": "verified-live",
+      "releaseCommit": "c0c0f929182124e2ffb25223cd527477f9c8539a"
     },
     {
       "id": "rebus-v1-98",
@@ -98,8 +98,8 @@
       "sourceCheckedAt": "2026-12-18",
       "visualCheck": "大驚、小怪以精確SVG文字及大小對比",
       "aliases": [],
-      "status": "local-verified-awaiting-deployment",
-      "releaseCommit": null
+      "status": "verified-live",
+      "releaseCommit": "c0c0f929182124e2ffb25223cd527477f9c8539a"
     },
     {
       "id": "rebus-v1-99",
@@ -110,8 +110,8 @@
       "sourceCheckedAt": "2026-12-18",
       "visualCheck": "左西右東、張望方向明確；文字移到人物兩側，避免壓頭",
       "aliases": [],
-      "status": "local-verified-awaiting-deployment",
-      "releaseCommit": null
+      "status": "verified-live",
+      "releaseCommit": "c0c0f929182124e2ffb25223cd527477f9c8539a"
     },
     {
       "id": "rebus-v1-100",
@@ -122,8 +122,8 @@
       "sourceCheckedAt": "2026-12-18",
       "visualCheck": "東倒轉180度、西傾斜18度，精確SVG文字",
       "aliases": [],
-      "status": "local-verified-awaiting-deployment",
-      "releaseCommit": null
+      "status": "verified-live",
+      "releaseCommit": "c0c0f929182124e2ffb25223cd527477f9c8539a"
     }
   ],
   "tests": {
@@ -132,8 +132,18 @@
     "settlement": "fixed 5 and timed full settlement / isolated storage"
   },
   "deployment": {
-    "status": "pending",
-    "commit": null,
-    "pagesRun": null
+    "status": "verified-live",
+    "commit": "c0c0f929182124e2ffb25223cd527477f9c8539a",
+    "pagesRun": 50284382204,
+    "checkedDate": "2026-12-18",
+    "productionFilesMatched": 20,
+    "interaction": "categories, natural draw rebus-v1-98 answer/review/source/pause/next, zhuyin toggle and return; no production settlement"
+  },
+  "publishedIllustratedCounts": {
+    "idiom": 100,
+    "xiehou": 10,
+    "proverbOrMaxim": 10,
+    "total": 120,
+    "target": 160
   }
 }
