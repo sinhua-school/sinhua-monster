@@ -59,7 +59,7 @@ window.HomeFlow=(()=>{
   if(route==='course')courseMode=mode;else applyDefaults();
   world=w;el('world').value=w;
   if(w==='proof')el('proofLevel').value=route==='shared'?'professional':'lesson';
-  if(w==='sorting'){const round=prefs.round||'10';el('sortingPlay').value=round.endsWith('s')?round.slice(0,-1):'practice';el('sortingPace').value=prefs.pace==='slow'?'slow':'normal';}
+  if(w==='sorting'){const round=prefs.round||'10';el('sortingPlay').value=round.endsWith('s')?round.slice(0,-1):round==='20'?'practice20':'practice';el('sortingPace').value=prefs.pace==='slow'?'slow':'normal';}
   newRound(route==='course'?courseMode:mode);show('launch');
  }
  cards.forEach(card=>card.onclick=()=>pick(card.dataset.adventure));

@@ -5,7 +5,7 @@
  function fit(scene){
   const frame=scene.querySelector('.photoArtFrame');if(!frame)return;
   const w=scene.clientWidth,h=scene.clientHeight;
-  frame.style.width=Math.max(1,Math.min(w*.98,(h-8)*4/3,580))+'px';
+  frame.style.width=Math.max(1,Math.min(w*.98,(h-8)*4/3,800))+'px';
   scene.dataset.compact=String(w<400||h<220);
  }
  function draw(scene,animate){

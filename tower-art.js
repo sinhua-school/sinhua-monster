@@ -8,7 +8,7 @@
  for(const a of assets){const img=new Image();img.src=a.dataUrl;}
  const base=drawTower;drawTower=function(scene,animate){
  // Size cells against the actual scene, including compact phone layouts.
- scene.style.setProperty('--tile',Math.max(7,Math.min(24,Math.floor((scene.clientHeight*.835-24)/9),Math.floor(scene.clientWidth/8)))+'px');
+ scene.style.setProperty('--tile',Math.max(7,Math.min(48,Math.floor((scene.clientHeight*.835-12)/9),Math.floor(scene.clientWidth/8)))+'px');
  base(scene,animate);
  if(!scene.querySelector('.towerBackdrop')){const bg=document.createElement('div');bg.className='towerBackdrop';bg.setAttribute('aria-hidden','true');scene.prepend(bg);const shadow=document.createElement('div');shadow.className='stackLanding';shadow.setAttribute('aria-hidden','true');scene.append(shadow);}
  scene.dataset.elevated=String(layoutStack(tower.blocks).height>9);

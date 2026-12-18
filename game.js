@@ -637,7 +637,7 @@ function showModes() {
   timeOptions.className = "timeOptions";
   timeOptions.setAttribute("role","group");
   timeOptions.setAttribute("aria-label",timerLabel.textContent);
-  for (const value of (target ? (world==="idiom"?raceSizes.filter(n=>n<=Idioms.rows(mode).length):world==="sorting"?[10,20]:[5,10,20]) : timeLimits)) {
+  for (const value of (target ? (world==="idiom"?raceSizes.filter(n=>n<=Idioms.rows(mode).length):world==="sorting"?[10,20]:world==="photo"?[5,10,12,20,24]:[5,10,20]) : timeLimits)) {
     const button = document.createElement("button");
     button.textContent = value+(target ? " 題" : " 秒");
     button.setAttribute("aria-pressed",String(value === (target || pendingDuration)));
@@ -704,7 +704,7 @@ function showResults() {
     art.setAttribute("aria-label",$("beastName").textContent);
     $("dialogBody").appendChild(art);
     const caption = document.createElement("p");
-    caption.textContent = world === "sorting" ? "本局配送 "+completed+" 件・首次答對 "+independent+" 件・提示／訂正完成 "+(completed-independent)+" 件" : world === "idiom" ? "本局學會 "+completed+" 題妙語" : world === "proof" ? "本局完成 "+completed+" 題批改" : world === "photo" ? $("beastName").textContent+"・本局揭曉 "+Math.floor(completed/PHOTO_TILES)+" 張" : "本局增加 "+completed+" 塊・目前堆到 "+tower.blocks+" 塊高";
+    caption.textContent = world === "sorting" ? "本局配送 "+completed+" 件・首次答對 "+independent+" 件・提示／訂正完成 "+(completed-independent)+" 件" : world === "idiom" ? "本局學會 "+completed+" 題妙語" : world === "proof" ? "本局完成 "+completed+" 題批改" : world === "photo" ? "本局揭曉 "+Math.floor(completed/PHOTO_TILES)+" 張・目前照片揭開 "+openTiles.length+"／"+PHOTO_TILES+" 格" : "本局增加 "+completed+" 塊・目前堆到 "+tower.blocks+" 塊高";
     $("dialogBody").appendChild(caption);
   }
   const rangeNote=document.createElement("p");rangeNote.className="smallnote";rangeNote.textContent=result.rangeLabel||"預設範圍";$("dialogBody").appendChild(rangeNote);

@@ -7,13 +7,13 @@ const Sorting = (() => {
  const levelNames={1:'入門',2:'標準',3:'進階'};
  const paceTimes={slow:1200,normal:700,fast:300};
  let tutorialDone=false;
- const practice=()=>typeof world!=='undefined'&&world==='sorting'&&el('sortingPlay').value==='practice';
+ const practice=()=>typeof world!=='undefined'&&world==='sorting'&&['practice','practice20'].includes(el('sortingPlay').value);
  const record=()=>({sortRules:2,sortPace:el('sortingPace')?.value||'slow',sortPractice:practice()});
  const available=(grade,warehouse,level)=>Object.entries(topics).filter(([,t])=>(!warehouse||t.warehouse===warehouse)&&(!level||t.level===Number(level)));
  function selection(){return available('',el('sortingWarehouse')?.value||'life',el('sortingLevel')?.value||1);}
  function resolve(key,grade){const list=selection();return list.some(([k])=>k===key)?key:(list[0]?.[0]||'sort-life-picture');}
  function adopt(key){const t=topics[key];if(!t)return;el('sortingWarehouse').value=t.warehouse;el('sortingLevel').value=t.level;}
- function configure(){tutorialDone=false;if(practice())target=10;else{target=0;duration=Number(el('sortingPlay').value)||60;}}
+ function configure(){tutorialDone=false;if(practice())target=el('sortingPlay').value==='practice20'?20:10;else{target=0;duration=Number(el('sortingPlay').value)||60;}}
  function deck(key,last){const t=topics[key];return Practice.order(t.rows.map((r,i)=>({id:key+'-v2-'+i,sorting:true,topic:key,advanced:true,text:r.text,value:t.bins[Number(r.bin)],options:[...t.bins],prompt:t.rule,hint:r.hint,explanation:r.hint,icon:r.icon,ruby:r.ruby,dots:r.dots})),last);}
  const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  function cargoHTML(q){
@@ -42,7 +42,7 @@ const Sorting = (() => {
   el('scope').textContent=t.subject+'倉・'+levelNames[t.level]+'・'+t.title;
   el('introNote').textContent='看貨物，點分類箱；送對就裝車，三連擊讓配送車升級。';
   el('modeName').textContent=labels[key]+'・'+(practice()?'不計時練習':duration+' 秒');
-  if(phase==='ready')feedback(practice()?'先練 3 件，再慢慢完成 10 件。':'先練 3 件，正式挑戰才開始倒數。');
+  if(phase==='ready')feedback(practice()?'先練 3 件，再慢慢完成 '+target+' 件。':'先練 3 件，正式挑戰才開始倒數。');
  }
  function beforeStart(callback){
   if(tutorialDone||reviewMode)return true;
