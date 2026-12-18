@@ -1,0 +1,100 @@
+{
+  "checkedAt": "2026-12-18",
+  "baseMain": "cd0e8e2bd14f130b894dbb708579c6f2304d95dd",
+  "branch": "codex/semester2-20261218",
+  "branchCommit": "1c27003c0d8c04a040a45fff18cf4b4b33574ada",
+  "pullRequest": 13,
+  "mergeCommit": "7e78517d1321cf4f78a4d2d10b912b4f54ffa71d",
+  "pagesRunId": 50208778279,
+  "pagesConclusion": "success",
+  "officialURL": "https://sinhua-school.github.io/sinhua-monster/",
+  "verifiedFiles": {
+    "index.html": {
+      "status": 200,
+      "matched": true,
+      "sha256": "ce4540b39258ac5424e7d2665f2230056fb6e6241d9f6a17c76bdb9f5ae7426a"
+    },
+    "course-picker.js": {
+      "status": 200,
+      "matched": true,
+      "sha256": "748a2f772362e6be33ef1e48c1142606202873954e1c393147d06396f49df765"
+    },
+    "semester-2-runtime.css": {
+      "status": 200,
+      "matched": true,
+      "sha256": "2f2dacb9f871b8121592d54834b800d6b2043b9fa16e3666af4c6a31a9a1aaf0"
+    },
+    "semester-2-runtime.js": {
+      "status": 200,
+      "matched": true,
+      "sha256": "7cfa36847c3e8b751f71e1daa191e0951252382f9ecf2889fba8f7f04c8ca406"
+    },
+    "semester-2-data.js": {
+      "status": 200,
+      "matched": true,
+      "sha256": "0979ab0e0ca8d0c10a2f35ef020d8b1fe1e69d6de4311f80357c1544f19301ae"
+    },
+    "semester-2-figures.js": {
+      "status": 200,
+      "matched": true,
+      "sha256": "a480bbeef0dc1371c4fef304a4965a71ccc964b0523803c4fca08fd2b1dd01f6"
+    },
+    "semester-2-g1-k-math-u01.json": {
+      "status": 200,
+      "matched": true,
+      "sha256": "b6287813bd86bd41af970c7f3772fc60aa6edc0b73e465470478307eadfb7f8a"
+    },
+    "semester-2-g1-k-math-u02.json": {
+      "status": 200,
+      "matched": true,
+      "sha256": "2600b0d40e446d845cc8380c60df73baea6b1f56ebf48fdcb0f48900a594b5c0"
+    },
+    "game.js": {
+      "status": 200,
+      "matched": true,
+      "sha256": "44a45eb11d7b93019669f6bc1dff6506adff3ada51a6645b243b38b317e83940"
+    },
+    "home-flow.js": {
+      "status": 200,
+      "matched": true,
+      "sha256": "cdc575f631f6a0d2c74131fd11d1131a0883ba698f75e5e144cd03155aef2f56"
+    },
+    "ranges.js": {
+      "status": 200,
+      "matched": true,
+      "sha256": "a104b9c5066a1d5575c6089118888283d6f8cc7c88c83efa6307290a5d7f6e34"
+    },
+    "park-relay.js": {
+      "status": 200,
+      "matched": true,
+      "sha256": "6e0bdb7192e24ed41e6e2a24a7b0e36f51d2a4d61ed6b26ef8c8b95db1a2f27c"
+    }
+  },
+  "officialInteraction": {
+    "initialCachedOldPicker": true,
+    "reloadShowedBothUnits": true,
+    "selectedUnit": "18以內的加法",
+    "mode": "怪獸挑戰",
+    "answer": "3＋8和8＋3",
+    "correct": true,
+    "readingPausedSeconds": "3.7",
+    "nextQuestionAdvanced": true,
+    "returnedHomeWithoutFinishingOrRecordingScore": true,
+    "parkStampsUnchanged": 13,
+    "environment": "cloud desktop browser, not physical iPad/iPhone"
+  },
+  "localReports": [
+    "semester-2-u02-test-results.json",
+    "semester-2-u02-preview-test-results.json",
+    "semester-2-u02-integration-test-results.json",
+    "semester-2-u02-edge-test-results.json",
+    "semester-2-u01-regression-test-results.json"
+  ],
+  "written": 160,
+  "accepted": 160,
+  "deployed": 160,
+  "knownUnits": 23,
+  "targetKnownUnits": 1840,
+  "remainingKnownGap": 1680,
+  "status": "deployed_verified"
+}

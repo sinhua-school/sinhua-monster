@@ -677,14 +677,14 @@
         "school-djps-k-math-1down",
         "junyi-k-m1b-c02"
       ],
-      "status": "release_candidate_validated_not_deployed",
+      "status": "deployed_verified",
       "target": 80,
       "existing": 0,
       "addedDraft": 80,
       "approvedShared": 0,
       "accepted": 80,
       "gap": 0,
-      "release": "not_deployed",
+      "release": "verified_on_github_pages",
       "learningObjectives": [
         "18以內基本加法與合十",
         "兩數相加交換次序結果相同",
@@ -692,7 +692,7 @@
       ],
       "sourceNote": "出版社年度架構和114同版課程計畫共同核對，115下正式印刷教材異動待確認。 12/17再查鼎金國小同版計畫及均一類康軒學習目標；不引入20以內超出本單元的題。",
       "draftGap": 0,
-      "deployed": 0,
+      "deployed": 80,
       "contentReviewed": 80,
       "previewValidated": 80,
       "templateLabels": 80,
@@ -742,7 +742,10 @@
       "sharedMappings": [],
       "integrationValidated": 80,
       "integrationTestResults": "semester-2-u02-integration-test-results.json",
-      "edgeTestResults": "semester-2-u02-edge-test-results.json"
+      "edgeTestResults": "semester-2-u02-edge-test-results.json",
+      "deploymentCommit": "7e78517d1321cf4f78a4d2d10b912b4f54ffa71d",
+      "deploymentRunId": 50208778279,
+      "deploymentCheckedAt": "2026-12-18"
     },
     {
       "id": "s115-s2-g1-k-math-u03",
@@ -1318,10 +1321,13 @@
   ],
   "sharedMappings": [],
   "releaseVerification": {
-    "baseMain": "c7d990df65470edbac7eeba9957731639a802aff",
-    "productionIntegrated": false,
-    "deployedQuestions": 0,
-    "previewOnly": true
+    "baseMain": "7e78517d1321cf4f78a4d2d10b912b4f54ffa71d",
+    "productionIntegrated": true,
+    "deployedQuestions": 160,
+    "previewOnly": false,
+    "deploymentRunId": 50208778279,
+    "checkedAt": "2026-12-18",
+    "receipt": "semester-2-u02-deployment.json"
   },
-  "baseMain": "cd0e8e2bd14f130b894dbb708579c6f2304d95dd"
+  "baseMain": "7e78517d1321cf4f78a4d2d10b912b4f54ffa71d"
 }

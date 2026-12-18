@@ -4,9 +4,9 @@
   "previewValidatedQuestions": 160,
   "integrationValidatedQuestions": 160,
   "acceptedQuestions": 160,
-  "deployedQuestions": 80,
+  "deployedQuestions": 160,
   "checkedAt": "2026-12-18",
-  "baseMain": "cd0e8e2bd14f130b894dbb708579c6f2304d95dd",
+  "baseMain": "7e78517d1321cf4f78a4d2d10b912b4f54ffa71d",
   "schoolYear": 115,
   "semester": 2,
   "targetPerUnit": 80,
@@ -153,10 +153,10 @@
       "previewValidated": 80,
       "integrationValidated": 80,
       "accepted": 80,
-      "deployed": 0,
+      "deployed": 80,
       "draftGap": 0,
       "acceptanceGap": 0,
-      "deploymentGap": 80,
+      "deploymentGap": 0,
       "difficulty": {
         "基礎": 20,
         "標準": 45,
@@ -188,7 +188,7 @@
         "交換加數": 16,
         "加法算式的規律": 25
       },
-      "status": "release_candidate_validated_not_deployed",
+      "status": "deployed_verified",
       "checks": {
         "idAndUnit": "pass",
         "independentAnswersAndUniqueOptions": "pass",
@@ -197,7 +197,7 @@
         "diagramSpecAndNumberRange": "pass",
         "semanticReview": "manual task review, distinct practice items not 80 separate objectives; cross-bank semantic review incomplete"
       },
-      "deploymentCommit": null
+      "deploymentCommit": "7e78517d1321cf4f78a4d2d10b912b4f54ffa71d"
     },
     {
       "id": "s115-s2-g1-k-math-u03",
@@ -1080,13 +1080,13 @@
   "previewValidated": 160,
   "integrationValidated": 160,
   "accepted": 160,
-  "deployed": 80,
+  "deployed": 160,
   "draftGap": 1680,
   "acceptanceGap": 1680,
-  "deploymentGap": 1760,
+  "deploymentGap": 1680,
   "writtenComplete": 2,
   "acceptedComplete": 2,
-  "deployedComplete": 1,
+  "deployedComplete": 2,
   "bySubject": {
     "zh": {
       "units": 3,
@@ -1112,13 +1112,13 @@
       "previewValidated": 160,
       "integrationValidated": 160,
       "accepted": 160,
-      "deployed": 80,
+      "deployed": 160,
       "draftGap": 1360,
       "acceptanceGap": 1360,
-      "deploymentGap": 1440,
+      "deploymentGap": 1360,
       "writtenComplete": 2,
       "acceptedComplete": 2,
-      "deployedComplete": 1
+      "deployedComplete": 2
     },
     "science": {
       "units": 0,
@@ -1162,13 +1162,13 @@
       "previewValidated": 160,
       "integrationValidated": 160,
       "accepted": 160,
-      "deployed": 80,
+      "deployed": 160,
       "draftGap": 800,
       "acceptanceGap": 800,
-      "deploymentGap": 880,
+      "deploymentGap": 800,
       "writtenComplete": 2,
       "acceptedComplete": 2,
-      "deployedComplete": 1
+      "deployedComplete": 2
     },
     "2": {
       "units": 10,
@@ -1439,13 +1439,13 @@
       "previewValidated": 160,
       "integrationValidated": 160,
       "accepted": 160,
-      "deployed": 80,
+      "deployed": 160,
       "draftGap": 560,
       "acceptanceGap": 560,
-      "deploymentGap": 640,
+      "deploymentGap": 560,
       "writtenComplete": 2,
       "acceptedComplete": 2,
-      "deployedComplete": 1,
+      "deployedComplete": 2,
       "unknownFutureUnits": false
     },
     {
