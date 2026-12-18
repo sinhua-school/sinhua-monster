@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17",
+  "checkedAt": "2026-12-18",
   "sources": [
     {
       "id": "knsh-115-math-low",
@@ -74,6 +74,53 @@
       "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=19725",
       "checkedAt": "2026-12-17",
       "status": "連接詞台灣讀音ㄏㄢˋ"
+    },
+    {
+      "id": "school-djps-k-math-1down",
+      "title": "高雄市鼎金國小康軒版第二冊課程計畫",
+      "url": "https://portal.djps.kh.edu.tw/111plan/%E5%AD%B8%E6%A0%A1%E8%B3%87%E6%96%99/%E4%B8%8A%E5%82%B3%E6%AA%94%E6%A1%88/%E4%B8%80%E5%B9%B4%E7%B4%9APDF/%E6%95%B8%E5%AD%B81%E4%B8%8B%E8%AA%B2%E7%A8%8B%E8%A8%88%E7%95%AB.pdf#page=1",
+      "checkedAt": "2026-12-17",
+      "locator": "第1頁，第2單元，三活動、加法意義與規律",
+      "status": "同版課程計畫交叉查核，非115下正式印刷本"
+    },
+    {
+      "id": "junyi-k-m1b-c02",
+      "title": "均一教育平台類康軒一下第二單元",
+      "url": "https://www.junyiacademy.org/topics/k-m1b-c02",
+      "checkedAt": "2026-12-17",
+      "locator": "2-1～2-3，合十、拆數、交換、同數相加、固定加數規律",
+      "status": "補充教學重點參照，僅取18以內，不照搬題目"
+    },
+    {
+      "id": "moe-color-context",
+      "title": "教育部國語辭典簡編本：色",
+      "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=38742&la=0&powerMode=1",
+      "checkedAt": "2026-12-17",
+      "status": "塗色的色讀ㄙㄜˋ"
+    },
+    {
+      "id": "tn-115-fuxing-g1-k-zh",
+      "url": "https://course.tn.edu.tw/course/115E%E5%BE%A9%E8%88%88%E5%9C%8B%E5%B0%8FC5-1%E9%A0%98%E5%9F%9F%E5%AD%B8%E7%BF%92%E8%AA%B2%E7%A8%8B%28%E8%AA%BF%E6%95%B4%29%E8%A8%88%E7%95%AB%E6%99%AE%E9%80%9A%E7%8F%AD%E4%B8%80%E5%B9%B4%E7%B4%9A%E5%9C%8B%E6%96%870707110145.pdf#page=22",
+      "checkedAt": "2026-12-18",
+      "title": "臺南復興國小115第二學期一年級康軒國語課程計畫",
+      "locator": "PDF頁22–27",
+      "status": "先核第1–3課；其餘目錄仍待逐課核對，未核逐字生字語詞及課文"
+    },
+    {
+      "id": "chc-115-g6-n-social",
+      "url": "https://www.curriculum.chc.edu.tw/years/115/public-attachments/85656#page=12",
+      "checkedAt": "2026-12-18",
+      "title": "彰化115第二學期六年級南一社會課程計畫",
+      "locator": "PDF頁12及14–18",
+      "status": "第1單元科技與生活；以課程目標自編，不推定課文或學校考程"
+    },
+    {
+      "id": "tn-115-hedong-g6-n-social",
+      "url": "https://course.tn.edu.tw/course/115E%E6%B2%B3%E6%9D%B1%E5%9C%8B%E5%B0%8FC5-1%E9%A0%98%E5%9F%9F%E5%AD%B8%E7%BF%92%E8%AA%B2%E7%A8%8B%28%E8%AA%BF%E6%95%B4%29%E8%A8%88%E7%95%AB%E6%99%AE%E9%80%9A%E7%8F%AD%E5%85%AD%E5%B9%B4%E7%B4%9A%E7%A4%BE%E6%9C%830703091819.pdf#page=14",
+      "checkedAt": "2026-12-17",
+      "title": "臺南河東國小115下六年級南一社會計畫",
+      "locator": "PDF頁14起",
+      "status": "前次核對來源，由使用者補記"
     }
   ],
   "candidates": [
@@ -85,7 +132,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 4,
@@ -95,7 +144,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 5,
@@ -105,7 +156,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 5,
@@ -115,7 +168,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 6,
@@ -125,7 +180,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 6,
@@ -135,7 +192,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 1,
@@ -144,8 +203,10 @@
       "schoolYear": 115,
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
-      "status": "unit01_scope_verified_preview_accepted",
-      "missing": "第2單元起仍需逐單元來源核對；正式遊戲尚未整合"
+      "status": "outline_verified_release_partial",
+      "missing": "U01已上線；U02候選驗收；其他單元待出題，115下印刷本異動待確認",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 2,
@@ -155,7 +216,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "outline_verified_release_pending",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 3,
@@ -165,7 +228,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 3,
@@ -175,7 +240,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 4,
@@ -185,7 +252,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 4,
@@ -195,7 +264,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 5,
@@ -205,7 +276,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 5,
@@ -215,7 +288,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 6,
@@ -225,7 +300,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 6,
@@ -235,7 +312,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 4,
@@ -245,7 +324,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 4,
@@ -255,7 +336,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 5,
@@ -265,7 +348,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 5,
@@ -275,7 +360,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 6,
@@ -285,7 +372,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 6,
@@ -294,8 +383,10 @@
       "schoolYear": 115,
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
-      "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "status": "partial_outline_verified",
+      "missing": "其餘課次／單元目錄及同版重點待核；已核部分不等同全冊",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 6,
@@ -305,7 +396,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 3,
@@ -315,7 +408,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 3,
@@ -325,7 +420,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 3,
@@ -335,7 +432,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 3,
@@ -345,7 +444,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄及單元重點"
+      "missing": "115下同年級同版目錄及單元重點",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 4,
@@ -355,7 +456,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 4,
@@ -365,7 +468,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 4,
@@ -375,7 +480,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 5,
@@ -385,7 +492,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 5,
@@ -395,7 +504,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 5,
@@ -405,7 +516,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 6,
@@ -415,7 +528,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 6,
@@ -425,7 +540,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 1,
@@ -435,7 +552,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 2,
@@ -445,7 +564,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 2,
@@ -455,7 +576,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 3,
@@ -465,7 +588,9 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     },
     {
       "grade": 3,
@@ -475,7 +600,21 @@
       "semester": 2,
       "candidateBasis": "latest main existing mapping",
       "status": "pending_outline",
-      "missing": "115下同年級同版目錄；國語另需首課生字語詞表"
+      "missing": "115下同年級同版目錄；國語另需首課生字語詞表",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
+    },
+    {
+      "grade": 1,
+      "publisher": "康軒",
+      "subject": "zh",
+      "schoolYear": 115,
+      "semester": 2,
+      "candidateBasis": "2026-12-18 latest main actual CoursePicker models",
+      "status": "partial_outline_verified",
+      "missing": "其餘課次／單元目錄及同版重點待核；已核部分不等同全冊",
+      "mappingVerifiedAt": "2026-12-18",
+      "actualUpperMapping": true
     }
   ],
   "units": [
@@ -534,22 +673,76 @@
       ],
       "sourceIds": [
         "knsh-115-math-low",
-        "school-114-k-math-1down"
+        "school-114-k-math-1down",
+        "school-djps-k-math-1down",
+        "junyi-k-m1b-c02"
       ],
-      "status": "outline_and_same_edition_activity_verified_pending_questions",
+      "status": "release_candidate_validated_not_deployed",
       "target": 80,
       "existing": 0,
-      "addedDraft": 0,
+      "addedDraft": 80,
       "approvedShared": 0,
-      "accepted": 0,
-      "gap": 80,
+      "accepted": 80,
+      "gap": 0,
       "release": "not_deployed",
       "learningObjectives": [
         "18以內基本加法與合十",
         "兩數相加交換次序結果相同",
         "加法算式規律"
       ],
-      "sourceNote": "出版社年度架構和114同版課程計畫共同核對，115下正式印刷教材異動待確認。"
+      "sourceNote": "出版社年度架構和114同版課程計畫共同核對，115下正式印刷教材異動待確認。 12/17再查鼎金國小同版計畫及均一類康軒學習目標；不引入20以內超出本單元的題。",
+      "draftGap": 0,
+      "deployed": 0,
+      "contentReviewed": 80,
+      "previewValidated": 80,
+      "templateLabels": 80,
+      "coreDomains": 3,
+      "difficulty": {
+        "基礎": 20,
+        "標準": 45,
+        "進階": 15
+      },
+      "types": {
+        "心算": 5,
+        "情境": 7,
+        "算式選擇": 3,
+        "圖形判讀": 10,
+        "合十策略": 5,
+        "算式判斷": 8,
+        "錯誤辨識": 6,
+        "算式填空": 5,
+        "條件判斷": 1,
+        "概念": 6,
+        "心算策略": 3,
+        "規律": 10,
+        "觀念": 2,
+        "算式比較": 3,
+        "條件選擇": 2,
+        "判斷": 1,
+        "資料判讀": 2,
+        "條件比較": 1
+      },
+      "subsectionCounts": {
+        "基本加法": 39,
+        "交換加數": 16,
+        "加法算式的規律": 25
+      },
+      "diagramCount": 12,
+      "checks": {
+        "idAndUnit": "pass",
+        "independentAnswersAndUniqueOptions": "pass",
+        "zhuyinTokenAlignmentAndNonempty": "pass",
+        "sourceReferences": "pass",
+        "diagramSpecAndNumberRange": "pass",
+        "semanticReview": "manual task review, distinct practice items not 80 separate objectives; cross-bank semantic review incomplete"
+      },
+      "previewTestResults": "semester-2-u02-preview-test-results.json",
+      "contentTestResults": "semester-2-u02-test-results.json",
+      "dataSha256": "2600b0d40e446d845cc8380c60df73baea6b1f56ebf48fdcb0f48900a594b5c0",
+      "sharedMappings": [],
+      "integrationValidated": 80,
+      "integrationTestResults": "semester-2-u02-integration-test-results.json",
+      "edgeTestResults": "semester-2-u02-edge-test-results.json"
     },
     {
       "id": "s115-s2-g1-k-math-u03",
@@ -1002,6 +1195,125 @@
       "accepted": 0,
       "gap": 80,
       "release": "not_deployed"
+    },
+    {
+      "id": "s115-s2-g1-k-zh-u01",
+      "grade": 1,
+      "semester": 2,
+      "schoolYear": 115,
+      "publisher": "康軒",
+      "subject": "zh",
+      "order": 1,
+      "title": "看",
+      "subsections": [],
+      "sourceIds": [
+        "tn-115-fuxing-g1-k-zh"
+      ],
+      "status": "partial_outline_verified_pending_questions",
+      "target": 80,
+      "existing": 0,
+      "addedDraft": 0,
+      "approvedShared": 0,
+      "accepted": 0,
+      "deployed": 0,
+      "gap": 80,
+      "release": "not_deployed",
+      "learningObjectives": [
+        "依序敘述動作",
+        "疊字副詞",
+        "虫部識字"
+      ],
+      "missing": "正式同版課內生字／語詞及必要課文片段；課次其餘教材仍待核"
+    },
+    {
+      "id": "s115-s2-g1-k-zh-u02",
+      "grade": 1,
+      "semester": 2,
+      "schoolYear": 115,
+      "publisher": "康軒",
+      "subject": "zh",
+      "order": 2,
+      "title": "花園裡有什麼？",
+      "subsections": [],
+      "sourceIds": [
+        "tn-115-fuxing-g1-k-zh"
+      ],
+      "status": "partial_outline_verified_pending_questions",
+      "target": 80,
+      "existing": 0,
+      "addedDraft": 0,
+      "approvedShared": 0,
+      "accepted": 0,
+      "deployed": 0,
+      "gap": 80,
+      "release": "not_deployed",
+      "learningObjectives": [
+        "艹部識字",
+        "標點符號"
+      ],
+      "missing": "正式同版課內生字／語詞及必要課文片段；課次其餘教材仍待核"
+    },
+    {
+      "id": "s115-s2-g1-k-zh-u03",
+      "grade": 1,
+      "semester": 2,
+      "schoolYear": 115,
+      "publisher": "康軒",
+      "subject": "zh",
+      "order": 3,
+      "title": "媽媽的音樂會",
+      "subsections": [],
+      "sourceIds": [
+        "tn-115-fuxing-g1-k-zh"
+      ],
+      "status": "partial_outline_verified_pending_questions",
+      "target": 80,
+      "existing": 0,
+      "addedDraft": 0,
+      "approvedShared": 0,
+      "accepted": 0,
+      "deployed": 0,
+      "gap": 80,
+      "release": "not_deployed",
+      "learningObjectives": [
+        "摹聲詞",
+        "樂的情境讀音"
+      ],
+      "missing": "正式同版課內生字／語詞及必要課文片段；課次其餘教材仍待核"
+    },
+    {
+      "id": "s115-s2-g6-n-social-u01",
+      "grade": 6,
+      "semester": 2,
+      "schoolYear": 115,
+      "publisher": "南一",
+      "subject": "social",
+      "order": 1,
+      "title": "科技與生活",
+      "subsections": [
+        "科技與飲食的關係",
+        "石化科技與生活",
+        "資訊科技與生活"
+      ],
+      "sourceIds": [
+        "chc-115-g6-n-social",
+        "tn-115-hedong-g6-n-social"
+      ],
+      "status": "partial_outline_verified_pending_questions",
+      "target": 80,
+      "existing": 0,
+      "addedDraft": 0,
+      "approvedShared": 0,
+      "accepted": 0,
+      "deployed": 0,
+      "gap": 80,
+      "release": "not_deployed",
+      "learningObjectives": [
+        "食品保存及運送",
+        "石化產品及環境影響",
+        "資訊科技及資料查證"
+      ],
+      "missing": "尚未核其餘單元及代表題；可依本單元已確認目標自編前半學期內容"
     }
   ],
   "sharedMappings": [],
@@ -1010,5 +1322,6 @@
     "productionIntegrated": false,
     "deployedQuestions": 0,
     "previewOnly": true
-  }
+  },
+  "baseMain": "cd0e8e2bd14f130b894dbb708579c6f2304d95dd"
 }

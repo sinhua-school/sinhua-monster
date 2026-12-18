@@ -80,7 +80,7 @@ window.CoursePicker=(()=>{
    el('courseEdition').parentElement.hidden=row.subject==='math'&&row.mathPractice!=='course';
    el('courseNotice').textContent=MathVisual.modes[mode]?'共用扇形概念練習，不指定版本課次。看解說時暫停計時。':MentalMath.pools[mode]?'各年級短題快答；怪獸、堆積木、神祕照片都能練。':'';
    if(row.type==='zhmix')el('courseNotice').textContent='輪流練筆畫、部首、造詞與有收錄的多音字；可自訂課次及題型。';
-   if(row.semester===2)el('courseNotice').textContent='首版：一下康軒數學第1單元80題。依115年度出版社課程架構；其他年級、科目與單元準備中。';
+   if(row.semester===2)el('courseNotice').textContent='一下康軒數學・'+(custom?'自訂範圍':row.scopeName)+'（'+(custom?activeRange(mode).groups[0].reduce((n,k)=>n+(ChapterMath.pools[k]?.length||0),0):ChapterMath.pools[mode].length)+' 題可練）。其他年級、科目與單元準備中。';
    el('courseSummary').textContent=[row.semester===2?'115下學期':'上學期',gradeNames[Number(row.grade[1])-1],subjectNames[row.subject],row.editionName,custom?rangeLabel(mode,activeRange(mode)):row.scopeName,...(row.type?[row.typeName]:[])].join(' · ');
   }
   el('modeName').textContent=groupName()+'・調整';

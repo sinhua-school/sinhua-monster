@@ -70,3 +70,7 @@ body.semester2Mode .semester2Figure{max-width:100%;flex-shrink:0}
 @media(max-width:760px) and (min-height:521px){
  body.gameScreen.semester2Mode.idiomReading .letterfoot,body.gameScreen.semester2Mode.idiomReading #comboBar{position:sticky!important;bottom:0;z-index:3;background:#fffdf5}
 }
+/* A few pixels of scroll clearance at the bottom of the landscape reading action. */
+@media(max-height:520px) and (min-width:600px){
+ body.gameScreen.semester2Mode #gameScreen .letter-body{padding-bottom:6px}
+}
