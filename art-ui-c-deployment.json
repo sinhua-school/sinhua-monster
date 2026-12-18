@@ -1,0 +1,102 @@
+{
+  "checkedDateTaipei": "2026-12-18",
+  "releaseCommit": "836fd21f5cc3b13c583529fdbade86c13306a6ca",
+  "pagesRun": 50303828717,
+  "pagesStatus": "completed",
+  "pagesConclusion": "success",
+  "productionUrl": "https://sinhua-school.github.io/sinhua-monster/",
+  "files": [
+    {
+      "file": "index.html",
+      "status": 200,
+      "sha256": "a0fcef6fe0c4df6a9558c9376bd02353c6c1b8380f21cb998a4391c5db25601a",
+      "matches": true
+    },
+    {
+      "file": "game.js",
+      "status": 200,
+      "sha256": "d79917fd6ac860a4e006489c32383ab84399dbea3371b7993921e60748d07713",
+      "matches": true
+    },
+    {
+      "file": "home-flow.js",
+      "status": 200,
+      "sha256": "773f1ec87d1372517d43bc1f71182a24511bcde8bcfa8d0ce244c270f1851a46",
+      "matches": true
+    },
+    {
+      "file": "park-collection.js",
+      "status": 200,
+      "sha256": "4fe92e59cb41da3aeaac569e1a3522e31085cbafd8a749be9917054350a33653",
+      "matches": true
+    },
+    {
+      "file": "photo-art.js",
+      "status": 200,
+      "sha256": "d6f12f0357d5d0634facbcac3ec5b6197c7ad22ff874862f37b3100289044746",
+      "matches": true
+    },
+    {
+      "file": "sorting.js",
+      "status": 200,
+      "sha256": "5e2151b6f036cc8d93b24c7f87daf2f95c1109e295a3e76c22291673700df6d2",
+      "matches": true
+    },
+    {
+      "file": "tower-art.js",
+      "status": 200,
+      "sha256": "7229787c652a90a271764c2a985513a6ba5dffd449543a3d841a584e563b9450",
+      "matches": true
+    },
+    {
+      "file": "scene-layout.css",
+      "status": 200,
+      "sha256": "7a15343b171357430ea3b91293cbc2f75538f958c23b5aabe9cd8c6417c18647",
+      "matches": true
+    }
+  ],
+  "physicalDeviceTest": false,
+  "isolatedSimulationSizes": [
+    [
+      390,
+      664
+    ],
+    [
+      844,
+      390
+    ],
+    [
+      768,
+      940
+    ],
+    [
+      1024,
+      650
+    ],
+    [
+      1366,
+      900
+    ],
+    [
+      1920,
+      1080
+    ]
+  ],
+  "fixedFlows": 36,
+  "timedFlows": 36,
+  "newOptionCompleteRounds": 24,
+  "newOptionCompletedAnswers": 396,
+  "relayAnswers": 324,
+  "productionChecks": [
+    "collection 3 columns 2 rows",
+    "three construction stages and original progress",
+    "photo 5/10/12/20/24 options and 12-question start",
+    "sorting 20 and 3-question tutorial then 1/20 start",
+    "return home; existing stamps 13 and construction rounds 13 preserved"
+  ],
+  "pending": [
+    "original art batch 9 feedback/frame integration audit",
+    "original art batch 10 loading performance audit",
+    "existing contextual zhuyin issue belongs to learning park P0-B"
+  ]
+}
