@@ -181,7 +181,6 @@ function makeDeck(selectedMode,previousChar,skipRange=false) {
   if (!subject) return StarMath.makeRound(selectedMode);
   const chapters = selectedMode === subject ? strokeLessons.join("") : strokeLessons[Number(selectedMode.slice(subject.length))-1];
   const chars = Practice.order([...chapters].map(character=>({character,radical:subject==="radicals",nextPart:subject==="paired"})),previousChar).map(q=>q.character);
-  if (chars[0] === previousChar) [chars[0],chars[1]] = [chars[1],chars[0]];
   return chars.map(character => {
     if (subject === "radicals") return makeRadicalQuestion(character);
     const value = strokeForms[character].length;
@@ -329,7 +328,7 @@ function newRound(selectedMode, keepRescue=false) {
   health = beasts[0].hp;
   renderOpponent();
   resetWorld();
-  showQuestion();
+  if(questions.length)showQuestion();
   $("equation").classList.remove("chapterQuestion");
   $("equation").classList.remove("wordPair");
   $("equation").innerHTML = '<span class="readyTitle">準備好了嗎？</span>';
@@ -338,6 +337,7 @@ function newRound(selectedMode, keepRescue=false) {
   $("hintButton").hidden = true;
   $("position").lastElementChild.textContent = groupName();
   feedback((mode.startsWith("words")||mode.startsWith("polyphones"))&&target ? "慢慢選，完成 "+target+" 題。" : target ? "答對 "+target+" 題就停錶，看看你用了幾秒！" : "按下開始，倒數就會開始。");
+  if(!questions.length)feedback("這個範圍目前沒有可用題目，請重新選擇範圍。");
   $("next").textContent = "開始挑戰";
   $("next").hidden = false;
   Proofreading.syncControls();
@@ -345,6 +345,7 @@ function newRound(selectedMode, keepRescue=false) {
   Sorting.sync(mode);
   updateProgress();
   window.CoursePicker?.sync();
+  if(!questions.length)$("lessonSummary").textContent="這個範圍目前沒有可用題目，請重新選擇範圍。";
 }
 function updateProgress() {
   $("count").textContent = completed;
@@ -363,7 +364,9 @@ function updateClock() {
 
 }
 function start() {
+  if(!questions.length){feedback("這個範圍目前沒有可用題目，請重新選擇範圍。");return;}
   if(world==='sorting'&&!Sorting.beforeStart(start))return;
+  if(!reviewMode)questions=Practice.prioritize(questions);
   GameAudio.unlock();GameAudio.play("start");
   Family.say("start");
   phase = "playing";
