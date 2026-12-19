@@ -1,0 +1,35 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const source=fs.readFileSync(__dirname+'/practice.js','utf8');
+const memory={};
+function ctx(seed={},storage=memory,fail=false){
+ const c=vm.createContext({console,localStorage:{getItem:()=>storage.value||JSON.stringify(seed),setItem:(_,s)=>{if(fail)throw Error('quota');storage.value=s;}},StarMath:{shuffle:a=>a.slice()}});
+ vm.runInContext(source,c);
+ return c;
+}
+const run=(c,s)=>JSON.parse(vm.runInContext('JSON.stringify('+s+')',c));
+let c=ctx({A1:1,A2:2},{});
+vm.runInContext("const q=id=>({id,options:[1,2]}); const a=['A1','A2'].map(q), b=['B1','B2','B3','B4'].map(q);",c);
+assert.deepEqual(run(c,'Practice.balanced([[a,b]]).map(Practice.id)'),['B1','B2','B3','B4','A1','A2']);
+c=ctx({},{});vm.runInContext("const q=id=>({id,options:[1,2]}); const a=['A1','A2'].map(q),b=['B1','B2','B3','B4'].map(q);",c);
+assert.deepEqual(run(c,'Practice.balanced([[a,b]]).map(Practice.id)'),['A1','B1','A2','B2','B3','B4']);
+assert.deepEqual(run(c,'Practice.balanced([[],[[]]])'),[]);
+assert.deepEqual(run(c,"Practice.order([q('A1'),q('A1')]).map(Practice.id)"),['A1']);
+assert.deepEqual(run(c,"Practice.order([{id:'legacy',canonicalId:'common'}, {id:'other',canonicalId:'common'}]).map(Practice.id)"),['common']);
+assert.deepEqual(run(c,"Practice.order([q('A1')],'A1').map(Practice.id)"),['A1']);
+const shared={},one=ctx({old:1},shared);
+vm.runInContext("Practice.order([{id:'preview'}]);Practice.mark({id:'s1'});",one);
+assert.equal(JSON.parse(shared.value).preview,undefined);
+assert.equal(JSON.parse(shared.value).old,1);
+const two=ctx({},shared);
+assert.deepEqual(run(two,"Practice.order([{id:'s1'},{id:'s2'}]).map(Practice.id)"),['s2','s1']);
+vm.runInContext("Practice.mark({id:'s2'});",two);
+assert.deepEqual(run(one,"Practice.order([{id:'s2'},{id:'s1'}]).map(Practice.id)"),['s1','s2']);
+const bad=ctx({}, {}, true);
+vm.runInContext("Practice.mark({id:'x'});",bad);
+assert.deepEqual(run(bad,"Practice.order([{id:'x'},{id:'y'}]).map(Practice.id)"),['y','x']);
+const alias=ctx({legacy:10},{});
+assert.deepEqual(run(alias,"Practice.order([{id:'legacy',canonicalId:'canonical'},{id:'new'}]).map(Practice.id)"),['new','canonical']);
+const old=ctx(JSON.parse('{"__proto__":1,"constructor":2}'),{});
+assert.deepEqual(run(old,"Practice.order([{id:'__proto__'},{id:'safe'}]).map(Practice.id)"),['safe','__proto__']);
+console.log('PASS synthetic: global unseen, balanced unseen, 0/1 pool, canonical dedup, old storage, preview, reloading, tabs, write failure, prototype keys');
