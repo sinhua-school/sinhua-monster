@@ -67,6 +67,6 @@ const Proofreading=(()=>{
   const stars=document.createElement('p');stars.textContent='最高連擊 '+bestCombo+' 題'+(combo>0&&combo%3===0?' · ★ 優秀小老師':'');ledger.append(stars);
   $('stage').textContent=mode==='g6visual-proof'?'找錯步驟・選訂正':'圈錯字・選正字';$('beastName').textContent='小老師批改';$('hpLabel').textContent=completed+' 題';$('defeated').textContent=completed;
  }
- function proDeck(last){return Practice.balanced([['single','clean','double'].map(type=>ProfessionalProof.filter(q=>q.proofTask===type))],last).slice(0,15).map(q=>structuredClone(q));}
+ function proDeck(last){return Practice.balanced([['single','clean','double'].map(type=>ProfessionalProof.filter(q=>q.proofTask===type))],last).map(q=>structuredClone(q));}
  return {render,complete,modeFor,syncControls,drawDesk,proDeck};
 })();

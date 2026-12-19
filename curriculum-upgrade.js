@@ -10,14 +10,14 @@ const CurriculumUpgrade=(()=>{
   const queues=Object.fromEntries(types.map(t=>[t,Practice.balanced(lessons.map(l=>[l.pools[t]||[]]),last)]));
   const schedule=pattern.filter(t=>queues[t]?.length);for(const t of types)if(queues[t]?.length&&!schedule.includes(t))schedule.push(t);
   const out=[],used=new Set();if(!schedule.length)return out;
-  for(let n=0;n<10;n++){const desired=schedule[n%schedule.length];const candidates=[desired,...schedule.filter(t=>t!==desired)];let q;for(const t of candidates){while(queues[t]?.length&&used.has(Practice.id(queues[t][0])))queues[t].shift();if(queues[t]?.length){q=queues[t].shift();break;}}if(!q)break;used.add(Practice.id(q));out.push(q);}return out;
+  for(let n=0;;n++){const desired=schedule[n%schedule.length];const candidates=[desired,...schedule.filter(t=>t!==desired)];let q;for(const t of candidates){while(queues[t]?.length&&used.has(Practice.id(queues[t][0])))queues[t].shift();if(queues[t]?.length){q=queues[t].shift();break;}}if(!q)break;used.add(Practice.id(q));out.push(q);}return Practice.prioritize(out,last);
  }
  Mandarin.makeDeck=(id,last)=>{const {lesson,type}=Mandarin.modes[id];return type==='mix'?mandarinDeck([lesson],Object.keys(lesson.pools),last):Practice.order(lesson.pools[type],last).map(q=>({...q,options:StarMath.shuffle(q.options)}));};
  function byType(pool,kind){const groups={};for(const q of pool)(groups[kind(q)]||=[]).push(q);return Object.values(groups);}
- function subjectDeck(keys,last){return Practice.balanced(keys.map(k=>byType(TermSubjects.pools[k],q=>q.questionType||'是非判斷')),last).slice(0,20);}
+ function subjectDeck(keys,last){return Practice.balanced(keys.map(k=>byType(TermSubjects.pools[k],q=>q.questionType||'是非判斷')),last);}
  TermSubjects.deck=(id,last)=>subjectDeck(TermSubjects.units[id].mix?Object.keys(TermSubjects.units).filter(k=>!TermSubjects.units[k].mix&&TermSubjects.units[k].edition===TermSubjects.units[id].edition):[id],last);
  const oldMath=ChapterMath.makeDeck;
- function mathDeck(keys,last){return Practice.balanced(keys.map(k=>byType(ChapterMath.pools[k],q=>(q.prompt||'')+'|'+q.text.replace(/[0-9０-９.]+/g,'#'))),last).slice(0,30);}
+ function mathDeck(keys,last){return Practice.balanced(keys.map(k=>byType(ChapterMath.pools[k],q=>(q.prompt||'')+'|'+q.text.replace(/[0-9０-９.]+/g,'#'))),last);}
  ChapterMath.makeDeck=(id,last)=>ChapterMath.units[id]?mathDeck(ChapterMath.units[id].mix?Object.keys(ChapterMath.units).filter(k=>!ChapterMath.units[k].mix&&ChapterMath.units[k].edition===ChapterMath.units[id].edition):[id],last):oldMath(id,last);
  return {mandarinDeck,subjectDeck,mathDeck};
 })();
