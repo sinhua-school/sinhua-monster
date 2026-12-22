@@ -64,6 +64,18 @@ function readRecords() {
     return {records,error:""};
   } catch { return {records:[],error:"這個瀏覽器無法讀取排名紀錄。"}; }
 }
+function resetRankingRecords(){
+  const keys=[];
+  try{
+    for(let i=0;i<localStorage.length;i++){
+      const key=localStorage.key(i);
+      if(key&&key.startsWith(recordPrefix))keys.push(key);
+    }
+  }catch{return {ok:false,removed:0,failed:0};}
+  let removed=0,failed=0;
+  for(const key of keys){try{localStorage.removeItem(key);removed++;}catch{failed++;}}
+  return {ok:failed===0,removed,failed};
+}
 function saveResult() {
   if (saved || !result || reviewMode || Sorting.practice()) return;
   try {

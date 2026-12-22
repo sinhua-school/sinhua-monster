@@ -15,6 +15,11 @@
 #homeSettings .familyHome{margin-top:14px}#homeSettings .familyHeading{display:none}
 #homeSettings .familyChoices{grid-template-columns:repeat(3,minmax(0,1fr))}
 #homeSettings .soundSettings{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+#achievementReset{margin-top:18px;padding:18px;border:2px solid #d9a79f;border-radius:16px;background:#fff9f7}#achievementReset h2{margin-top:0}#resetAchievements{min-height:48px;border-color:#a54336;color:#7d291f;background:#fff}.resetWarning{max-width:38rem}.resetActions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}.resetActions button{min-width:150px;min-height:48px}.resetActions .dangerAction{background:#8f2f25;color:#fff;border-color:#8f2f25}
+#dialog[data-kind=achievement-reset] #dialogBody{display:flex;flex-direction:column}#dialog[data-kind=achievement-reset] .resetActions{position:sticky;bottom:0;z-index:1;margin-top:12px;padding:10px 0 2px;background:#fffcf2}
+#recordReset{margin-top:14px;padding:18px;border:2px solid #a9c5bd;border-radius:16px;background:#f7fcfa}#recordReset h2{margin-top:0}#resetRecords{min-height:48px;border-color:#a54336;color:#7d291f;background:#fff}
+.recordResetChoices{display:grid;gap:8px;min-width:0;border:0;padding:0;margin:8px 0 0}.recordResetChoices legend{font-weight:700;margin-bottom:6px}.recordResetChoice{display:flex;gap:12px;align-items:center;min-height:48px;border:1px solid #cbd9d4;border-radius:10px;padding:10px 12px;cursor:pointer}.recordResetChoice input{width:24px;height:24px;flex:none;accent-color:#19776e}.recordResetChoice span{min-width:0;display:grid;gap:4px}.recordResetChoice small{font-size:16px;line-height:1.5;color:#435a53}
+#dialog[data-kind=record-reset] #dialogBody{display:flex;flex-direction:column}#dialog[data-kind=record-reset] .resetActions{position:sticky;bottom:0;z-index:1;margin-top:12px;padding:10px 0 2px;background:#fffcf2}#dialog[data-kind=record-reset] .dangerAction:disabled{opacity:.5;cursor:not-allowed}
 #semesterField{margin:0 0 12px;max-width:440px}#semesterNotice{color:#764b13}
 #chooseCourseGame{display:block;margin:14px 0 0 auto;min-height:52px;background:#19776e;color:white;font-size:22px}
 #gameChoiceScope{font-size:19px;margin:10px 0}#proofCompatibility{font-size:17px}
@@ -34,6 +39,7 @@ body[data-home-view=launch] #homeLaunch{margin-top:12px}
  #homeMenu{padding:4px}#homeMenu h1{margin-top:4px}.homeMenuGrid{gap:10px}
  .homeMenuGrid button{font-size:21px;padding:12px;min-height:74px}#enterPark{grid-column:1/-1}
  .preferenceGrid{grid-template-columns:1fr}#homeSettings .familyChoices{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .resetActions{display:grid;grid-template-columns:1fr}.resetActions button{width:100%}
  body[data-home-view=course] #coursePicker{grid-template-columns:repeat(2,minmax(0,1fr))}
  #homeScreen .adventureCards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
  #homeScreen .adventureCard .gateArt{height:115px}#homeScreen .gateName{font-size:21px}

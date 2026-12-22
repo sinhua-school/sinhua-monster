@@ -46,12 +46,61 @@ window.HomeFlow=(()=>{
  el('homeLaunch').append(button('roundSettings','夥伴與設定',()=>{settingsReturn='launch';show('settings');}));
  const soundToggle=button('settingsSound','音效開關',()=>{el('sound').click();syncSettings();});effects.querySelector('.soundSettings').prepend(soundToggle);
  const rubyToggle=button('settingsRuby','注音開關',()=>{GlobalZhuyin.set(!GlobalZhuyin.enabled);syncSettings();});effects.querySelector('.soundSettings').append(rubyToggle);
+ const achievementReset=node('section','achievementReset','<h2>成就資料</h2><p>重置學習印章、已裝備配件，以及路燈、花圃與怪獸休息屋的建設進度。</p><p class="smallnote">排行榜、暱稱、題目練習紀錄、音效與顯示設定都會保留。</p><p id="achievementResetStatus" role="status"></p>');
+ achievementReset.append(button('resetAchievements','重置成就…',openAchievementReset));settings.append(achievementReset);
+ const recordReset=node('section','recordReset','<h2>練習與成績紀錄</h2><p>可分別清除排行榜、已練題目或堆積木的累積紀錄。</p><p class="smallnote">只影響這個瀏覽器；成就、夥伴收藏、樂園建設及其他設定不變。</p><p id="recordResetStatus" role="status"></p>');
+ recordReset.append(button('resetRecords','重置紀錄…',openRecordReset));settings.append(recordReset);
  el('defaultPlayerName').value=typeof prefs.name==='string'?prefs.name.slice(0,12):'';
  el('defaultRound').value=['5','10','20','60s','90s'].includes(prefs.round)?prefs.round:(target?String(target):String(duration)+'s');el('defaultPace').value=prefs.pace==='slow'?'slow':'normal';
  if(prefs.name)el('playerName').value=el('defaultPlayerName').value;
  function save(){prefs={name:el('defaultPlayerName').value.trim().slice(0,12),round:el('defaultRound').value,pace:el('defaultPace').value};try{localStorage.setItem('sinhua-home-preferences-v1',JSON.stringify(prefs));el('preferenceStatus').textContent='已儲存在這台裝置。';}catch{el('preferenceStatus').textContent='無法儲存；設定僅在本次開啟期間有效。';}el('playerName').value=prefs.name;}
  for(const id of ['defaultPlayerName','defaultRound','defaultPace'])el(id).addEventListener('change',save);
  function syncSettings(){el('settingsSound').textContent=el('sound').textContent;el('settingsRuby').textContent='注音：'+(GlobalZhuyin.enabled?'開':'關');el('familyHome').hidden=false;}
+ function openAchievementReset(){
+  modal('achievement-reset','重置學習成就','star');
+  const warning=node('div',null,'<p><strong>這會清除這台裝置的學習印章、配件裝備與樂園建設進度。</strong></p><p>排行榜、暱稱、已練題目及其他設定不會被刪除。</p>');warning.className='resetWarning';
+  const actions=node('div');actions.className='resetActions';
+  const cancel=button('cancelAchievementReset','取消',()=>$('dialog').close());
+  const confirm=button('confirmAchievementReset','確認重置',()=>{
+   const ledger=ParkLedger.create({getItem:key=>localStorage.getItem(key),setItem:(key,value)=>localStorage.setItem(key,value)});
+   if(!ledger.reset()){el('achievementResetStatus').textContent=ledger.status().error||'成就紀錄重置失敗，原資料沒有變更。';$('dialog').close();return;}
+   el('achievementResetStatus').textContent='成就進度已重置；排行榜與練習紀錄均已保留。';
+   document.querySelectorAll('.familyPortrait[data-member]').forEach(ParkCollection.decorate);refreshHomeProgress();$('dialog').close();
+  });confirm.classList.add('dangerAction');actions.append(cancel,confirm);$('dialogBody').append(warning,actions);
+ }
+ function openRecordReset(){
+  modal('record-reset','重置練習與成績紀錄','star');
+  const warning=node('div',null,'<p><strong>請勾選要清除的紀錄。確認後無法復原。</strong></p><p>成就、收藏、建設、暱稱與設定都會保留。</p>');warning.className='resetWarning';
+  const choices=node('fieldset','recordResetChoices');choices.className='recordResetChoices';
+  const categories=[
+   ['ranking','排行榜','包含所有本機課程、遊戲與範圍的成績。',resetRankingRecords],
+   ['practice','已練題目','重新計算未練題目，原題庫不變。',()=>({ok:Practice.resetHistory()})],
+   ['tower','堆積木紀錄','積木高度與星星積木從零開始。',()=>({ok:resetTowerRecord()})]
+  ];
+  const legend=node('legend',null);legend.textContent='選擇清除項目';choices.append(legend);
+  const checks=categories.map(([key,title,detail])=>{
+   const label=node('label');label.className='recordResetChoice';
+   const cb=node('input','resetRecord-'+key);cb.type='checkbox';cb.value=key;
+   const copy=node('span');const heading=node('strong');heading.textContent=title;const note=node('small');note.textContent=detail;copy.append(heading,note);label.append(cb,copy);choices.append(label);return cb;
+  });
+  const actions=node('div');actions.className='resetActions';
+  const cancel=button('cancelRecordReset','取消',()=>$('dialog').close());
+  const confirm=button('confirmRecordReset','確認重置',()=>{
+   const messages=[];let practiceChanged=false,towerChanged=false;
+   for(let i=0;i<categories.length;i++){
+    if(!checks[i].checked)continue;
+    const [key,title,,reset]=categories[i];const outcome=reset();
+    if(outcome.ok){messages.push(title+'已重置');practiceChanged||=key==='practice';towerChanged||=key==='tower';}
+    else if(key==='ranking'&&outcome.removed>0)messages.push(title+'已清除 '+outcome.removed+' 筆、'+outcome.failed+' 筆未能清除');
+    else messages.push(title+'無法重置');
+   }
+   if(practiceChanged)questions=makeDeck(mode);
+   if(towerChanged&&world==='tower')drawWorld();
+   el('recordResetStatus').textContent=messages.join('；')+'。成就與其他設定不變。';$('dialog').close();
+  });confirm.classList.add('dangerAction');confirm.disabled=true;
+  for(const cb of checks)cb.addEventListener('change',()=>{confirm.disabled=!checks.some(c=>c.checked);});
+  actions.append(cancel,confirm);$('dialogBody').append(warning,choices,actions);
+ }
  function applyDefaults(){if(!prefs.round)return;if(prefs.round.endsWith('s')){target=0;duration=Number(prefs.round.slice(0,-1));}else target=lastTarget=Number(prefs.round);}
  function openCourse(){route='course';world='monster';el('world').value=world;el('proofLevel').value='lesson';applyDefaults();newRound(courseMode);if(!window.Semester2Bank)el('courseSemester').value='1';show('course');}
  function allowed(w){if(route==='shared')return ['idiom','sorting','proof'].includes(w);if(w==='proof')return Mandarin.modes[mode]?.type==='word'&&!activeRange(mode);return ['monster','tower','photo'].includes(w);}

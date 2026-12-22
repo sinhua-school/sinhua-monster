@@ -15,6 +15,15 @@ const Practice = (() => {
     } catch {}
   }
   mergeStored();
+  function clearMemory(){seen=Object.create(null);clock=0;}
+  function resetHistory(){
+    try{localStorage.removeItem(storageKey);}catch{return false;}
+    clearMemory();return true;
+  }
+  // A reset in another tab must not be undone by its stale in-memory history.
+  if(typeof window!=='undefined'&&window.addEventListener)window.addEventListener('storage',event=>{
+    if(event.key===null||(event.key===storageKey&&event.newValue===null)){clearMemory();mergeStored();}
+  });
   const age=q=>Math.max(seen[id(q)]||0,seen[legacyId(q)]||0);
   function mark(q) {
     mergeStored();
@@ -60,5 +69,5 @@ const Practice = (() => {
     }
     return sorted(result,last);
   }
-  return {id,mark,order,balanced,prioritize};
+  return {id,mark,order,balanced,prioritize,resetHistory};
 })();
