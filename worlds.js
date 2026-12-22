@@ -16,6 +16,18 @@ let world = "monster", photoOrder = [], openTiles = [], photoNumber = 0;
 let tower;
 try { tower = JSON.parse(localStorage.getItem("sky-tower-1")); } catch {}
 if (!Number.isSafeInteger(tower?.blocks) || tower.blocks < 0 || !Array.isArray(tower.stars)) tower = {blocks:0,stars:[]};
+function clearTowerMemory(){
+  tower={blocks:0,stars:[]};
+  const board=document.querySelector('.risingStack');
+  if(board){if(board._motionFrame)cancelAnimationFrame(board._motionFrame);board.remove();}
+}
+function resetTowerRecord(){
+  try{localStorage.removeItem('sky-tower-1');}catch{return false;}
+  clearTowerMemory();return true;
+}
+if(typeof window!=='undefined'&&window.addEventListener)window.addEventListener('storage',event=>{
+  if(event.key===null||(event.key==='sky-tower-1'&&event.newValue===null))clearTowerMemory();
+});
 function resetWorld() {
   photoOrder = Practice.order(photoNames.map((_,i)=>({id:"photo:"+i,index:i}))).map(q=>q.index);
   openTiles = [];

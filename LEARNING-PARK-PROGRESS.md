@@ -191,3 +191,23 @@ GitHub連接器再次回傳403，使用授權網頁差異上傳到獨立分支�
 正式發布驗收（2026-12-19）：P0-A 已上線。獨立分支 codex/park-p0-a-20261219：e4c30be2f6c5d94207926b7cda2fa85861a6214e，僅9檔任務差異且與本機驗收樹逐檔一致；PR #14 正常合併至 main 4978ddb5e4d8e213311aefe5b27638d2f2b95e33，無 force push。Pages run 50458269288（#113）Success，build／report-build-status／deploy 均成功。正式站 https://sinhua-school.github.io/sinhua-monster/ 重新下載 index.html、practice.js、game.js、curriculum-upgrade.js、proofreading.js，五檔 SHA256 均與該主線驗收樹一致；其中 practice.js 為 3847f52fc0169c53d5e5393aef1809ffb13f21c9fa1dbc92ca440201e7458859。正式站隔離 Chromium 390×664 完成上學期三種相容遊戲（怪獸挑戰、堆積木、神祕照片）15道彼此不同題＋下學期5題，1題錯題救援不改原排名及一般練習歷史，重整保留歷史、兩學期隔離；1024×650 隔離測試注入兩題合法池做五次限時作答、耗盡循環、限時結算與零題拒絕均通過。另本機 test-home-flow-relay.cjs 全六尺寸共324次實際作答、2／3／4隊各兩輪、首次答對與訂正分列、同分並列、暫停／換隊／重整、舊存檔不變、範圍不足拒絕、儲存失敗皆通過。上述為瀏覽器模擬／隔離測試，非實機；沒有污染使用者排行與收藏。GitHub Actions 提示既有 upload-artifact 的 Node.js 20 棄用警告，不影響此批部署，本任務未調整工作流程。未涵蓋不同ID的語意重複、3000筆歷史淘汰後的舊題或跨設備同步。
 
 下一優先批：P0-B 語境注音（含單字詞典覆蓋多音字、數的名詞及動詞、明示讀音和不洩答回歸），需核最新 main 及正式版後實作、驗收發布。未宣稱 P0-B 或第五階段 A/B/C 成就、稱號收藏與展示牆已完成；原四階段已發布功能保留。其他排程不更動。
+## 2026-12-22 設定：重置學習成就（本機驗收完成／待發布）
+
+- 使用者新增要求：設定需能重置成就；此功能獨立於美術第9批，不混入其提交。
+- 預定範圍只包含本機 `sinhua-park-v1`：學習印章、已裝備配件及由有效局推導的路燈／花圃／怪獸休息屋建設進度。排行榜、暱稱、已練題目、音效、注音及其他設定必須保留。
+- 已實作設定頁「重置成就…」與確認對話框。清除前明列影響範圍，取消不變更；確認後只寫回空的 `sinhua-park-v1`，排行榜、`practice-seen-v2`、暱稱與首頁偏好均保留。儲存失敗時保留原資料並顯示錯誤。
+- `test-achievement-reset.cjs` 通過：空狀態／15局三建設完成狀態、六配件裝備、取消、確認、重複安全、儲存拒絕，以及390×664、844×390、768×940、1024×650、1366×900、1920×1080六尺寸按鈕至少44px、確認後資料隔離。`test-park-ledger.cjs`、`test-park-construction.cjs`及390×664六模式完整固定局回歸通過；全為隔離瀏覽器模擬，非實機。
+- 兩支歷史首頁／收藏測試仍假定舊的直接選遊戲入口或「下學期一定準備中」，在現行首頁與已載入下學期首版會於前置步驟失敗；本批使用現行流程測試，不把舊測試失配寫成產品通過。第五階段稱號資料日後上線時，仍須納入同一明確重置範圍及回歸測試，不假稱目前已有稱號資料。
+- 保存位置：獨立工作目錄 `/workspace/sites/sinhua-achievement-reset`、分支 `codex/achievement-reset-20261222`、本機提交 `44a3bf2`。GitHub 連接器建立同名遠端分支回覆403 `Resource not accessible by integration`；尚未遠端保存、合併或部署，未標記上線。
+
+## 2026-12-22 設定：獨立重置練習與成績紀錄（本機驗收完成／待發布）
+
+- 使用者補充設定應可重置紀錄。在既有未發布的成就重置分支追加獨立入口，與重置成就分開；確認視窗預設不勾選任何項目，可個別勾選或同時勾選排行榜（`star-mail-combo-v1:` 前綴所有本機記錄）、已練題目（`practice-seen-v2`）、堆積木高度與金色星星（`sky-tower-1`）。選擇後才允許確認，取消不變更；不使用 `localStorage.clear()`。成就、配件、樂園建設、暱稱、題庫、範圍與其他設定均不受影響。
+- 清除已練題目／積木時同步重置記憶體快取、處理同瀏覽器其他分頁的儲存事件，避免將舊資料再寫回。排行榜多筆刪除若部分無法寫入，明列已清除與失敗筆數；各類資料分開回報成功／失敗，不宣稱全部成功。重置後仍可正常開始新局、累積新成績與成就。
+- `test-record-reset.cjs` 通過六尺寸 390×664、844×390、768×940、1024×650、1366×900、1920×1080（瀏覽器模擬，非實機）：三選項觸控列至少44px、取消、無選項禁止確認、單獨清除排行榜與實際讀取、練習／積木清除、全部清除、空資料重置、重整、跨分頁，以及獨立刪除失敗／部分失敗。390×664 另實際完成5題積木固定局，確認新積木5塊、1筆新排行、5道已練題與原成就15→16枚正常累積。`test-achievement-reset.cjs` 六尺寸、`test-practice-repeat-audit.cjs`、`test-park-ledger.cjs`、`test-park-construction.cjs` 皆通過。
+- 開工與發布前透過 GitHub 核對遠端 main `44a2a4607257e63ffefe688ba908555ba664e64b` 一致；git fetch 因憑證鏈錯誤受阻，GitHub 連接器嘗試建立同名分支仍回覆403 `Resource not accessible by integration`。未遠端保存、未合併、未 Pages 部署；正式站功能尚未改變。不得將此本機驗收當上線。保存於 `/workspace/sites/sinhua-achievement-reset` 的 `codex/achievement-reset-20261222` 分支，後續應同步遠端並僅提交本批差異，重新驗收發布；與美術及其他題庫排程分開。
+
+### 2026-12-22 授權恢復及發布候選
+
+- 使用者已於 GitHub 組織安裝設定將 `sinhua-school/sinhua-monster` 加入 Codex Connector 的可寫入儲存庫，保留既有 money-lab。重新確認 main 仍為 `44a2a4607257e63ffefe688ba908555ba664e64b`，遠端建立 `codex/achievement-reset-20261222` 成功。原403為儲存庫未列入安裝的可寫入範圍。
+- 本批針對相同基底重新執行 `test-record-reset.cjs`、`test-achievement-reset.cjs` 六尺寸（12組）、`test-park-ledger.cjs`、`test-park-construction.cjs`、`test-practice-repeat-audit.cjs` 均通過。僅提交重置功能、測試與本進度紀錄的差異。部署確認前仍不標為正式上線。
