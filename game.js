@@ -352,6 +352,7 @@ function updateProgress() {
   $("combo").textContent = combo;
   $("bestCombo").textContent = bestCombo;
   $("comboBar").classList.toggle("onfire",combo >= 3);
+  window.Adventure?.feedbackCombo(combo);
   $("comboMilestone").textContent = world==="sorting" ? (bestCombo>=9?"超級配送車已解鎖":"最高連擊達 "+(3*(Math.floor(bestCombo/3)+1))+"，配送車升級") : "再 "+(3-combo%3)+" 題"+worlds[world][2];
   updateClock();
 }
@@ -697,9 +698,9 @@ function showResults() {
   $("dialogBody").innerHTML =
     '<p class="smallnote">'+groupName()+'・'+(reviewMode?'錯題複習':activeRange(mode)?'自訂範圍':labels[mode])+'</p>'+
     (target && !Sorting.practice() ? '<div class="summaryList"><span>完成時間</span><b>'+secondsText(elapsedTenths)+'</b></div>' : '')+
-    '<div class="summaryList"><span>答對總題數</span><b>'+completed+' 題</b></div>'+
+    '<div class="summaryList"><span>完成題數</span><b>'+completed+' 題</b></div>'+
     '<div class="summaryList"><span>自己一次答對</span><b>'+independent+' 題</b></div>'+
-    '<div class="summaryList"><span>看提示後答對</span><b>'+(completed-independent)+' 題</b></div>';
+    '<div class="summaryList"><span>提示／訂正完成</span><b>'+(completed-independent)+' 題</b></div>';
   if (world !== "monster") {
     const art = $("worldScene").cloneNode(true);
     art.removeAttribute("id");

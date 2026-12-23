@@ -1,0 +1,60 @@
+{
+  "batch": 9,
+  "dateTaipei": "2026-12-20",
+  "status": "revalidated-awaiting-publish",
+  "baseline": "44a2a4607257e63ffefe688ba908555ba664e64b",
+  "implementationCommit": "0e45f2e",
+  "deploymentCommit": null,
+  "viewports": [
+    [
+      390,
+      664
+    ],
+    [
+      844,
+      390
+    ],
+    [
+      768,
+      940
+    ],
+    [
+      1024,
+      650
+    ],
+    [
+      1366,
+      900
+    ],
+    [
+      1920,
+      1080
+    ]
+  ],
+  "browserSimulationOnly": true,
+  "fixedCompleteFlows": 36,
+  "timedAnswerExpiryReturnFlows": 36,
+  "timedDurationSeconds": {
+    "sorting": 60,
+    "otherModes": 6
+  },
+  "unchangedAwardBoundaryCases": 227448,
+  "controlledFrameFixtures": {
+    "before": 18,
+    "after": 18
+  },
+  "storage": "isolated test contexts, no production records written",
+  "blockedBy": [
+    "GitHub connector returned 403 Resource not accessible by integration",
+    "Git command has no username or write credential; signed-in web fallback required"
+  ],
+  "retained": [
+    "question banks",
+    "idiom/sayings images",
+    "character assets",
+    "scoring thresholds",
+    "leaderboards",
+    "stamps and construction rules"
+  ],
+  "next": "Save through signed-in web, verify Pages commit and live operations; batch 10 remains pending"
+}

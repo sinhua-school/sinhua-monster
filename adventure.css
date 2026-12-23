@@ -64,3 +64,12 @@ body:not(.gameScreen) .intro{margin:16px 0;}.familyFooter{margin-top:16px;paddin
 .learningActions button { min-height: 48px; margin: 6px 8px 6px 0; max-width: 100%; white-space: normal; font-size: 1rem; }
 .learningActions summary { cursor: pointer; padding: 12px 0; font-size: 1rem; }
 .learningActions .smallnote { font-size: 1rem; overflow-wrap: anywhere; }
+
+/* Batch 9: feedback occupies the existing status strip, never the answers. */
+@media(prefers-reduced-motion:no-preference){
+ body:not(.reducedEffects) #comboBar.comboCelebrating{animation:comboNotice .28s ease-out;}
+}
+@keyframes comboNotice{
+ from{box-shadow:inset 0 0 0 3px #b27a17;background-color:#fff2bb;}
+ to{box-shadow:inset 0 0 0 0 transparent;}
+}
