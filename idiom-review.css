@@ -1,4 +1,13 @@
 /* Reading uses its own rows: never keep the empty answer track or shrink the clue. */
+/* Same full-image frame for idioms, two-part sayings and proverbs. */
+body.gameScreen.idiomMode #equation.idiomQuestion .rebusCard{
+ box-sizing:border-box;border:2px solid #a89776;border-radius:12px;
+ background-color:#fffdf7!important;
+}
+body.gameScreen.idiomMode.idiomReading #equation.idiomQuestion .rebusCard{
+ border-color:#377964;
+}
+body.gameScreen.idiomMode.idiomReading #idiomReview{border:2px solid #377964;}
 body.gameScreen.idiomMode.idiomReading {
   --review-picture:min(70vw,34dvh,360px);
 }
