@@ -1,0 +1,581 @@
+{
+  "browserSimulation": true,
+  "network": "local HTTP, cold context per sample",
+  "report": [
+    {
+      "width": 390,
+      "height": 664,
+      "before": {
+        "loadMs": 629,
+        "readinessMs": 1142,
+        "requests": 95,
+        "bytes": 19380548,
+        "images": [
+          {
+            "file": "home-monster-v1.webp",
+            "bytes": 54252
+          },
+          {
+            "file": "home-tower-v1.webp",
+            "bytes": 53700
+          },
+          {
+            "file": "home-photo-v1.webp",
+            "bytes": 51398
+          },
+          {
+            "file": "home-proof-v1.webp",
+            "bytes": 56878
+          },
+          {
+            "file": "home-idiom-v1.webp",
+            "bytes": 52822
+          },
+          {
+            "file": "home-sorting-v1.webp",
+            "bytes": 54800
+          },
+          {
+            "file": "companion-v1-3-idle.webp",
+            "bytes": 32596
+          },
+          {
+            "file": "companion-v1-3-encourage.webp",
+            "bytes": 33864
+          },
+          {
+            "file": "companion-v1-3-victory.webp",
+            "bytes": 38344
+          },
+          {
+            "file": "companion-v1-3-correct.webp",
+            "bytes": 34078
+          }
+        ],
+        "fontBytes": 15820064
+      },
+      "after": {
+        "loadMs": 674,
+        "readinessMs": 1182,
+        "requests": 92,
+        "bytes": 19274471,
+        "images": [
+          {
+            "file": "home-monster-v1.webp",
+            "bytes": 54252
+          },
+          {
+            "file": "home-tower-v1.webp",
+            "bytes": 53700
+          },
+          {
+            "file": "home-photo-v1.webp",
+            "bytes": 51398
+          },
+          {
+            "file": "home-proof-v1.webp",
+            "bytes": 56878
+          },
+          {
+            "file": "home-idiom-v1.webp",
+            "bytes": 52822
+          },
+          {
+            "file": "home-sorting-v1.webp",
+            "bytes": 54800
+          },
+          {
+            "file": "companion-v1-3-idle.webp",
+            "bytes": 32596
+          }
+        ],
+        "fontBytes": 15820064
+      },
+      "loadedAfterGameChoice": true,
+      "deferredRequests": 3,
+      "deferredBodyBytes": 106286
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "before": {
+        "loadMs": 582,
+        "readinessMs": 1097,
+        "requests": 95,
+        "bytes": 19380548,
+        "images": [
+          {
+            "file": "home-monster-v1.webp",
+            "bytes": 54252
+          },
+          {
+            "file": "home-tower-v1.webp",
+            "bytes": 53700
+          },
+          {
+            "file": "home-photo-v1.webp",
+            "bytes": 51398
+          },
+          {
+            "file": "home-proof-v1.webp",
+            "bytes": 56878
+          },
+          {
+            "file": "home-idiom-v1.webp",
+            "bytes": 52822
+          },
+          {
+            "file": "home-sorting-v1.webp",
+            "bytes": 54800
+          },
+          {
+            "file": "companion-v1-3-idle.webp",
+            "bytes": 32596
+          },
+          {
+            "file": "companion-v1-3-encourage.webp",
+            "bytes": 33864
+          },
+          {
+            "file": "companion-v1-3-correct.webp",
+            "bytes": 34078
+          },
+          {
+            "file": "companion-v1-3-victory.webp",
+            "bytes": 38344
+          }
+        ],
+        "fontBytes": 15820064
+      },
+      "after": {
+        "loadMs": 505,
+        "readinessMs": 1015,
+        "requests": 92,
+        "bytes": 19274471,
+        "images": [
+          {
+            "file": "home-monster-v1.webp",
+            "bytes": 54252
+          },
+          {
+            "file": "home-tower-v1.webp",
+            "bytes": 53700
+          },
+          {
+            "file": "home-photo-v1.webp",
+            "bytes": 51398
+          },
+          {
+            "file": "home-proof-v1.webp",
+            "bytes": 56878
+          },
+          {
+            "file": "home-idiom-v1.webp",
+            "bytes": 52822
+          },
+          {
+            "file": "home-sorting-v1.webp",
+            "bytes": 54800
+          },
+          {
+            "file": "companion-v1-3-idle.webp",
+            "bytes": 32596
+          }
+        ],
+        "fontBytes": 15820064
+      },
+      "loadedAfterGameChoice": true,
+      "deferredRequests": 3,
+      "deferredBodyBytes": 106286
+    },
+    {
+      "width": 768,
+      "height": 940,
+      "before": {
+        "loadMs": 477,
+        "readinessMs": 987,
+        "requests": 95,
+        "bytes": 19380548,
+        "images": [
+          {
+            "file": "home-monster-v1.webp",
+            "bytes": 54252
+          },
+          {
+            "file": "home-tower-v1.webp",
+            "bytes": 53700
+          },
+          {
+            "file": "home-photo-v1.webp",
+            "bytes": 51398
+          },
+          {
+            "file": "home-proof-v1.webp",
+            "bytes": 56878
+          },
+          {
+            "file": "home-idiom-v1.webp",
+            "bytes": 52822
+          },
+          {
+            "file": "home-sorting-v1.webp",
+            "bytes": 54800
+          },
+          {
+            "file": "companion-v1-3-idle.webp",
+            "bytes": 32596
+          },
+          {
+            "file": "companion-v1-3-encourage.webp",
+            "bytes": 33864
+          },
+          {
+            "file": "companion-v1-3-correct.webp",
+            "bytes": 34078
+          },
+          {
+            "file": "companion-v1-3-victory.webp",
+            "bytes": 38344
+          }
+        ],
+        "fontBytes": 15820064
+      },
+      "after": {
+        "loadMs": 501,
+        "readinessMs": 1008,
+        "requests": 92,
+        "bytes": 19274471,
+        "images": [
+          {
+            "file": "home-monster-v1.webp",
+            "bytes": 54252
+          },
+          {
+            "file": "home-tower-v1.webp",
+            "bytes": 53700
+          },
+          {
+            "file": "home-photo-v1.webp",
+            "bytes": 51398
+          },
+          {
+            "file": "home-proof-v1.webp",
+            "bytes": 56878
+          },
+          {
+            "file": "home-idiom-v1.webp",
+            "bytes": 52822
+          },
+          {
+            "file": "home-sorting-v1.webp",
+            "bytes": 54800
+          },
+          {
+            "file": "companion-v1-3-idle.webp",
+            "bytes": 32596
+          }
+        ],
+        "fontBytes": 15820064
+      },
+      "loadedAfterGameChoice": true,
+      "deferredRequests": 3,
+      "deferredBodyBytes": 106286
+    },
+    {
+      "width": 1024,
+      "height": 650,
+      "before": {
+        "loadMs": 622,
+        "readinessMs": 1133,
+        "requests": 95,
+        "bytes": 19380548,
+        "images": [
+          {
+            "file": "home-monster-v1.webp",
+            "bytes": 54252
+          },
+          {
+            "file": "home-tower-v1.webp",
+            "bytes": 53700
+          },
+          {
+            "file": "home-photo-v1.webp",
+            "bytes": 51398
+          },
+          {
+            "file": "home-proof-v1.webp",
+            "bytes": 56878
+          },
+          {
+            "file": "home-idiom-v1.webp",
+            "bytes": 52822
+          },
+          {
+            "file": "home-sorting-v1.webp",
+            "bytes": 54800
+          },
+          {
+            "file": "companion-v1-3-idle.webp",
+            "bytes": 32596
+          },
+          {
+            "file": "companion-v1-3-encourage.webp",
+            "bytes": 33864
+          },
+          {
+            "file": "companion-v1-3-correct.webp",
+            "bytes": 34078
+          },
+          {
+            "file": "companion-v1-3-victory.webp",
+            "bytes": 38344
+          }
+        ],
+        "fontBytes": 15820064
+      },
+      "after": {
+        "loadMs": 592,
+        "readinessMs": 1099,
+        "requests": 92,
+        "bytes": 19274471,
+        "images": [
+          {
+            "file": "home-monster-v1.webp",
+            "bytes": 54252
+          },
+          {
+            "file": "home-tower-v1.webp",
+            "bytes": 53700
+          },
+          {
+            "file": "home-photo-v1.webp",
+            "bytes": 51398
+          },
+          {
+            "file": "home-proof-v1.webp",
+            "bytes": 56878
+          },
+          {
+            "file": "home-idiom-v1.webp",
+            "bytes": 52822
+          },
+          {
+            "file": "home-sorting-v1.webp",
+            "bytes": 54800
+          },
+          {
+            "file": "companion-v1-3-idle.webp",
+            "bytes": 32596
+          }
+        ],
+        "fontBytes": 15820064
+      },
+      "loadedAfterGameChoice": true,
+      "deferredRequests": 3,
+      "deferredBodyBytes": 106286
+    },
+    {
+      "width": 1366,
+      "height": 900,
+      "before": {
+        "loadMs": 604,
+        "readinessMs": 1113,
+        "requests": 95,
+        "bytes": 19380548,
+        "images": [
+          {
+            "file": "home-monster-v1.webp",
+            "bytes": 54252
+          },
+          {
+            "file": "home-tower-v1.webp",
+            "bytes": 53700
+          },
+          {
+            "file": "home-photo-v1.webp",
+            "bytes": 51398
+          },
+          {
+            "file": "home-proof-v1.webp",
+            "bytes": 56878
+          },
+          {
+            "file": "home-idiom-v1.webp",
+            "bytes": 52822
+          },
+          {
+            "file": "home-sorting-v1.webp",
+            "bytes": 54800
+          },
+          {
+            "file": "companion-v1-3-idle.webp",
+            "bytes": 32596
+          },
+          {
+            "file": "companion-v1-3-encourage.webp",
+            "bytes": 33864
+          },
+          {
+            "file": "companion-v1-3-correct.webp",
+            "bytes": 34078
+          },
+          {
+            "file": "companion-v1-3-victory.webp",
+            "bytes": 38344
+          }
+        ],
+        "fontBytes": 15820064
+      },
+      "after": {
+        "loadMs": 503,
+        "readinessMs": 1009,
+        "requests": 92,
+        "bytes": 19274471,
+        "images": [
+          {
+            "file": "home-monster-v1.webp",
+            "bytes": 54252
+          },
+          {
+            "file": "home-tower-v1.webp",
+            "bytes": 53700
+          },
+          {
+            "file": "home-photo-v1.webp",
+            "bytes": 51398
+          },
+          {
+            "file": "home-proof-v1.webp",
+            "bytes": 56878
+          },
+          {
+            "file": "home-idiom-v1.webp",
+            "bytes": 52822
+          },
+          {
+            "file": "home-sorting-v1.webp",
+            "bytes": 54800
+          },
+          {
+            "file": "companion-v1-3-idle.webp",
+            "bytes": 32596
+          }
+        ],
+        "fontBytes": 15820064
+      },
+      "loadedAfterGameChoice": true,
+      "deferredRequests": 3,
+      "deferredBodyBytes": 106286
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "before": {
+        "loadMs": 662,
+        "readinessMs": 1175,
+        "requests": 95,
+        "bytes": 19380548,
+        "images": [
+          {
+            "file": "home-monster-v1.webp",
+            "bytes": 54252
+          },
+          {
+            "file": "home-tower-v1.webp",
+            "bytes": 53700
+          },
+          {
+            "file": "home-photo-v1.webp",
+            "bytes": 51398
+          },
+          {
+            "file": "home-idiom-v1.webp",
+            "bytes": 52822
+          },
+          {
+            "file": "home-proof-v1.webp",
+            "bytes": 56878
+          },
+          {
+            "file": "home-sorting-v1.webp",
+            "bytes": 54800
+          },
+          {
+            "file": "companion-v1-3-idle.webp",
+            "bytes": 32596
+          },
+          {
+            "file": "companion-v1-3-encourage.webp",
+            "bytes": 33864
+          },
+          {
+            "file": "companion-v1-3-correct.webp",
+            "bytes": 34078
+          },
+          {
+            "file": "companion-v1-3-victory.webp",
+            "bytes": 38344
+          }
+        ],
+        "fontBytes": 15820064
+      },
+      "after": {
+        "loadMs": 602,
+        "readinessMs": 1118,
+        "requests": 92,
+        "bytes": 19274471,
+        "images": [
+          {
+            "file": "home-monster-v1.webp",
+            "bytes": 54252
+          },
+          {
+            "file": "home-tower-v1.webp",
+            "bytes": 53700
+          },
+          {
+            "file": "home-photo-v1.webp",
+            "bytes": 51398
+          },
+          {
+            "file": "home-proof-v1.webp",
+            "bytes": 56878
+          },
+          {
+            "file": "home-idiom-v1.webp",
+            "bytes": 52822
+          },
+          {
+            "file": "home-sorting-v1.webp",
+            "bytes": 54800
+          },
+          {
+            "file": "companion-v1-3-idle.webp",
+            "bytes": 32596
+          }
+        ],
+        "fontBytes": 15820064
+      },
+      "loadedAfterGameChoice": true,
+      "deferredRequests": 3,
+      "deferredBodyBytes": 106286
+    }
+  ],
+  "checkedAtTaiwan": "2026-12-25",
+  "baseCommit": "81505b627fa8588fefdac88ecb8664f0f38e9abe",
+  "fixedRounds": 36,
+  "timedStartupAnswerTimeoutFlows": 36,
+  "assetCheck": "24 existing 384×384 transparent poses decode; silhouette at alpha≥128 inside canvas",
+  "tested": [
+    "fixed",
+    "range",
+    "home",
+    "relay",
+    "scenes",
+    "saving",
+    "tower",
+    "loading",
+    "feedback"
+  ],
+  "status": "local acceptance, Pages pending"
+}
