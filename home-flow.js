@@ -88,7 +88,7 @@ window.HomeFlow=(()=>{
   el('rankButton').hidden=true; // permanent homepage entry remains available even after non-ranked sorting
   if(view==='settings')syncSettings();busy=false;
  }
- function show(v){view=v;document.body.dataset.homeView=v;refresh();window.scrollTo(0,0);const focus=v==='course'?el('setupTitle'):v==='settings'?settings.querySelector('h1'):v==='launch'?el('setupTitle'):v==='games'?el('gameChoiceBack'):el('enterCourse');focus?.focus({preventScroll:true});}
+ function show(v){if(v==='launch')Family.prepare();view=v;document.body.dataset.homeView=v;refresh();window.scrollTo(0,0);const focus=v==='course'?el('setupTitle'):v==='settings'?settings.querySelector('h1'):v==='launch'?el('setupTitle'):v==='games'?el('gameChoiceBack'):el('enterCourse');focus?.focus({preventScroll:true});}
  el('courseSemester').addEventListener('change',refresh);
  el('proofLevel').addEventListener('change',()=>{if(route==='shared'&&el('proofLevel').value==='lesson'){openCourse();el('courseSubject').value='zh';el('courseSubject').dispatchEvent(new Event('change'));if([...el('courseType').options].some(o=>o.value==='word')){el('courseType').value='word';el('courseType').dispatchEvent(new Event('change'));}}});
  const heading=el('adventureHub').querySelector('.hubHeading');heading.append(button('gameChoiceBack','返回',()=>{if(route==='course'){world='monster';el('world').value=world;newRound(courseMode);show('course');}else show('home');}));
