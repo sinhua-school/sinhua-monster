@@ -14,9 +14,15 @@ const Family = (() => {
   const poses=['idle','encourage','correct','victory'];
   const warmed=new Set();
   let currentPose='idle';
-  function preload(index){
-    if(warmed.has(index))return;warmed.add(index);
-    for(const pose of poses){const image=new Image();image.src='companion-v1-'+index+'-'+pose+'.webp';}
+  // The home screen needs the idle portrait only. Warm feedback poses when a game is chosen.
+  function prepare(){
+    if(warmed.has(selected))return;
+    warmed.add(selected);
+    for(const pose of poses.slice(1)){
+      const image=new Image();
+      image.fetchPriority='low';
+      image.src='companion-v1-'+selected+'-'+pose+'.webp';
+    }
   }
   function portrait(node,m,pose='idle'){
     if(!node)return;
@@ -43,7 +49,7 @@ const Family = (() => {
     el('companionMessage').hidden=!reminders;
   }
   function select(index){
-    selected=index;const m=members[index];preload(index);
+    selected=index;const m=members[index];
     portrait(el("companionPortrait"),m);el("companionName").textContent=m.name+"陪你學";
     [...el("familyChoices").children].forEach((b,i)=>b.setAttribute("aria-pressed",String(i===index)));
     el("familyHome").querySelector("summary").textContent="我的夥伴："+m.name+"・更換角色";renderHero();say("ready");try{localStorage.setItem("sinhua-companion",String(index));}catch{}
@@ -71,7 +77,7 @@ const Family = (() => {
       el("dialogBody").append(img,lead,list,note);mainAction("回去挑戰",()=>el("dialog").close());
     };
   }
-  function playing(value){el("buddyHint").disabled=!value;el("familyHome").hidden=value;el("familyFooter").hidden=value;}
+  function playing(value){if(value)prepare();el("buddyHint").disabled=!value;el("familyHome").hidden=value;el("familyFooter").hidden=value;}
   function renderHero(){
     const arena=el("arena");let hero=el("battleHero");
     if(!hero){hero=document.createElement("div");hero.id="battleHero";hero.innerHTML='<span class="heroLabel">我的夥伴</span><span id="heroPortrait" class="familyPortrait"></span><strong id="heroName"></strong>';arena.append(hero);}
@@ -84,5 +90,5 @@ const Family = (() => {
     if(hero?.animate&&!document.body.classList.contains('reducedEffects')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)hero.animate([{transform:'translateX(0)'},{transform:'translateX(8px)',offset:.4},{transform:'translateX(0)'}],{duration:220});
     return members[selected].name;
   }
-  return {init,say,playing,renderHero,strike,question,paintPortrait};
+  return {init,prepare,say,playing,renderHero,strike,question,paintPortrait};
 })();
